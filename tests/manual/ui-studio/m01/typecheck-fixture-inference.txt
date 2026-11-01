@@ -1,0 +1,24 @@
+
+
+> personal-ui-showcase@0.1.0 typecheck
+
+> tsc --noEmit -p tsconfig.json
+
+
+
+src/features/studio/document/test-fixtures.ts(7,3): error TS2322: Type '{ id: string; title: string; props: { label: string; data: number[]; } | { label?: undefined; data?: undefined; }; }[]' is not assignable to type '{ id: string; title: string; props: Record<string, Json>; }[]'.
+
+  Type '{ id: string; title: string; props: { label: string; data: number[]; } | { label?: undefined; data?: undefined; }; }' is not assignable to type '{ id: string; title: string; props: Record<string, Json>; }'.
+
+    Types of property 'props' are incompatible.
+
+      Type '{ label: string; data: number[]; } | { label?: undefined; data?: undefined; }' is not assignable to type 'Record<string, Json>'.
+
+        Type '{ label?: undefined; data?: undefined; }' is not assignable to type 'Record<string, Json>'.
+
+          Property 'label' is incompatible with index signature.
+
+            Type 'undefined' is not assignable to type 'Json'.
+
+EXIT_CODE=2
+

@@ -1,0 +1,28 @@
+
+
+> personal-ui-showcase@0.1.0 test
+
+> vitest run src/features/studio/document
+
+
+
+
+
+ RUN  v5.0.5 C:/Users/Lenovo/orca/workspaces/personal-ui-systerm/ui-studio-m00-core/showcase/app
+
+
+
+
+
+ Test Files  2 passed (2)
+
+      Tests  33 passed (33)
+
+   Start at  18:19:56
+
+   Duration  458ms (transform 44%, import 40%, tests 10%, worker 6%)
+
+
+
+EXIT_CODE=0
+

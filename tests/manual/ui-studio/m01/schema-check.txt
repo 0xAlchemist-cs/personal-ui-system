@@ -1,0 +1,4 @@
+Draft 2020-12 schema compiled in strict mode; empty 1.0 project accepted and 3 invalid shapes rejected.
+
+EXIT_CODE=0
+
