@@ -1,0 +1,18 @@
+{
+  "outcome": "passed",
+  "base": "http://127.0.0.1:6013",
+  "browser": "156.0.8078.74",
+  "locale": "zh-CN",
+  "timezone": "Asia/Shanghai",
+  "deviceScaleFactor": 1,
+  "reducedMotion": "reduce",
+  "checks": [
+    "real Gallery onAdd journey: keyboard add/focus, dedup existing ID, explicit copy, instance preview, remove, clear cancel/confirm",
+    "four semantic pages + unassigned Button, shared header two-page source identity, confirmation event (no fake layouts), removal clears all assignments and confirmation",
+    "populated deletion requires target or cancel, moves without cart loss; new/rename/delete empty page",
+    "primary-navigation conflict: explicit session alternative event, restore, keep one without dropping the other, move to another page",
+    "confirmation invalidation derives stale state and retains revision-7 working draft, candidates and historical sources",
+    "1440x900 / 768x1024 / 375x812 actual grouping screenshots; no document overflow; keyboard-focusable local matrix with mobile arrow scrolling"
+  ],
+  "errors": []
+}

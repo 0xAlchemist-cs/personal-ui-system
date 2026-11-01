@@ -1,0 +1,141 @@
+﻿
+T  Building storybook v10.6.3
+|
+o  Cleaning outputDir:
+|  ../../../../../../AppData/Local/Temp/ui-studio-m03-storybook-20261101
+|
+o  Loading presets
+|
+o  Building manager..
+|
+•  Building open services..
+|
+•  Building preview..
+|  Vite vite v8.3.5 building client environment for production...
+transforming...
+✓ 1564 modules transformed.
+rendering chunks...
+computing gzip size...
+|  Vite
+|  ../../../../../../AppData/Local/Temp/ui-studio-m03-storybook-20261101/iframe.html
+|  19.68 kB │ gzip:   5.48 kB
+|  ../../../../../../AppData/Local/Temp/ui-studio-m03-storybook-20261101/assets/members-Bm9Fc8X0.css
+|  2.32 kB │ gzip:   0.70 kB
+|  ../../../../../../AppData/Local/Temp/ui-studio-m03-storybook-20261101/assets/iframe-CIJNbdjr.css
+|  5.64 kB │ gzip:   1.38 kB
+|  ../../../../../../AppData/Local/Temp/ui-studio-m03-storybook-20261101/assets/Cart-CgzC7Cav.css
+|  5.98 kB │ gzip:   1.63 kB
+|  ../../../../../../AppData/Local/Temp/ui-studio-m03-storybook-20261101/assets/GalleryPage-DWP14Slg.css
+|  9.43 kB │ gzip:   2.31 kB
+|  ../../../../../../AppData/Local/Temp/ui-studio-m03-storybook-20261101/assets/iframe-DXIjvxnL.js
+|  0.04 kB │ gzip:   0.06 kB
+|  ../../../../../../AppData/Local/Temp/ui-studio-m03-storybook-20261101/assets/members-DNfXmOsg.js
+|  0.09 kB │ gzip:   0.11 kB
+|  ../../../../../../AppData/Local/Temp/ui-studio-m03-storybook-20261101/assets/button-BIFFnWj-.js
+|  0.18 kB │ gzip:   0.16 kB
+|  ../../../../../../AppData/Local/Temp/ui-studio-m03-storybook-20261101/assets/jsx-runtime-MKhVqBIO.js
+|  0.43 kB │ gzip:   0.30 kB
+|  ../../../../../../AppData/Local/Temp/ui-studio-m03-storybook-20261101/assets/dialog-focus-BUtdd-ap.js
+|  0.60 kB │ gzip:   0.42 kB
+|  ../../../../../../AppData/Local/Temp/ui-studio-m03-storybook-20261101/assets/react-18-B5kvrStd.js
+|  0.86 kB │ gzip:   0.50 kB
+|  ../../../../../../AppData/Local/Temp/ui-studio-m03-storybook-20261101/assets/ContentPanel-COxcv8xS.js
+|  0.94 kB │ gzip:   0.45 kB
+|  ../../../../../../AppData/Local/Temp/ui-studio-m03-storybook-20261101/assets/PurePanel-Cmf1RYC4.js
+|  1.14 kB │ gzip:   0.69 kB
+|  ../../../../../../AppData/Local/Temp/ui-studio-m03-storybook-20261101/assets/rolldown-runtime-sJBDdmOt.js
+|  1.20 kB │ gzip:   0.67 kB
+|  ../../../../../../AppData/Local/Temp/ui-studio-m03-storybook-20261101/assets/useClosable-D_IvOiav.js
+|  1.30 kB │ gzip:   0.69 kB
+|  ../../../../../../AppData/Local/Temp/ui-studio-m03-storybook-20261101/assets/preload-helper-2GovK0wV.js
+|  1.64 kB │ gzip:   0.87 kB
+|  ../../../../../../AppData/Local/Temp/ui-studio-m03-storybook-20261101/assets/Gallery.stories-De8Z2OXH.js
+|  1.90 kB │ gzip:   1.01 kB
+|  ../../../../../../AppData/Local/Temp/ui-studio-m03-storybook-20261101/assets/StoryFrame-CEnZWDCC.js
+|  1.98 kB │ gzip:   0.98 kB
+|  ../../../../../../AppData/Local/Temp/ui-studio-m03-storybook-20261101/assets/MemberFilters-DND2DGlN.js
+|  2.03 kB │ gzip:   0.88 kB
+|  ../../../../../../AppData/Local/Temp/ui-studio-m03-storybook-20261101/assets/ContentPanel.stories-C8vCZI81.js
+|  2.05 kB │ gzip:   1.25 kB
+|  ../../../../../../AppData/Local/Temp/ui-studio-m03-storybook-20261101/assets/AppShell.stories-BXyCS973.js
+|  2.15 kB │ gzip:   1.38 kB
+|  ../../../../../../AppData/Local/Temp/ui-studio-m03-storybook-20261101/assets/motion-CVgp51ch.js
+|  2.16 kB │ gzip:   1.07 kB
+|  ../../../../../../AppData/Local/Temp/ui-studio-m03-storybook-20261101/assets/MemberTable.stories-M3MDtS7q.js
+|  2.84 kB │ gzip:   1.65 kB
+|  ../../../../../../AppData/Local/Temp/ui-studio-m03-storybook-20261101/assets/MemberFilters.stories-7g2ZlXhc.js
+|  2.95 kB │ gzip:   1.45 kB
+|  ../../../../../../AppData/Local/Temp/ui-studio-m03-storybook-20261101/assets/zoom-DUSn20Uh.js
+|  2.97 kB │ gzip:   0.79 kB
+|  ../../../../../../AppData/Local/Temp/ui-studio-m03-storybook-20261101/assets/ThemePreview.stories-DniCQ3zg.js
+|  3.14 kB │ gzip:   1.46 kB
+|  ../../../../../../AppData/Local/Temp/ui-studio-m03-storybook-20261101/assets/EditMemberDialog.stories-DH8xOEO_.js
+|  3.95 kB │ gzip:   1.77 kB
+|  ../../../../../../AppData/Local/Temp/ui-studio-m03-storybook-20261101/assets/zh_CN-cDFFUPvE.js
+|  5.11 kB │ gzip:   2.24 kB
+|  ../../../../../../AppData/Local/Temp/ui-studio-m03-storybook-20261101/assets/resolve-tokens-CEFgdX_v.js
+|  6.94 kB │ gzip:   2.48 kB
+|  ../../../../../../AppData/Local/Temp/ui-studio-m03-storybook-20261101/assets/MembersPage.stories-baojcf_2.js
+|  9.49 kB │ gzip:   3.16 kB
+|  ../../../../../../AppData/Local/Temp/ui-studio-m03-storybook-20261101/assets/context-4u7RR5b8.js
+|  11.32 kB │ gzip:   4.06 kB
+|  ../../../../../../AppData/Local/Temp/ui-studio-m03-storybook-20261101/assets/input-CXa-tOEq.js
+|  17.03 kB │ gzip:   7.18 kB
+|  ../../../../../../AppData/Local/Temp/ui-studio-m03-storybook-20261101/assets/AppShell-gszX8Zbg.js
+|  18.78 kB │ gzip:   7.26 kB
+|  ../../../../../../AppData/Local/Temp/ui-studio-m03-storybook-20261101/assets/mock-members-CgA0nXhV.js
+|  27.28 kB │ gzip:   9.48 kB
+|  ../../../../../../AppData/Local/Temp/ui-studio-m03-storybook-20261101/vite-inject-mocker-entry.js
+|  27.75 kB │ gzip:   9.66 kB
+|  ../../../../../../AppData/Local/Temp/ui-studio-m03-storybook-20261101/assets/EditMemberDialog-CE7Ki8mt.js
+|  31.52 kB │ gzip:  12.37 kB
+|  ../../../../../../AppData/Local/Temp/ui-studio-m03-storybook-20261101/assets/useModal-Di2G1LPa.js
+|  32.54 kB │ gzip:  11.20 kB
+|  ../../../../../../AppData/Local/Temp/ui-studio-m03-storybook-20261101/assets/space-CbPnHh73.js
+|  39.07 kB │ gzip:  12.12 kB
+|  ../../../../../../AppData/Local/Temp/ui-studio-m03-storybook-20261101/assets/member-query-D_APCbO_.js
+|  88.39 kB │ gzip:  30.23 kB
+|  ../../../../../../AppData/Local/Temp/ui-studio-m03-storybook-20261101/assets/Cart.stories-CYYBPpaK.js
+|  157.77 kB │ gzip:  13.18 kB
+|  ../../../../../../AppData/Local/Temp/ui-studio-m03-storybook-20261101/assets/ContextIsolator-BetXCDaR.js
+|  217.77 kB │ gzip:  77.63 kB
+|  ../../../../../../AppData/Local/Temp/ui-studio-m03-storybook-20261101/assets/client-DNntq5Ov.js
+|  218.38 kB │ gzip:  68.12 kB
+|  ../../../../../../AppData/Local/Temp/ui-studio-m03-storybook-20261101/assets/MemberTable-DRSMoxC0.js
+|  278.37 kB │ gzip:  87.10 kB
+|  ../../../../../../AppData/Local/Temp/ui-studio-m03-storybook-20261101/assets/GalleryPage-nBIbsrAT.js
+|  278.47 kB │ gzip:  88.06 kB
+|  ../../../../../../AppData/Local/Temp/ui-studio-m03-storybook-20261101/assets/iframe-CGyb2bCO.js
+|  1,151.94 kB │ gzip: 329.29 kB
+
+|
+!  Vite [plugin builtin:vite-reporter]
+|  (!) Some chunks are larger than 500 kB after minification. Consider:
+|  - Using dynamic import() to code-split the application
+|  - Use build.rolldownOptions.output.codeSplitting to improve chunking:
+|  ]8;;https://rolldown.rs/reference/OutputOptions.codeSplittinghttps://rolldown.rs/reference/OutputOptions.codeSplitting]8;;
+|  - Adjust chunk size limit for this warning via
+|  build.chunkSizeWarningLimit.
+|  Vite ✓ built in 3.78s
+|
+!  Vite [33m[PLUGIN_TIMINGS] [0mJavaScript callbacks ran for 3.2s of this 3.7s
+|  build (87%).
+|  The slowest callbacks, timed inside each callback (the wait before a
+|  callback starts is excluded, the time it awaits is included):
+|  - plugin storybook:react-docgen-plugin transform (55%, 2.0s, 1564
+|  calls)
+|  Additional callback time came from the callbacks below and from
+|  callbacks under 1s.
+|  1 callback is listed without a time. Its calls overlapped, so the time
+|  inside one call includes work from other calls. To find its cost,
+|  profile the build with `node --cpu-prof`:
+|  - plugin vite:css transform (7 calls)
+|  See ]8;;https://rolldown.rs/reference/InputOptions.checks#bundlertimingshttps://rolldown.rs/reference/InputOptions.checks#bundlertimings]8;;
+|  for more details.
+
+|
+o  Output directory:
+|  C:/Users/Lenovo/AppData/Local/Temp/ui-studio-m03-storybook-20261101
+|
+—  Storybook build completed successfully
+

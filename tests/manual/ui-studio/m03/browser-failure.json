@@ -1,0 +1,9 @@
+{
+  "outcome": "failed",
+  "checks": [
+    "real Gallery onAdd journey: keyboard add/focus, dedup existing ID, explicit copy, instance preview, remove, clear cancel/confirm",
+    "four semantic pages + unassigned Button, shared header two-page source identity, confirmation event (no fake layouts), removal clears all assignments and confirmation"
+  ],
+  "errors": [],
+  "error": "TimeoutError: locator.selectOption: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByLabel('移入页面', { exact: true })\u001b[22m\n"
+}

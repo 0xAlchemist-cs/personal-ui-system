@@ -29,10 +29,12 @@ export function parseProject(input: unknown, definitions: readonly ComponentDefi
   if (input.sourceVariantId !== null) text(input.sourceVariantId, `${p}.sourceVariantId`, true);
   array(input.cart, `${p}.cart`);
   const cartIds = new Set<string>();
+  const sharedCartIds = new Set<string>();
   input.cart.forEach((item, i) => {
     const path = `${p}.cart[${i}]`;
     validateCartItem(item, path, definitions);
     check(!cartIds.has(item.id), `${path}.id`, 'duplicate cart id'); cartIds.add(item.id);
+    if (definitions.find(def => def.id === item.componentId)!.roles.some(role => ['header', 'navigation', 'footer'].includes(role))) sharedCartIds.add(item.id);
   });
   object(input.pagePlan, `${p}.pagePlan`); keys(input.pagePlan, ['pages', 'assignments'], `${p}.pagePlan`);
   array(input.pagePlan.pages, `${p}.pagePlan.pages`);
@@ -49,10 +51,12 @@ export function parseProject(input: unknown, definitions: readonly ComponentDefi
   for (const [page, ids] of Object.entries(input.pagePlan.assignments)) {
     const path = `${p}.pagePlan.assignments.${page}`;
     check(pageIds.has(page), path, 'unknown page'); array(ids, path);
+    const localIds = new Set<string>();
     ids.forEach((id, i) => {
       text(id, `${path}[${i}]`, true);
       check(cartIds.has(id), `${path}[${i}]`, 'unknown cart item');
-      check(!assigned.has(id), `${path}[${i}]`, 'item assigned more than once'); assigned.add(id);
+      check(!localIds.has(id), `${path}[${i}]`, 'item assigned more than once in page'); localIds.add(id);
+      check(!assigned.has(id) || sharedCartIds.has(id), `${path}[${i}]`, 'non-shared item assigned more than once'); assigned.add(id);
     });
   }
   if (input.planConfirmed) check(assigned.size === cartIds.size, `${p}.pagePlan.assignments`, 'confirmed plan must assign every cart item');
