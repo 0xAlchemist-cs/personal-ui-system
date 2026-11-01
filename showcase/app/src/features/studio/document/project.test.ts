@@ -1,7 +1,38 @@
 import { expect, it } from 'vitest';
 import { createProject, parseProject } from './project';
 import { definitions, project } from './test-fixtures';
-import type { StudioProject } from './types';
+import type { PageKind, PresetId, StudioProject } from './types';
+
+const invalidEnumValues = [
+  { label: 'singleton array', preset: ['minimal-saas'], kind: ['dashboard'] },
+  { label: 'nested array', preset: [['minimal-saas']], kind: [['dashboard']] },
+  { label: 'empty array', preset: [], kind: [] },
+  { label: 'multiple values', preset: ['minimal-saas', 'enterprise-data'], kind: ['dashboard', 'article'] },
+  { label: 'null', preset: null, kind: null },
+  { label: 'boolean', preset: true, kind: true },
+  { label: 'number', preset: 42, kind: 42 },
+  { label: 'object', preset: { value: 'minimal-saas' }, kind: { value: 'dashboard' } },
+  { label: 'missing value', preset: undefined, kind: undefined },
+  { label: 'unknown string', preset: 'unknown', kind: 'unknown' },
+];
+it.each(invalidEnumValues)('rejects project preset $label at the exact enum path', ({ preset }) => {
+  const p = { ...project(), presetId: preset };
+  expect(() => parseProject(p, definitions)).toThrow(/^project\.presetId: /);
+});
+it.each(invalidEnumValues)('rejects planned page kind $label at the exact enum path', ({ kind }) => {
+  const p = project();
+  const input = { ...p, pagePlan: { ...p.pagePlan, pages: [{ ...p.pagePlan.pages[0]!, kind }] } };
+  expect(() => parseProject(input, definitions)).toThrow(/^project\.pagePlan\.pages\[0\]\.kind: /);
+});
+it.each<PresetId>(['minimal-saas', 'developer-editorial', 'enterprise-data'])('preserves valid project preset %s', presetId => {
+  const p = { ...project(), presetId };
+  expect(parseProject(JSON.parse(JSON.stringify(p)), definitions)).toEqual(p);
+});
+it.each<PageKind>(['marketing', 'article', 'listing', 'detail', 'account', 'dashboard'])('preserves valid planned page kind %s', kind => {
+  const p = project();
+  p.pagePlan.pages[0]!.kind = kind;
+  expect(parseProject(JSON.parse(JSON.stringify(p)), definitions)).toEqual(p);
+});
 
 it('roundtrips the complete empty versioned project', () => {
   const p = createProject('Roundtrip');

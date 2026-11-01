@@ -24,7 +24,7 @@ export function parseProject(input: unknown, definitions: readonly ComponentDefi
     keys(input.targetStack, ['framework', 'language', 'ui'], `${p}.targetStack`);
     for (const field of ['framework', 'language', 'ui']) text(input.targetStack[field], `${p}.targetStack.${field}`, true);
   }
-  check(['minimal-saas', 'developer-editorial', 'enterprise-data'].includes(String(input.presetId)), `${p}.presetId`, 'unknown preset');
+  check(typeof input.presetId === 'string' && ['minimal-saas', 'developer-editorial', 'enterprise-data'].includes(input.presetId), `${p}.presetId`, 'unknown preset');
   check(typeof input.planConfirmed === 'boolean', `${p}.planConfirmed`, 'expected boolean');
   if (input.sourceVariantId !== null) text(input.sourceVariantId, `${p}.sourceVariantId`, true);
   array(input.cart, `${p}.cart`);
@@ -41,7 +41,7 @@ export function parseProject(input: unknown, definitions: readonly ComponentDefi
     const path = `${p}.pagePlan.pages[${i}]`;
     object(page, path); keys(page, ['id', 'title', 'kind'], path);
     text(page.id, `${path}.id`, true); text(page.title, `${path}.title`);
-    check(['marketing', 'article', 'listing', 'detail', 'account', 'dashboard'].includes(String(page.kind)), `${path}.kind`, 'unknown page kind');
+    check(typeof page.kind === 'string' && ['marketing', 'article', 'listing', 'detail', 'account', 'dashboard'].includes(page.kind), `${path}.kind`, 'unknown page kind');
     check(!pageIds.has(page.id), `${path}.id`, 'duplicate page id'); pageIds.add(page.id);
   });
   object(input.pagePlan.assignments, `${p}.pagePlan.assignments`);

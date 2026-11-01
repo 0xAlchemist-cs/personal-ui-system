@@ -1,0 +1,62 @@
+﻿
+> personal-ui-showcase@0.1.0 test
+> vitest run src/features/studio/document
+
+
+ RUN  v5.0.5 C:/Users/Lenovo/orca/workspaces/personal-ui-systerm/ui-studio-m00-core/showcase/app
+
+ ❯ src/features/studio/document/project.test.ts (55 tests | 4 failed) 33ms
+   × rejects project preset singleton array at the exact enum path 9ms
+   × rejects project preset nested array at the exact enum path 1ms
+   × rejects planned page kind singleton array at the exact enum path 1ms
+   × rejects planned page kind nested array at the exact enum path 1ms
+System.Management.Automation.RemoteException
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 4 ⎯⎯⎯⎯⎯⎯⎯
+System.Management.Automation.RemoteException
+ FAIL  src/features/studio/document/project.test.ts > rejects project preset singleton array at the exact enum path
+ FAIL  src/features/studio/document/project.test.ts > rejects project preset nested array at the exact enum path
+AssertionError: expected [Function] to throw an error
+System.Management.Automation.RemoteException
+- Expected:
+null
+System.Management.Automation.RemoteException
++ Received:
+undefined
+System.Management.Automation.RemoteException
+ ❯ src/features/studio/document/project.test.ts:20:46
+     18| it.each(invalidEnumValues)('rejects project preset $label at the exact…
+     19|   const p = { ...project(), presetId: preset };
+     20|   expect(() => parseProject(p, definitions)).toThrow(/^project\.preset…
+       |                                              ^
+     21| });
+     22| it.each(invalidEnumValues)('rejects planned page kind $label at the ex…
+System.Management.Automation.RemoteException
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/4]⎯
+System.Management.Automation.RemoteException
+ FAIL  src/features/studio/document/project.test.ts > rejects planned page kind singleton array at the exact enum path
+ FAIL  src/features/studio/document/project.test.ts > rejects planned page kind nested array at the exact enum path
+AssertionError: expected [Function] to throw an error
+System.Management.Automation.RemoteException
+- Expected:
+null
+System.Management.Automation.RemoteException
++ Received:
+undefined
+System.Management.Automation.RemoteException
+ ❯ src/features/studio/document/project.test.ts:25:50
+     23|   const p = project();
+     24|   const input = { ...p, pagePlan: { ...p.pagePlan, pages: [{ ...p.page…
+     25|   expect(() => parseProject(input, definitions)).toThrow(/^project\.pa…
+       |                                                  ^
+     26| });
+     27| it.each<PresetId>(['minimal-saas', 'developer-editorial', 'enterprise-…
+System.Management.Automation.RemoteException
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/4]⎯
+System.Management.Automation.RemoteException
+
+ Test Files  1 failed | 1 passed (2)
+      Tests  4 failed | 58 passed (62)
+   Start at  20:24:01
+   Duration  454ms (transform 38%, import 35%, tests 19%, worker 8%)
+
+EXIT_CODE=1

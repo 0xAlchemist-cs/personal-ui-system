@@ -1,0 +1,15 @@
+﻿{
+  "staticSchemaCompiled": true,
+  "emptyProjectSchemaAndParser": true,
+  "retainedWorkingDocIndependentOfGlobalCartAndPagePlan": true,
+  "staleSourceVariantAllowed": true,
+  "unknownVersionRejectedByBoth": true
+}
+project.presetId: rejected (project.presetId: unknown preset)
+project.pagePlan.pages[0].kind: rejected (project.pagePlan.pages[0].kind: unknown page kind)
+project.workingDoc.presetId: rejected (project.workingDoc.presetId: unknown preset)
+project.workingDoc.pages[0].kind: rejected (project.workingDoc.pages[0].kind: unknown kind)
+{
+  "acceptedInvalid": []
+}
+EXIT_CODE=0
