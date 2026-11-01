@@ -29,7 +29,7 @@ export function validateProps(component: string, value: unknown, path: string): 
     if (type === 'string') text(v, p);
     else if (type === 'boolean') check(typeof v === 'boolean', p, 'expected boolean');
     else if (field === 'columns') check(Number.isInteger(v) && Number(v) >= 1 && Number(v) <= 4, p, 'expected integer 1..4');
-    else if (field === 'size') check(['small', 'default', 'large'].includes(String(v)), p, 'unknown size');
+    else if (field === 'size') check(typeof v === 'string' && ['small', 'default', 'large'].includes(v), p, 'unknown size');
     else if (field === 'items') {
       array(v, p);
       check(v.length > 0, p, 'expected at least one tab');
@@ -40,7 +40,7 @@ export function validateProps(component: string, value: unknown, path: string): 
         text(tab.key, `${t}.key`, true); text(tab.label, `${t}.label`); text(tab.content, `${t}.content`);
         check(!seen.has(tab.key), `${t}.key`, 'duplicate key'); seen.add(tab.key);
       });
-      check(seen.has(String(value.initialActiveKey)), `${path}.initialActiveKey`, 'must reference an item key');
+      check(typeof value.initialActiveKey === 'string' && seen.has(value.initialActiveKey), `${path}.initialActiveKey`, 'must reference an item key');
     }
   }
 }
@@ -83,7 +83,7 @@ export function parseDocument(input: unknown): DesignDoc {
   object(input, p); keys(input, ['id', 'revision', 'presetId', 'sourceCart', 'pages', 'nodes'], p);
   text(input.id, `${p}.id`, true);
   check(Number.isInteger(input.revision) && Number(input.revision) >= 0, `${p}.revision`, 'expected nonnegative integer');
-  check(['minimal-saas', 'developer-editorial', 'enterprise-data'].includes(String(input.presetId)), `${p}.presetId`, 'unknown preset');
+  check(typeof input.presetId === 'string' && ['minimal-saas', 'developer-editorial', 'enterprise-data'].includes(input.presetId), `${p}.presetId`, 'unknown preset');
   array(input.sourceCart, `${p}.sourceCart`);
   const sources = new Map<string, CartItem>();
   input.sourceCart.forEach((item, i) => {
@@ -117,7 +117,7 @@ export function parseDocument(input: unknown): DesignDoc {
     object(page, path); keys(page, ['id', 'title', 'kind', 'rootNodeId'], path);
     text(page.id, `${path}.id`, true); text(page.title, `${path}.title`); text(page.rootNodeId, `${path}.rootNodeId`, true);
     check(!pageIds.has(page.id), `${path}.id`, 'duplicate page id'); pageIds.add(page.id);
-    check(['marketing', 'article', 'listing', 'detail', 'account', 'dashboard'].includes(String(page.kind)), `${path}.kind`, 'unknown kind');
+    check(typeof page.kind === 'string' && ['marketing', 'article', 'listing', 'detail', 'account', 'dashboard'].includes(page.kind), `${path}.kind`, 'unknown kind');
   });
   // Shape validation is finished; traverse once to check graph references and ownership.
   const doc = input as unknown as DesignDoc;

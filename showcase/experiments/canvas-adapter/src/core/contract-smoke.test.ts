@@ -2,7 +2,7 @@
 import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { M3ButtonPreview } from '../vendor/M3ButtonPreview';
-import type { DesignDoc, EditCommand, TrialCore } from '../contracts';
+import type { DesignDoc, EditCommand, Json, PageKind, PresetId, TrialCore } from '../contracts';
 import { trialCore, applyTrialEdit, parseTrialDocument, resolveTrialStyle, serializeTrialDocument } from './index';
 
 function fixture(): DesignDoc {
@@ -17,6 +17,62 @@ function fixture(): DesignDoc {
     },
   };
 }
+
+const invalidStringOptions: Json[] = [['small'], [['small']], [], null, false, 1, {}, 'Small', 'small ', 'unknown'];
+
+it.each(invalidStringOptions)('rejects decoded non-string or unknown enum value %# at import', value => {
+  const doc = fixture();
+  // Serialize/decode so these are external JSON values, outside the DesignDoc type.
+  const input = JSON.parse(JSON.stringify(doc));
+  input.presetId = Array.isArray(value) && value.length ? ['minimal-saas'] : value;
+  expect(() => parseTrialDocument(input)).toThrow('document.presetId');
+  input.presetId = doc.presetId;
+  input.pages[0].kind = Array.isArray(value) && value.length ? ['dashboard'] : value;
+  expect(() => parseTrialDocument(input)).toThrow('document.pages[0].kind');
+});
+
+it.each(invalidStringOptions)('rejects LoadingIndicator size %# in source snapshots, node props and set-props', size => {
+  const doc = fixture();
+  doc.sourceCart[0]!.componentId = 'LoadingIndicator';
+  doc.sourceCart[0]!.props = { label: 'Loading', size: 'default' };
+  doc.nodes.button!.componentId = 'LoadingIndicator';
+  doc.nodes.button!.props = { label: 'Loading', size: 'default' };
+  const input = JSON.parse(JSON.stringify(doc));
+  input.sourceCart[0].props.size = size;
+  expect(() => parseTrialDocument(input)).toThrow('document.sourceCart[0].props.size');
+  input.sourceCart[0].props.size = 'default';
+  input.nodes.button.props.size = size;
+  expect(() => parseTrialDocument(input)).toThrow('document.nodes.button.props.size');
+
+  const parsed = parseTrialDocument(doc);
+  const before = serializeTrialDocument(parsed);
+  expect(() => applyTrialEdit(parsed, { type: 'set-props', nodeId: 'button', patch: { size } })).toThrow('command.set-props.patch.size');
+  expect(serializeTrialDocument(parsed)).toBe(before);
+});
+
+it('preserves every allowed preset, page kind and loading size through import and edits', () => {
+  const doc = fixture();
+  for (const presetId of ['minimal-saas', 'developer-editorial', 'enterprise-data'] satisfies PresetId[]) {
+    expect(parseTrialDocument({ ...doc, presetId }).presetId).toBe(presetId);
+  }
+  for (const kind of ['marketing', 'article', 'listing', 'detail', 'account', 'dashboard'] satisfies PageKind[]) {
+    expect(parseTrialDocument({ ...doc, pages: [{ ...doc.pages[0]!, kind }] }).pages[0]!.kind).toBe(kind);
+  }
+  doc.sourceCart[0]!.componentId = 'LoadingIndicator';
+  doc.nodes.button!.componentId = 'LoadingIndicator';
+  for (const size of ['small', 'default', 'large']) {
+    doc.sourceCart[0]!.props = { label: 'Loading', size };
+    doc.nodes.button!.props = { label: 'Loading', size };
+    const parsed = parseTrialDocument(JSON.parse(JSON.stringify(doc)));
+    expect(parsed).toEqual(doc);
+    const nextSize = size === 'large' ? 'small' : 'large';
+    const edited = applyTrialEdit(parsed, { type: 'set-props', nodeId: 'button', patch: { size: nextSize } });
+    expect(edited.nodes.button!.props.size).toBe(nextSize);
+    expect(parsed.nodes.button!.props.size).toBe(size);
+    expect(edited.revision).toBe(parsed.revision + 1);
+    expect(parseTrialDocument(JSON.parse(serializeTrialDocument(edited)))).toEqual(edited);
+  }
+});
 it('exposes the frozen port with real entry points', () => {
   const port: TrialCore = trialCore;
   expect(port).toEqual({ parseTrialDocument, serializeTrialDocument, applyTrialEdit, resolveTrialStyle });
@@ -107,7 +163,13 @@ it('validates Tabs keys and excludes runtime state at the boundary', () => {
   const props = { items: [{ key: 'one', label: 'One', content: 'First' }], initialActiveKey: 'one' };
   doc.sourceCart[0]!.componentId = 'Tabs'; doc.sourceCart[0]!.props = props;
   doc.nodes.button!.componentId = 'Tabs'; doc.nodes.button!.props = props;
-  expect(parseTrialDocument(doc).nodes.button!.props).toEqual(props);
+  const parsed = parseTrialDocument(doc);
+  expect(parsed.nodes.button!.props).toEqual(props);
+  doc.nodes.button!.props = { ...props, initialActiveKey: ['one'] };
+  expect(() => parseTrialDocument(JSON.parse(JSON.stringify(doc)))).toThrow('document.nodes.button.props.initialActiveKey');
+  expect(() => applyTrialEdit(parsed, {
+    type: 'set-props', nodeId: 'button', patch: { initialActiveKey: ['one'] },
+  })).toThrow('command.set-props.patch.initialActiveKey');
   doc.nodes.button!.props = { ...props, initialActiveKey: 'missing' };
   expect(() => parseTrialDocument(doc)).toThrow('initialActiveKey');
   expect(() => parseTrialDocument({ ...fixture(), selection: 'button' })).toThrow('document.selection');
