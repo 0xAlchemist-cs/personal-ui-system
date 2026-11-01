@@ -1,0 +1,22 @@
+Command: npm.cmd run check --prefix C:/Users/Lenovo/.codex/visualizations/2026/10/22/01a16433-a0fc-7a63-8b66-f7d302ad1593/p02-t5/tools/quality -- --root C:\Users\Lenovo\orca\workspaces\personal-ui-systerm\ui-studio-m00-core
+Base HEAD: f150dca17f9918c164f8f3a6f3d739a8c5d45c69 plus A3 evidence-format changes
+
+
+> personal-ui-quality@0.1.0 check
+> node --experimental-strip-types check.mjs --root C:\Users\Lenovo\orca\workspaces\personal-ui-systerm\ui-studio-m00-core
+
+{
+  "ok": true,
+  "counts": {
+    "markdown": 90,
+    "json": 94,
+    "yaml": 5,
+    "briefs": 3,
+    "presets": 3,
+    "localLinks": 788
+  },
+  "errors": [],
+  "scope": "Owned JSON/YAML, full Brief Draft 2020-12, all preset Token graphs and Markdown file targets. Preserved .agents and docs/imports bodies excluded; heading anchors and remote URLs not fetched."
+}
+
+Process exit code: 0

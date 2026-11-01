@@ -1,0 +1,5 @@
+Staged Git blob equals original A0 Git blob minus EF BB BF: true
+JSON semantic equality: true
+Staged bytes: 407
+Staged SHA-256: 8751c6a4d5a013ac386b6e22b525baa56430f99b11c5b5a978870ba4d51ad5d7
+Process exit code: 0

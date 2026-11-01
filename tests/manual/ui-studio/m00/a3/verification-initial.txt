@@ -1,0 +1,25 @@
+Command: node tests/manual/ui-studio/m00/a3/verify-bom.mjs
+
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+
+  assert.ok(resulting.equals(original.subarray(3)))
+
+    at file:///C:/Users/Lenovo/orca/workspaces/personal-ui-systerm/ui-studio-m00-core/tests/manual/ui-studio/m00/a3/verify-bom.mjs:12:8
+    at ModuleJob.run (node:internal/modules/esm/module_job:343:25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:681:26)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5) {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v22.23.4
+
+Process exit code: 1

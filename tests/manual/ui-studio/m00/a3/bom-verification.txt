@@ -1,0 +1,20 @@
+Command: node tests/manual/ui-studio/m00/a3/verify-bom.mjs
+
+{
+  "file": "tests/manual/ui-studio/m00/a0/environment.json",
+  "originalCommit": "c99f5155e4e086ce87e5157379477be104b8ecf7",
+  "originalGitBlobBytes": 410,
+  "originalGitBlobSHA256": "a590bac5d25d075f5ac34d37f630148abea4dd50a34f60264dd76a49fd968982",
+  "resultingGitBlobBytes": 407,
+  "resultingGitBlobSHA256": "8751c6a4d5a013ac386b6e22b525baa56430f99b11c5b5a978870ba4d51ad5d7",
+  "workingCopyLineEndings": "CRLF preserved; Git stores LF",
+  "originalBytes": 421,
+  "resultingBytes": 418,
+  "originalSHA256": "861e300791748f637e1756279e13ca4a1d8e1a4e182a7dac6cd7d4510bf4f8a5",
+  "resultingSHA256": "827c444d586665e7103b66d01c784aa41cf2c859d76cbf1b5e345342c2763024",
+  "removedHex": "efbbbf",
+  "remainingBytesIdentical": true,
+  "semanticEquality": true
+}
+
+Process exit code: 0
