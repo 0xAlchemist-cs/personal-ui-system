@@ -1,0 +1,54 @@
+﻿
+> ui-studio-canvas-adapter-trial@0.0.0 test
+> vitest run
+
+
+ RUN  v5.0.5 C:/Users/Lenovo/orca/workspaces/personal-ui-systerm/ui-studio-m00-core/showcase/experiments/canvas-adapter
+
+ ❯ src/core/contract-smoke.test.ts (51 tests | 2 failed) 51ms
+   × reuses a source snapshot when decoded object fields have a different order 7ms
+   × compares nested Tabs snapshot values independently of object field order 1ms
+npm.cmd : 
+所在位置 行:2 字符: 88
++ ... l; $a4Log = & npm.cmd run test --prefix showcase/experiments/canvas-a ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/core/contract-smoke.test.ts > reuses a source snapshot when decoded object fields have a different order
+Error: command.insert.item.id: conflicting source snapshot
+ ❯ check src/core/parse.ts:5:21
+      3|
+      4| export function check(value: unknown, path: string, message: string): …
+      5|   if (!value) throw new Error(`${path}: ${message}`);
+       |                     ^
+      6| }
+      7| function object(value: unknown, path: string): asserts value is Record…
+ ❯ applyTrialEdit src/core/index.ts:55:9
+ ❯ src/core/contract-smoke.test.ts:187:20
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ FAIL  src/core/contract-smoke.test.ts > compares nested Tabs snapshot values independently of object field order
+Error: command.insert.item.id: conflicting source snapshot
+ ❯ check src/core/parse.ts:5:21
+      3|
+      4| export function check(value: unknown, path: string, message: string): …
+      5|   if (!value) throw new Error(`${path}: ${message}`);
+       |                     ^
+      6| }
+      7| function object(value: unknown, path: string): asserts value is Record…
+ ❯ applyTrialEdit src/core/index.ts:55:9
+ ❯ src/core/contract-smoke.test.ts:202:20
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  2 failed | 49 passed (51)
+   Start at  17:50:33
+   Duration  1.85s (import 50%, transform 36%, worker 7%, tests 6%)
+
+EXIT_CODE=1

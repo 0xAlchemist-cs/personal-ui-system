@@ -1,4 +1,4 @@
-import type { DesignDoc, Device, DocNode, EditCommand, StylePatch, TrialCore } from '../contracts';
+import type { DesignDoc, Device, DocNode, EditCommand, Json, StylePatch, TrialCore } from '../contracts';
 import { validateProps, validateStyle, validateNodeStyles, parseDocument, validateCartItem, check } from './parse';
 
 export const parseTrialDocument = parseDocument;
@@ -52,7 +52,15 @@ export function applyTrialEdit(doc: DesignDoc, command: EditCommand): DesignDoc 
         check(page && descendants(page.rootNodeId).includes(parent.id), `${path}.pageId`, 'parent must belong to page');
         validateCartItem(command.item, `${path}.item`);
         const existing = sourceCart.find(i => i.id === command.item.id);
-        check(!existing || JSON.stringify(existing) === JSON.stringify(command.item), `${path}.item.id`, 'conflicting source snapshot');
+        // JSON object field order is not part of a source snapshot; array order is.
+        const sameValue = (left: Json, right: Json): boolean => {
+          if (left === right) return true;
+          if (left === null || right === null || typeof left !== 'object' || typeof right !== 'object') return false;
+          if (Array.isArray(left)) return Array.isArray(right) && left.length === right.length && left.every((value, i) => sameValue(value, right[i]!));
+          if (Array.isArray(right)) return false;
+          return Object.keys(left).length === Object.keys(right).length && Object.entries(left).every(([key, value]) => Object.hasOwn(right, key) && sameValue(value, right[key]!));
+        };
+        check(!existing || sameValue(existing, command.item), `${path}.item.id`, 'conflicting source snapshot');
         if (!existing) sourceCart = [...sourceCart, structuredClone(command.item)];
         id = `${command.item.id}-node`;
         for (let suffix = 2; Object.hasOwn(nodes, id); suffix++) id = `${command.item.id}-node-${suffix}`;

@@ -179,3 +179,37 @@ it('rejects conflicting source snapshots and wrong insertion page', () => {
   expect(() => applyTrialEdit(doc, { type: 'insert', pageId: 'missing', parentId: 'root', index: 0, item })).toThrow('pageId');
   expect(() => applyTrialEdit(doc, { type: 'insert', pageId: 'page', parentId: 'root', index: 0, item: { ...item, props: { ...item.props, label: 'Different' } } })).toThrow('item.id');
 });
+
+it('reuses a source snapshot when decoded object fields have a different order', () => {
+  const doc = parseTrialDocument(fixture());
+  const before = serializeTrialDocument(doc);
+  const item = JSON.parse('{"props":{"disabled":false,"label":"Save"},"variantId":"default","componentId":"Button","id":"source"}');
+  const inserted = applyTrialEdit(doc, { type: 'insert', pageId: 'page', parentId: 'root', index: 0, item });
+  expect(inserted.sourceCart).toHaveLength(1);
+  expect(inserted.nodes['source-node']!.sourceCartId).toBe('source');
+  expect(inserted.revision).toBe(1);
+  expect(serializeTrialDocument(doc)).toBe(before);
+  expect(parseTrialDocument(JSON.parse(serializeTrialDocument(inserted)))).toEqual(inserted);
+});
+
+it('compares nested Tabs snapshot values independently of object field order', () => {
+  const doc = fixture();
+  const props = { items: [{ key: 'one', label: 'One', content: 'First' }, { key: 'two', label: 'Two', content: 'Second' }], initialActiveKey: 'one' };
+  doc.sourceCart[0] = { id: 'source', componentId: 'Tabs', variantId: 'default', props };
+  doc.nodes.button = { ...doc.nodes.button!, componentId: 'Tabs', props };
+  const parsed = parseTrialDocument(doc);
+  const item = { ...parsed.sourceCart[0]!, props: { initialActiveKey: 'one', items: props.items.map(tab => ({ content: tab.content, label: tab.label, key: tab.key })) } };
+  const inserted = applyTrialEdit(parsed, { type: 'insert', pageId: 'page', parentId: 'root', index: 0, item });
+  expect(inserted.sourceCart).toHaveLength(1);
+  expect(inserted.nodes['source-node']!.props).toEqual(props);
+  expect(parseTrialDocument(JSON.parse(serializeTrialDocument(inserted)))).toEqual(inserted);
+  const before = serializeTrialDocument(parsed);
+  for (const conflicting of [
+    { ...item, variantId: 'other' },
+    { ...item, props: { ...item.props, items: [...item.props.items].reverse() } },
+    { ...item, props: { ...item.props, items: [{ ...item.props.items[0]!, content: 'Changed' }, item.props.items[1]!] } },
+  ]) {
+    expect(() => applyTrialEdit(parsed, { type: 'insert', pageId: 'page', parentId: 'root', index: 0, item: conflicting })).toThrow('command.insert.item.id');
+    expect(serializeTrialDocument(parsed)).toBe(before);
+  }
+});
