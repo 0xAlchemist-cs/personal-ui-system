@@ -1,0 +1,16 @@
+
+> ui-studio-canvas-adapter-trial@0.0.0 build
+> npm run typecheck && vite build
+
+
+> ui-studio-canvas-adapter-trial@0.0.0 typecheck
+> tsc --noEmit
+
+node.exe : 'tsc' is not recognized as an internal or external command,
+所在位置 C:\Users\Lenovo\AppData\Roaming\npm\npm.ps1:16 字符: 5
++     & "$basedir/node$exe"  "$basedir/node_modules/npm/bin/npm-cli.js" ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ('tsc' is not re...ternal command,:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+operable program or batch file.

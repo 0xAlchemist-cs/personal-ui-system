@@ -1,0 +1,42 @@
+// lib/tokens.ts:6-22
+export const H = 56; // M3 medium button height (dp)
+
+/** The five button sizes M3 Expressive names, and what each one is made of: the height,
+ *  the padding on either side, the gap between icon and label, the icon and the label.
+ *  A height between two steps takes values between theirs, so the slider stays M3-shaped
+ *  the whole way rather than only on the five stops. */
+export const BUTTON_SIZES = [
+  { key: "xs", h: 32, padX: 12, gap: 8, icon: 20, font: 14 },
+  { key: "s", h: 40, padX: 16, gap: 8, icon: 20, font: 14 },
+  { key: "m", h: 56, padX: 24, gap: 8, icon: 24, font: 16 },
+  { key: "l", h: 96, padX: 48, gap: 12, icon: 32, font: 24 },
+  { key: "xl", h: 136, padX: 64, gap: 16, icon: 40, font: 32 },
+] as const;
+export type ButtonSizeKey = (typeof BUTTON_SIZES)[number]["key"];
+export const BUTTON_H_MIN = BUTTON_SIZES[0].h;
+export const BUTTON_H_MAX = BUTTON_SIZES[BUTTON_SIZES.length - 1].h;
+export type ButtonMetrics = { h: number; padX: number; gap: number; icon: number; font: number };
+// lib/tokens.ts:560-575
+export function variantStyle(v: Variant, p: Palette): CSSProperties {
+  switch (v) {
+    case "filled":
+      return { background: p.primary, color: p.onPrimary, border: "none" };
+    case "tonal":
+      return { background: p.secondaryContainer, color: p.onSecondaryContainer, border: "none" };
+    case "elevated":
+      return { background: p.surfaceContainerLow, color: p.primary, border: "none" };
+    case "outlined":
+      return { background: "transparent", color: p.primary, border: `1px solid ${p.outline}` };
+    case "text":
+      return { background: "transparent", color: p.primary, border: "none" };
+  }
+}
+
+export function variantShadow(v: Variant): string {
+// lib/tokens.ts:2539-2544
+export function baseRadii(it: Item): Radii {
+  const s = KIND_SPEC[it.kind];
+  switch (it.kind) {
+    /* a button stays fully round whatever height it is given */
+    case "button":
+      return uniformRadii(scaleR(buttonHeightOf(it) / 2));

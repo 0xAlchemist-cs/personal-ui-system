@@ -1,0 +1,73 @@
+// components/M3Node.tsx:233-264
+  "switch",
+  "checkbox",
+  "radio",
+  "slider",
+  "text",
+  "divider",
+  "splitButton",
+  "fabMenu",
+  "carousel",
+];
+
+/** Padding follows M3: icon+label is tighter than label alone. */
+export function ButtonContent({ item }: { item: Item }) {
+  const w = useWeight();
+  const hasIcon = !!item.icon;
+  const hasLabel = item.label.trim().length > 0;
+  /* padding, gap, icon and label all come from the M3 size the height lands on;
+   * with no label the icon is centred instead, which makes the button a circle */
+  const m = buttonMetrics(buttonHeightOf(item));
+  const padX = hasLabel ? m.padX : Math.round((m.h - m.icon) / 2);
+  return (
+    <span
+      className="m3-size-ease"
+      style={{
+        display: "inline-flex",
+        alignItems: "center",
+        justifyContent: "center",
+        width: item.size ? "100%" : undefined,
+        boxSizing: "border-box",
+        gap: hasIcon && hasLabel ? m.gap : 0,
+        paddingLeft: padX,
+        paddingRight: padX,
+// components/M3Node.tsx:1943-1991
+/** Plain (non-animated) rendering of a part; used where frames must be deterministic. */
+export function M3Static({
+  item,
+  palette,
+  radii,
+  style,
+}: {
+  item: Item;
+  palette: Palette;
+  radii?: Radii;
+  style?: React.CSSProperties;
+}) {
+  const r = radii ?? baseRadii(item);
+  const size = sizeOf(item, {});
+  const measured = isMeasured(item);
+  const clips = !NO_BOX.includes(item.kind) && !menuOpen(item) && item.kind !== "textField" && item.kind !== "select";
+  return (
+    <div
+      style={{
+        ...boxStyle(item, palette),
+        width: measured ? undefined : size.w,
+        height: size.h,
+        display: measured ? "inline-flex" : "block",
+        alignItems: "center",
+        overflow: clips ? "hidden" : "visible",
+        boxSizing: "border-box",
+        boxShadow: shadowOf(item),
+        borderTopLeftRadius: r.tl,
+        borderTopRightRadius: r.tr,
+        borderBottomLeftRadius: r.bl,
+        borderBottomRightRadius: r.br,
+        flex: "0 0 auto",
+        ...style,
+      }}
+    >
+      <Body item={item} p={palette} />
+    </div>
+  );
+}

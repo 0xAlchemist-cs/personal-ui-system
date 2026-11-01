@@ -1,0 +1,80 @@
+{
+  "repository": "https://github.com/lnkiai/m3e-canvas",
+  "commit": "49378e1e35f5de6aaadfcd3f852eeb0edffdbb95",
+  "inspected": [
+    {
+      "path": "components/M3Node.tsx",
+      "blob": "6974da39b554423f6ba03a9c60ab2a105c7da13a"
+    },
+    {
+      "path": "components/Preview.tsx",
+      "blob": "e5a2b11988f449e5df86dcd3043fd9a617a5e7c8"
+    },
+    {
+      "path": "lib/tokens.ts",
+      "blob": "3ff11e1d157749232685dc675c65bd2ec32151f1"
+    },
+    {
+      "path": "lib/prompt.ts",
+      "blob": "6c5552d6957552a8c2d2f7f74773419fce7605c8"
+    },
+    {
+      "path": "lib/project.ts",
+      "blob": "d63ef3fd4ee0e9b87e108811d3649e10c4383802"
+    },
+    {
+      "path": "app/Editor.tsx",
+      "blob": "4973d813cb674133bb55af1ddd65588dc747d0ec"
+    },
+    {
+      "path": "app/page.tsx",
+      "blob": "d7295fe2927081374df855fecd1df627a00a13e6"
+    },
+    {
+      "path": "app/layout.tsx",
+      "blob": "5b8fda475ad488883ffd8a65f84e02874f11a87c"
+    },
+    {
+      "path": "app/globals.css",
+      "blob": "f947639667148614f8277771fbdb47e5c6a97542"
+    },
+    {
+      "path": "LICENSE",
+      "blob": "9e3a5f37e2b3dc5afe973089bc239a4eb8898b4a"
+    },
+    {
+      "path": "NOTICE",
+      "blob": "c29d423adf8593cddd3a7272c54e90b6bc83fb36"
+    },
+    {
+      "path": "package.json",
+      "blob": "5b02b73de9ea95d6fd61f4c7ade891c2d265cf9d"
+    }
+  ],
+  "excerpts": {
+    "components/M3Node.tsx": [
+      [
+        233,
+        264
+      ],
+      [
+        1943,
+        1991
+      ]
+    ],
+    "lib/tokens.ts": [
+      [
+        6,
+        22
+      ],
+      [
+        560,
+        575
+      ],
+      [
+        2539,
+        2544
+      ]
+    ]
+  }
+}

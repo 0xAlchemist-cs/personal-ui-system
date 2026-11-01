@@ -1,0 +1,14 @@
+
+> ui-studio-canvas-adapter-trial@0.0.0 test:contract
+> vitest run src/core/contract-smoke.test.ts
+
+
+ RUN  v5.0.5 C:/Users/Lenovo/orca/workspaces/personal-ui-systerm/ui-studio-m00-core/showcase/experiments/canvas-adapter
+
+
+ Test Files  1 passed (1)
+      Tests  28 passed (28)
+   Start at  11:16:33
+   Duration  516ms (import 51%, transform 28%, tests 15%, worker 6%)
+
+exit: 0
