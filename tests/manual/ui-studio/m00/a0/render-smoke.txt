@@ -1,0 +1,6 @@
+Browser: 151.0.7922.34
+PASS shell 1440x900; no page errors; no horizontal overflow
+PASS shell 768x1024; no page errors; no horizontal overflow
+PASS shell 375x812; no page errors; no horizontal overflow
+
+EXIT_CODE=0

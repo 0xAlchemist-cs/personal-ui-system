@@ -1,0 +1,19 @@
+
+> ui-studio-canvas-adapter-trial@0.0.0 build
+> npm run typecheck && vite build
+
+
+> ui-studio-canvas-adapter-trial@0.0.0 typecheck
+> tsc --noEmit
+
+vite v8.3.5 building client environment for production...
+transforming...
+✓ 16 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                  0.34 kB │ gzip:  0.25 kB
+dist/assets/index-BeSaCTfS.js  220.11 kB │ gzip: 68.81 kB
+
+✓ built in 173ms
+
+EXIT_CODE=0

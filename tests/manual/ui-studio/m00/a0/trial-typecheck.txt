@@ -1,0 +1,6 @@
+
+> ui-studio-canvas-adapter-trial@0.0.0 typecheck
+> tsc --noEmit
+
+
+EXIT_CODE=0

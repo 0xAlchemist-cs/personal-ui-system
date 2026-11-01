@@ -1,0 +1,14 @@
+
+> personal-ui-showcase@0.1.0 test
+> vitest run
+
+node.exe : 'vitest' is not recognized as an internal or external command,
+所在位置 C:\Users\Lenovo\AppData\Roaming\npm\npm.ps1:16 字符: 5
++     & "$basedir/node$exe"  "$basedir/node_modules/npm/bin/npm-cli.js" ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ('vitest' is not...ternal command,:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+operable program or batch file.
+
+EXIT_CODE=1
