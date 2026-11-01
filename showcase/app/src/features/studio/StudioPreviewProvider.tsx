@@ -21,7 +21,8 @@ export function StudioPreviewProvider({ presetId, children }: PropsWithChildren<
     `--pui-${key.replaceAll('.', '-').replace(/[A-Z]/g, letter => `-${letter.toLowerCase()}`)}`, value,
   ])) as CSSProperties;
   return <ConfigProvider locale={zhCN} button={{ autoInsertSpace: false }} theme={{ ...createAntdTheme(tokens), inherit: false,
-    algorithm: presetId === 'developer-editorial' ? theme.darkAlgorithm : theme.defaultAlgorithm }}>
+    algorithm: presetId === 'developer-editorial' ? theme.darkAlgorithm : theme.defaultAlgorithm,
+    components: { Progress: { defaultColor: tokens['color.accent'] } } }}>
     <div className="studio-theme" data-preset={presetId} style={variables}>{children}</div>
   </ConfigProvider>;
 }

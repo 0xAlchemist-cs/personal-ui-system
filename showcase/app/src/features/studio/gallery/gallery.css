@@ -1,5 +1,6 @@
 .studio-theme { color: var(--pui-color-text); background: var(--pui-color-surface); font-family: var(--pui-font-body); font-size: var(--pui-text-body); line-height: var(--pui-line-body); color-scheme: light; }
 .studio-theme[data-preset="developer-editorial"] { color-scheme: dark; }
+.studio-theme[data-preset="developer-editorial"] .ant-btn-link { text-decoration: underline; text-underline-offset: 3px; }
 .studio-theme h2, .studio-theme h3 { font-family: var(--pui-font-heading); }
 .studio-theme h2 { font-size: var(--pui-text-title); line-height: 1.25; margin: 0 0 var(--pui-space-group); overflow-wrap: anywhere; }
 .studio-theme h3 { margin: var(--pui-space-group) 0 var(--pui-space-inline); }
