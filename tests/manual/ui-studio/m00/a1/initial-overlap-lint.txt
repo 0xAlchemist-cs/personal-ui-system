@@ -1,12 +1,11 @@
-
-> ui-studio-canvas-adapter-trial@0.0.0 lint
-> oxlint --deny-warnings src vite.config.ts vitest.config.ts
-
-node.exe : 'oxlint' is not recognized as an internal or external command,
-所在位置 C:\Users\Lenovo\AppData\Roaming\npm\npm.ps1:16 字符: 5
-+     & "$basedir/node$exe"  "$basedir/node_modules/npm/bin/npm-cli.js" ...
-+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : NotSpecified: ('oxlint' is not...ternal command,:String) [], RemoteException
-    + FullyQualifiedErrorId : NativeCommandError
- 
-operable program or batch file.
+> ui-studio-canvas-adapter-trial@0.0.0 lint
+> oxlint --deny-warnings src vite.config.ts vitest.config.ts
+
+node.exe : 'oxlint' is not recognized as an internal or external command,
+所在位置 C:\Users\Lenovo\AppData\Roaming\npm\npm.ps1:16 字符: 5
++     & "$basedir/node$exe"  "$basedir/node_modules/npm/bin/npm-cli.js" ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ('oxlint' is not...ternal command,:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+operable program or batch file.

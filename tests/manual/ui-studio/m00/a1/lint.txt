@@ -1,5 +1,4 @@
-
-> ui-studio-canvas-adapter-trial@0.0.0 lint
-> oxlint --deny-warnings src vite.config.ts vitest.config.ts
-
-exit: 0
+> ui-studio-canvas-adapter-trial@0.0.0 lint
+> oxlint --deny-warnings src vite.config.ts vitest.config.ts
+
+exit: 0

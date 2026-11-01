@@ -1,14 +1,13 @@
-
-> ui-studio-canvas-adapter-trial@0.0.0 test
-> vitest run
-
-
- RUN  v5.0.5 C:/Users/Lenovo/orca/workspaces/personal-ui-systerm/ui-studio-m00-core/showcase/experiments/canvas-adapter
-
-
- Test Files  1 passed (1)
-      Tests  28 passed (28)
-   Start at  11:16:31
-   Duration  670ms (import 47%, transform 42%, tests 7%, worker 4%)
-
-exit: 0
+> ui-studio-canvas-adapter-trial@0.0.0 test
+> vitest run
+
+
+ RUN  v5.0.5 C:/Users/Lenovo/orca/workspaces/personal-ui-systerm/ui-studio-m00-core/showcase/experiments/canvas-adapter
+
+
+ Test Files  1 passed (1)
+      Tests  28 passed (28)
+   Start at  11:16:31
+   Duration  670ms (import 47%, transform 42%, tests 7%, worker 4%)
+
+exit: 0
