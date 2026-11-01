@@ -34,8 +34,36 @@ boundary, rejecting invalid data with field paths; serialize only the DesignDoc;
 apply commands immutably with revision + 1; resolve base style plus only the requested
 device override. The core contains no React state or DOM. Command constraints and
 field ranges follow the linked contract. Internal typed operations do not repeat
-full import validation. No registry API is added in A0; trial component IDs must be
-documented by the implementation and unknown IDs rejected at import.
+full import validation. No registry API is added in A0; unknown IDs are rejected
+at import against the frozen trial ID list below.
+
+### Shared fixture and prop manifest
+
+[fixture-manifest.json](fixture-manifest.json) is frozen shared interface data for
+A1 parsing and B1 fixtures; neither worker changes it without a coordinator
+instruction. It is a small JSON field/default inventory, not a runtime registry
+or JSON Schema engine. Exact case-sensitive IDs and editable design props:
+
+| ID | Required JSON props |
+| --- | --- |
+| `Button`, `M3Button` | `label: string`, `disabled: boolean` |
+| `Tabs` | `items: {key: string, label: string, content: string}[]`, `initialActiveKey: string` |
+| `EditDialog` | `label: string`, `name: string`, `email: string` |
+| `LoadingIndicator` | `label: string`, `size: 'small' | 'default' | 'large'` |
+| `layout.row`, `layout.column`, `layout.free` | empty object |
+| `layout.grid` | `columns: integer` (1 to 4) |
+
+Manifest `defaults` are the exact initial props used when constructing fixtures
+or inserting items. Imported props must contain every declared field and no
+unknown fields; parsing does not silently fill missing fields or rewrite values.
+All string fields may be empty except Tabs keys and initialActiveKey. Tabs items
+must contain at least one item, keys must be unique and nonempty, and
+initialActiveKey must match an item. Dialog name/email are initial demo input
+values; email validity is checked by the running form on submit, not by design
+import. Current active tab, form edits, loading animation frame and dialog open
+state remain runtime-only. Colors/dimensions stay in StylePatch rather than
+inventing JSON props; free containers use fixed positive style width/height.
+All four layout IDs have sourceCartId null; leaf previews have no children.
 
 The frozen React boundary `src/vendor/M3ButtonPreview.tsx` exports
 `M3ButtonPreview` and `M3ButtonPreviewProps`: required `label: string`, optional

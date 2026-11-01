@@ -1,0 +1,24 @@
+{
+  "status": "A0 frozen interface data; no runtime registry implementation",
+  "components": [
+    { "id": "Button", "props": { "label": "string", "disabled": "boolean" }, "defaults": { "label": "Ant Design button", "disabled": false } },
+    { "id": "M3Button", "props": { "label": "string", "disabled": "boolean" }, "defaults": { "label": "Upstream M3 button", "disabled": false } },
+    {
+      "id": "Tabs",
+      "props": { "items": "Array<{key: string, label: string, content: string}>", "initialActiveKey": "string" },
+      "defaults": {
+        "items": [
+          { "key": "overview", "label": "Overview", "content": "Overview content" },
+          { "key": "details", "label": "Details", "content": "Details content" }
+        ],
+        "initialActiveKey": "overview"
+      }
+    },
+    { "id": "EditDialog", "props": { "label": "string", "name": "string", "email": "string" }, "defaults": { "label": "Edit member", "name": "Demo Member", "email": "demo@example.com" } },
+    { "id": "LoadingIndicator", "props": { "label": "string", "size": "'small' | 'default' | 'large'" }, "defaults": { "label": "Loading preview", "size": "default" } },
+    { "id": "layout.row", "props": {}, "defaults": {} },
+    { "id": "layout.column", "props": {}, "defaults": {} },
+    { "id": "layout.grid", "props": { "columns": "integer 1..4" }, "defaults": { "columns": 2 } },
+    { "id": "layout.free", "props": {}, "defaults": {} }
+  ]
+}

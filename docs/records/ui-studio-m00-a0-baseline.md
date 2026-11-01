@@ -27,6 +27,13 @@ props but renders an unavailable status. It does not claim an actual M3 componen
 The trial README specifies exact APIs, state separation, responsive semantics,
 two exclusive ownership sets and testing commands for A1/B1.
 
+Coordinator follow-up `msg_07ee17f138cf` arrived after the first local commit but
+before settlement. Added a frozen `fixture-manifest.json` with nine case-sensitive
+component IDs, exact editable JSON fields and initial defaults; README specifies
+required fields, import behavior and runtime-only values. This is shared
+interface data, not a runtime registry; contracts.ts remains unchanged. The
+manifest and local Markdown links were checked before the final local commit.
+
 ## Environment and actual checks
 
 Windows NT 10.0.26100, Node **v22.23.4**, npm **11.16.0**, host culture en-IE,
