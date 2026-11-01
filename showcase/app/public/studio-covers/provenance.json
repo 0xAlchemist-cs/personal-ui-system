@@ -1,0 +1,2325 @@
+{
+  "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+  "captureUrl": "http://127.0.0.1:6012/iframe.html?id=studio-gallery--cover-capture",
+  "browser": "156.0.8078.74",
+  "node": "v22.23.4",
+  "locale": "zh-CN",
+  "timezone": "UTC",
+  "reducedMotion": "reduce",
+  "records": [
+    {
+      "componentId": "Button",
+      "variantId": "default",
+      "presetId": "minimal-saas",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "label": "运行演示",
+        "disabled": false
+      },
+      "file": "showcase/app/public/studio-covers/Button.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "IconButton",
+      "variantId": "default",
+      "presetId": "minimal-saas",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "label": "收藏条目"
+      },
+      "file": "showcase/app/public/studio-covers/IconButton.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "TextInput",
+      "variantId": "default",
+      "presetId": "minimal-saas",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "label": "项目名称",
+        "initialValue": "个人工作台"
+      },
+      "file": "showcase/app/public/studio-covers/TextInput.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "TextArea",
+      "variantId": "default",
+      "presetId": "minimal-saas",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "label": "项目说明",
+        "initialValue": "整理可复用的界面组件。"
+      },
+      "file": "showcase/app/public/studio-covers/TextArea.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "Select",
+      "variantId": "default",
+      "presetId": "minimal-saas",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "label": "分类",
+        "initialValue": "设计"
+      },
+      "file": "showcase/app/public/studio-covers/Select.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "Checkbox",
+      "variantId": "default",
+      "presetId": "minimal-saas",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "label": "接收更新摘要",
+        "initialChecked": true
+      },
+      "file": "showcase/app/public/studio-covers/Checkbox.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "RadioGroup",
+      "variantId": "default",
+      "presetId": "minimal-saas",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "label": "阅读密度",
+        "initialValue": "舒适"
+      },
+      "file": "showcase/app/public/studio-covers/RadioGroup.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "Switch",
+      "variantId": "default",
+      "presetId": "minimal-saas",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "label": "通知",
+        "initialChecked": true
+      },
+      "file": "showcase/app/public/studio-covers/Switch.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "Slider",
+      "variantId": "default",
+      "presetId": "minimal-saas",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "label": "预览缩放",
+        "initialValue": 40
+      },
+      "file": "showcase/app/public/studio-covers/Slider.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "DatePicker",
+      "variantId": "default",
+      "presetId": "minimal-saas",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "label": "计划日期"
+      },
+      "file": "showcase/app/public/studio-covers/DatePicker.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "Tabs",
+      "variantId": "default",
+      "presetId": "minimal-saas",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "label": "项目概览",
+        "initialTab": "overview"
+      },
+      "file": "showcase/app/public/studio-covers/Tabs.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "Tag",
+      "variantId": "default",
+      "presetId": "minimal-saas",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "label": "待审核"
+      },
+      "file": "showcase/app/public/studio-covers/Tag.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "Avatar",
+      "variantId": "default",
+      "presetId": "minimal-saas",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "label": "林"
+      },
+      "file": "showcase/app/public/studio-covers/Avatar.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "Tooltip",
+      "variantId": "default",
+      "presetId": "minimal-saas",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "label": "查看说明",
+        "description": "此操作只影响本地演示。"
+      },
+      "file": "showcase/app/public/studio-covers/Tooltip.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "Skeleton",
+      "variantId": "default",
+      "presetId": "minimal-saas",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "initialLoading": true
+      },
+      "file": "showcase/app/public/studio-covers/Skeleton.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "Progress",
+      "variantId": "default",
+      "presetId": "minimal-saas",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "initialValue": 35
+      },
+      "file": "showcase/app/public/studio-covers/Progress.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "SiteHeader",
+      "variantId": "default",
+      "presetId": "minimal-saas",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "title": "界面笔记"
+      },
+      "file": "showcase/app/public/studio-covers/SiteHeader.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "SiteFooter",
+      "variantId": "default",
+      "presetId": "minimal-saas",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "title": "界面笔记"
+      },
+      "file": "showcase/app/public/studio-covers/SiteFooter.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "Hero",
+      "variantId": "default",
+      "presetId": "minimal-saas",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "title": "把界面想法变成可用的起点",
+        "description": "浏览真实组件，先体验，再选择。",
+        "composition": "split"
+      },
+      "file": "showcase/app/public/studio-covers/Hero.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "FeatureGrid",
+      "variantId": "default",
+      "presetId": "minimal-saas",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "title": "从真实体验开始",
+        "columns": 3
+      },
+      "file": "showcase/app/public/studio-covers/FeatureGrid.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "PricingSection",
+      "variantId": "default",
+      "presetId": "minimal-saas",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "title": "选择适合的使用方式"
+      },
+      "file": "showcase/app/public/studio-covers/PricingSection.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "FaqSection",
+      "variantId": "default",
+      "presetId": "minimal-saas",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "title": "开始之前"
+      },
+      "file": "showcase/app/public/studio-covers/FaqSection.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "ArticleList",
+      "variantId": "default",
+      "presetId": "minimal-saas",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "title": "最近的界面笔记"
+      },
+      "file": "showcase/app/public/studio-covers/ArticleList.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "ArticleDetail",
+      "variantId": "default",
+      "presetId": "minimal-saas",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "title": "让组件先回答一个问题",
+        "body": "好的组件先解释用途，再让人理解如何操作。文字、状态和反馈应当形成同一条清楚的路径。"
+      },
+      "file": "showcase/app/public/studio-covers/ArticleDetail.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "AuthorProfile",
+      "variantId": "default",
+      "presetId": "minimal-saas",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "title": "示例作者",
+        "description": "记录界面设计与前端工程的练习。"
+      },
+      "file": "showcase/app/public/studio-covers/AuthorProfile.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "NewsletterForm",
+      "variantId": "default",
+      "presetId": "minimal-saas",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "title": "订阅界面笔记"
+      },
+      "file": "showcase/app/public/studio-covers/NewsletterForm.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "SidebarNavigation",
+      "variantId": "default",
+      "presetId": "minimal-saas",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "title": "演示工作区"
+      },
+      "file": "showcase/app/public/studio-covers/SidebarNavigation.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "BreadcrumbBar",
+      "variantId": "default",
+      "presetId": "minimal-saas",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "title": "成员详情"
+      },
+      "file": "showcase/app/public/studio-covers/BreadcrumbBar.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "StatsOverview",
+      "variantId": "default",
+      "presetId": "minimal-saas",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "title": "演示成员概览"
+      },
+      "file": "showcase/app/public/studio-covers/StatsOverview.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "SearchFilters",
+      "variantId": "default",
+      "presetId": "minimal-saas",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "title": "查找演示成员"
+      },
+      "file": "showcase/app/public/studio-covers/SearchFilters.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "DataTable",
+      "variantId": "default",
+      "presetId": "minimal-saas",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "title": "演示成员"
+      },
+      "file": "showcase/app/public/studio-covers/DataTable.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "PaginationBar",
+      "variantId": "default",
+      "presetId": "minimal-saas",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "initialPage": 1
+      },
+      "file": "showcase/app/public/studio-covers/PaginationBar.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "EditDialog",
+      "variantId": "default",
+      "presetId": "minimal-saas",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "title": "编辑演示成员"
+      },
+      "file": "showcase/app/public/studio-covers/EditDialog.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "LoginForm",
+      "variantId": "default",
+      "presetId": "minimal-saas",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "title": "欢迎回来"
+      },
+      "file": "showcase/app/public/studio-covers/LoginForm.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "SettingsForm",
+      "variantId": "default",
+      "presetId": "minimal-saas",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "title": "个人偏好"
+      },
+      "file": "showcase/app/public/studio-covers/SettingsForm.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "ActivityFeed",
+      "variantId": "default",
+      "presetId": "minimal-saas",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "title": "近期演示活动"
+      },
+      "file": "showcase/app/public/studio-covers/ActivityFeed.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "Button",
+      "variantId": "default",
+      "presetId": "developer-editorial",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "label": "运行演示",
+        "disabled": false
+      },
+      "file": "tests/manual/ui-studio/m02/developer-editorial/Button.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "IconButton",
+      "variantId": "default",
+      "presetId": "developer-editorial",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "label": "收藏条目"
+      },
+      "file": "tests/manual/ui-studio/m02/developer-editorial/IconButton.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "TextInput",
+      "variantId": "default",
+      "presetId": "developer-editorial",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "label": "项目名称",
+        "initialValue": "个人工作台"
+      },
+      "file": "tests/manual/ui-studio/m02/developer-editorial/TextInput.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "TextArea",
+      "variantId": "default",
+      "presetId": "developer-editorial",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "label": "项目说明",
+        "initialValue": "整理可复用的界面组件。"
+      },
+      "file": "tests/manual/ui-studio/m02/developer-editorial/TextArea.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "Select",
+      "variantId": "default",
+      "presetId": "developer-editorial",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "label": "分类",
+        "initialValue": "设计"
+      },
+      "file": "tests/manual/ui-studio/m02/developer-editorial/Select.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "Checkbox",
+      "variantId": "default",
+      "presetId": "developer-editorial",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "label": "接收更新摘要",
+        "initialChecked": true
+      },
+      "file": "tests/manual/ui-studio/m02/developer-editorial/Checkbox.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "RadioGroup",
+      "variantId": "default",
+      "presetId": "developer-editorial",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "label": "阅读密度",
+        "initialValue": "舒适"
+      },
+      "file": "tests/manual/ui-studio/m02/developer-editorial/RadioGroup.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "Switch",
+      "variantId": "default",
+      "presetId": "developer-editorial",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "label": "通知",
+        "initialChecked": true
+      },
+      "file": "tests/manual/ui-studio/m02/developer-editorial/Switch.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "Slider",
+      "variantId": "default",
+      "presetId": "developer-editorial",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "label": "预览缩放",
+        "initialValue": 40
+      },
+      "file": "tests/manual/ui-studio/m02/developer-editorial/Slider.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "DatePicker",
+      "variantId": "default",
+      "presetId": "developer-editorial",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "label": "计划日期"
+      },
+      "file": "tests/manual/ui-studio/m02/developer-editorial/DatePicker.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "Tabs",
+      "variantId": "default",
+      "presetId": "developer-editorial",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "label": "项目概览",
+        "initialTab": "overview"
+      },
+      "file": "tests/manual/ui-studio/m02/developer-editorial/Tabs.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "Tag",
+      "variantId": "default",
+      "presetId": "developer-editorial",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "label": "待审核"
+      },
+      "file": "tests/manual/ui-studio/m02/developer-editorial/Tag.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "Avatar",
+      "variantId": "default",
+      "presetId": "developer-editorial",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "label": "林"
+      },
+      "file": "tests/manual/ui-studio/m02/developer-editorial/Avatar.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "Tooltip",
+      "variantId": "default",
+      "presetId": "developer-editorial",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "label": "查看说明",
+        "description": "此操作只影响本地演示。"
+      },
+      "file": "tests/manual/ui-studio/m02/developer-editorial/Tooltip.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "Skeleton",
+      "variantId": "default",
+      "presetId": "developer-editorial",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "initialLoading": true
+      },
+      "file": "tests/manual/ui-studio/m02/developer-editorial/Skeleton.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "Progress",
+      "variantId": "default",
+      "presetId": "developer-editorial",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "initialValue": 35
+      },
+      "file": "tests/manual/ui-studio/m02/developer-editorial/Progress.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "SiteHeader",
+      "variantId": "default",
+      "presetId": "developer-editorial",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "title": "界面笔记"
+      },
+      "file": "tests/manual/ui-studio/m02/developer-editorial/SiteHeader.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "SiteFooter",
+      "variantId": "default",
+      "presetId": "developer-editorial",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "title": "界面笔记"
+      },
+      "file": "tests/manual/ui-studio/m02/developer-editorial/SiteFooter.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "Hero",
+      "variantId": "default",
+      "presetId": "developer-editorial",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "title": "把界面想法变成可用的起点",
+        "description": "浏览真实组件，先体验，再选择。",
+        "composition": "split"
+      },
+      "file": "tests/manual/ui-studio/m02/developer-editorial/Hero.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "FeatureGrid",
+      "variantId": "default",
+      "presetId": "developer-editorial",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "title": "从真实体验开始",
+        "columns": 3
+      },
+      "file": "tests/manual/ui-studio/m02/developer-editorial/FeatureGrid.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "PricingSection",
+      "variantId": "default",
+      "presetId": "developer-editorial",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "title": "选择适合的使用方式"
+      },
+      "file": "tests/manual/ui-studio/m02/developer-editorial/PricingSection.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "FaqSection",
+      "variantId": "default",
+      "presetId": "developer-editorial",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "title": "开始之前"
+      },
+      "file": "tests/manual/ui-studio/m02/developer-editorial/FaqSection.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "ArticleList",
+      "variantId": "default",
+      "presetId": "developer-editorial",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "title": "最近的界面笔记"
+      },
+      "file": "tests/manual/ui-studio/m02/developer-editorial/ArticleList.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "ArticleDetail",
+      "variantId": "default",
+      "presetId": "developer-editorial",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "title": "让组件先回答一个问题",
+        "body": "好的组件先解释用途，再让人理解如何操作。文字、状态和反馈应当形成同一条清楚的路径。"
+      },
+      "file": "tests/manual/ui-studio/m02/developer-editorial/ArticleDetail.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "AuthorProfile",
+      "variantId": "default",
+      "presetId": "developer-editorial",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "title": "示例作者",
+        "description": "记录界面设计与前端工程的练习。"
+      },
+      "file": "tests/manual/ui-studio/m02/developer-editorial/AuthorProfile.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "NewsletterForm",
+      "variantId": "default",
+      "presetId": "developer-editorial",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "title": "订阅界面笔记"
+      },
+      "file": "tests/manual/ui-studio/m02/developer-editorial/NewsletterForm.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "SidebarNavigation",
+      "variantId": "default",
+      "presetId": "developer-editorial",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "title": "演示工作区"
+      },
+      "file": "tests/manual/ui-studio/m02/developer-editorial/SidebarNavigation.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "BreadcrumbBar",
+      "variantId": "default",
+      "presetId": "developer-editorial",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "title": "成员详情"
+      },
+      "file": "tests/manual/ui-studio/m02/developer-editorial/BreadcrumbBar.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "StatsOverview",
+      "variantId": "default",
+      "presetId": "developer-editorial",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "title": "演示成员概览"
+      },
+      "file": "tests/manual/ui-studio/m02/developer-editorial/StatsOverview.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "SearchFilters",
+      "variantId": "default",
+      "presetId": "developer-editorial",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "title": "查找演示成员"
+      },
+      "file": "tests/manual/ui-studio/m02/developer-editorial/SearchFilters.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "DataTable",
+      "variantId": "default",
+      "presetId": "developer-editorial",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "title": "演示成员"
+      },
+      "file": "tests/manual/ui-studio/m02/developer-editorial/DataTable.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "PaginationBar",
+      "variantId": "default",
+      "presetId": "developer-editorial",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "initialPage": 1
+      },
+      "file": "tests/manual/ui-studio/m02/developer-editorial/PaginationBar.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "EditDialog",
+      "variantId": "default",
+      "presetId": "developer-editorial",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "title": "编辑演示成员"
+      },
+      "file": "tests/manual/ui-studio/m02/developer-editorial/EditDialog.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "LoginForm",
+      "variantId": "default",
+      "presetId": "developer-editorial",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "title": "欢迎回来"
+      },
+      "file": "tests/manual/ui-studio/m02/developer-editorial/LoginForm.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "SettingsForm",
+      "variantId": "default",
+      "presetId": "developer-editorial",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "title": "个人偏好"
+      },
+      "file": "tests/manual/ui-studio/m02/developer-editorial/SettingsForm.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "ActivityFeed",
+      "variantId": "default",
+      "presetId": "developer-editorial",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "title": "近期演示活动"
+      },
+      "file": "tests/manual/ui-studio/m02/developer-editorial/ActivityFeed.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "Button",
+      "variantId": "default",
+      "presetId": "enterprise-data",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "label": "运行演示",
+        "disabled": false
+      },
+      "file": "tests/manual/ui-studio/m02/enterprise-data/Button.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "IconButton",
+      "variantId": "default",
+      "presetId": "enterprise-data",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "label": "收藏条目"
+      },
+      "file": "tests/manual/ui-studio/m02/enterprise-data/IconButton.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "TextInput",
+      "variantId": "default",
+      "presetId": "enterprise-data",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "label": "项目名称",
+        "initialValue": "个人工作台"
+      },
+      "file": "tests/manual/ui-studio/m02/enterprise-data/TextInput.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "TextArea",
+      "variantId": "default",
+      "presetId": "enterprise-data",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "label": "项目说明",
+        "initialValue": "整理可复用的界面组件。"
+      },
+      "file": "tests/manual/ui-studio/m02/enterprise-data/TextArea.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "Select",
+      "variantId": "default",
+      "presetId": "enterprise-data",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "label": "分类",
+        "initialValue": "设计"
+      },
+      "file": "tests/manual/ui-studio/m02/enterprise-data/Select.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "Checkbox",
+      "variantId": "default",
+      "presetId": "enterprise-data",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "label": "接收更新摘要",
+        "initialChecked": true
+      },
+      "file": "tests/manual/ui-studio/m02/enterprise-data/Checkbox.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "RadioGroup",
+      "variantId": "default",
+      "presetId": "enterprise-data",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "label": "阅读密度",
+        "initialValue": "舒适"
+      },
+      "file": "tests/manual/ui-studio/m02/enterprise-data/RadioGroup.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "Switch",
+      "variantId": "default",
+      "presetId": "enterprise-data",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "label": "通知",
+        "initialChecked": true
+      },
+      "file": "tests/manual/ui-studio/m02/enterprise-data/Switch.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "Slider",
+      "variantId": "default",
+      "presetId": "enterprise-data",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "label": "预览缩放",
+        "initialValue": 40
+      },
+      "file": "tests/manual/ui-studio/m02/enterprise-data/Slider.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "DatePicker",
+      "variantId": "default",
+      "presetId": "enterprise-data",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "label": "计划日期"
+      },
+      "file": "tests/manual/ui-studio/m02/enterprise-data/DatePicker.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "Tabs",
+      "variantId": "default",
+      "presetId": "enterprise-data",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "label": "项目概览",
+        "initialTab": "overview"
+      },
+      "file": "tests/manual/ui-studio/m02/enterprise-data/Tabs.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "Tag",
+      "variantId": "default",
+      "presetId": "enterprise-data",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "label": "待审核"
+      },
+      "file": "tests/manual/ui-studio/m02/enterprise-data/Tag.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "Avatar",
+      "variantId": "default",
+      "presetId": "enterprise-data",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "label": "林"
+      },
+      "file": "tests/manual/ui-studio/m02/enterprise-data/Avatar.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "Tooltip",
+      "variantId": "default",
+      "presetId": "enterprise-data",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "label": "查看说明",
+        "description": "此操作只影响本地演示。"
+      },
+      "file": "tests/manual/ui-studio/m02/enterprise-data/Tooltip.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "Skeleton",
+      "variantId": "default",
+      "presetId": "enterprise-data",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "initialLoading": true
+      },
+      "file": "tests/manual/ui-studio/m02/enterprise-data/Skeleton.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "Progress",
+      "variantId": "default",
+      "presetId": "enterprise-data",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "initialValue": 35
+      },
+      "file": "tests/manual/ui-studio/m02/enterprise-data/Progress.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "SiteHeader",
+      "variantId": "default",
+      "presetId": "enterprise-data",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "title": "界面笔记"
+      },
+      "file": "tests/manual/ui-studio/m02/enterprise-data/SiteHeader.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "SiteFooter",
+      "variantId": "default",
+      "presetId": "enterprise-data",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "title": "界面笔记"
+      },
+      "file": "tests/manual/ui-studio/m02/enterprise-data/SiteFooter.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "Hero",
+      "variantId": "default",
+      "presetId": "enterprise-data",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "title": "把界面想法变成可用的起点",
+        "description": "浏览真实组件，先体验，再选择。",
+        "composition": "split"
+      },
+      "file": "tests/manual/ui-studio/m02/enterprise-data/Hero.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "FeatureGrid",
+      "variantId": "default",
+      "presetId": "enterprise-data",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "title": "从真实体验开始",
+        "columns": 3
+      },
+      "file": "tests/manual/ui-studio/m02/enterprise-data/FeatureGrid.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "PricingSection",
+      "variantId": "default",
+      "presetId": "enterprise-data",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "title": "选择适合的使用方式"
+      },
+      "file": "tests/manual/ui-studio/m02/enterprise-data/PricingSection.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "FaqSection",
+      "variantId": "default",
+      "presetId": "enterprise-data",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "title": "开始之前"
+      },
+      "file": "tests/manual/ui-studio/m02/enterprise-data/FaqSection.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "ArticleList",
+      "variantId": "default",
+      "presetId": "enterprise-data",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "title": "最近的界面笔记"
+      },
+      "file": "tests/manual/ui-studio/m02/enterprise-data/ArticleList.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "ArticleDetail",
+      "variantId": "default",
+      "presetId": "enterprise-data",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "title": "让组件先回答一个问题",
+        "body": "好的组件先解释用途，再让人理解如何操作。文字、状态和反馈应当形成同一条清楚的路径。"
+      },
+      "file": "tests/manual/ui-studio/m02/enterprise-data/ArticleDetail.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "AuthorProfile",
+      "variantId": "default",
+      "presetId": "enterprise-data",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "title": "示例作者",
+        "description": "记录界面设计与前端工程的练习。"
+      },
+      "file": "tests/manual/ui-studio/m02/enterprise-data/AuthorProfile.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "NewsletterForm",
+      "variantId": "default",
+      "presetId": "enterprise-data",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "title": "订阅界面笔记"
+      },
+      "file": "tests/manual/ui-studio/m02/enterprise-data/NewsletterForm.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "SidebarNavigation",
+      "variantId": "default",
+      "presetId": "enterprise-data",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "title": "演示工作区"
+      },
+      "file": "tests/manual/ui-studio/m02/enterprise-data/SidebarNavigation.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "BreadcrumbBar",
+      "variantId": "default",
+      "presetId": "enterprise-data",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "title": "成员详情"
+      },
+      "file": "tests/manual/ui-studio/m02/enterprise-data/BreadcrumbBar.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "StatsOverview",
+      "variantId": "default",
+      "presetId": "enterprise-data",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "title": "演示成员概览"
+      },
+      "file": "tests/manual/ui-studio/m02/enterprise-data/StatsOverview.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "SearchFilters",
+      "variantId": "default",
+      "presetId": "enterprise-data",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "title": "查找演示成员"
+      },
+      "file": "tests/manual/ui-studio/m02/enterprise-data/SearchFilters.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "DataTable",
+      "variantId": "default",
+      "presetId": "enterprise-data",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "title": "演示成员"
+      },
+      "file": "tests/manual/ui-studio/m02/enterprise-data/DataTable.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "PaginationBar",
+      "variantId": "default",
+      "presetId": "enterprise-data",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "initialPage": 1
+      },
+      "file": "tests/manual/ui-studio/m02/enterprise-data/PaginationBar.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "EditDialog",
+      "variantId": "default",
+      "presetId": "enterprise-data",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "title": "编辑演示成员"
+      },
+      "file": "tests/manual/ui-studio/m02/enterprise-data/EditDialog.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "LoginForm",
+      "variantId": "default",
+      "presetId": "enterprise-data",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "title": "欢迎回来"
+      },
+      "file": "tests/manual/ui-studio/m02/enterprise-data/LoginForm.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "SettingsForm",
+      "variantId": "default",
+      "presetId": "enterprise-data",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "title": "个人偏好"
+      },
+      "file": "tests/manual/ui-studio/m02/enterprise-data/SettingsForm.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    },
+    {
+      "componentId": "ActivityFeed",
+      "variantId": "default",
+      "presetId": "enterprise-data",
+      "sourceCommit": "64987c2c0d26cb81ae7b618ac881d0d7d50bd04f",
+      "viewport": {
+        "width": 640,
+        "height": 400,
+        "deviceScaleFactor": 1
+      },
+      "props": {
+        "title": "近期演示活动"
+      },
+      "file": "tests/manual/ui-studio/m02/enterprise-data/ActivityFeed.png",
+      "demoData": {
+        "runtime": "initial state, no interaction, reduced motion",
+        "dates": "2026-01-01..2026-01-03; DatePicker opens January 2026",
+        "members": "src/features/members/mock-members.ts fixed 30 synthetic rows",
+        "articles": "SectionDemo.tsx fixed three article titles; no network"
+      }
+    }
+  ],
+  "errors": []
+}

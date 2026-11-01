@@ -1,0 +1,29 @@
+{
+  "browser": "156.0.8078.74",
+  "observations": [
+    {
+      "presetId": "minimal-saas",
+      "background": "rgb(255, 255, 255)",
+      "text": "rgb(15, 23, 42)",
+      "focusColor": "rgb(37, 99, 235)",
+      "focusWidth": "2px",
+      "focusStyle": "solid"
+    },
+    {
+      "presetId": "developer-editorial",
+      "background": "rgb(15, 23, 42)",
+      "text": "rgb(241, 245, 249)",
+      "focusColor": "rgb(110, 231, 183)",
+      "focusWidth": "2px",
+      "focusStyle": "solid"
+    },
+    {
+      "presetId": "enterprise-data",
+      "background": "rgb(255, 255, 255)",
+      "text": "rgb(15, 23, 42)",
+      "focusColor": "rgb(37, 99, 235)",
+      "focusWidth": "2px",
+      "focusStyle": "solid"
+    }
+  ]
+}

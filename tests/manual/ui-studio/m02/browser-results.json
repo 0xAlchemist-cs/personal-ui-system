@@ -1,0 +1,15 @@
+{
+  "outcome": "passed",
+  "browser": "156.0.8078.74",
+  "base": "http://127.0.0.1:6012",
+  "checks": [
+    "AND keyword/category/scene filters and empty clear action",
+    "keyboard detail open/Escape/focus return, reset and actual emitted design event independent of runtime",
+    "Tabs/Slider/manual progress/reduced motion/Hero carousel/Skeleton operate",
+    "reused member dialog saves and returns focus; form error/success; reused table sort/page/filter",
+    "automatic progress advances, then pauses offscreen",
+    "375/768/1440 gallery and table detail have no global horizontal overflow",
+    "broken cover has an operable real preview fallback"
+  ],
+  "errors": []
+}

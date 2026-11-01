@@ -1,0 +1,6 @@
+{
+  "outcome": "failed",
+  "checks": [],
+  "errors": [],
+  "error": "TimeoutError: locator.selectOption: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByLabel('类别', { exact: true })\u001b[22m\n"
+}

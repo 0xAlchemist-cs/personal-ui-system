@@ -1,0 +1,9 @@
+{
+  "outcome": "failed",
+  "checks": [
+    "AND keyword/category/scene filters and empty clear action",
+    "keyboard detail open/Escape/focus return, reset and actual emitted design event independent of runtime"
+  ],
+  "errors": [],
+  "error": "TimeoutError: locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.sg-detail').getByRole('button', { name: 'Close' })\u001b[22m\n"
+}

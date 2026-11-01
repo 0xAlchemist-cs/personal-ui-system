@@ -22,8 +22,9 @@ try {
     const stage = page.locator('.sg-stage');
     const control = stage.getByRole('switch', { name: '通知' });
     await control.focus();
+    await page.keyboard.press('Tab');
+    await page.keyboard.press('Shift+Tab');
     await expect(control).toBeFocused();
-    const close = page.locator('.sg-detail > .ant-modal-content .ant-modal-close');
     await page.screenshot({ path: `${out}/style-focus-${presetId}.png` });
     observations.push({ presetId, ...await stage.locator('.studio-theme').evaluate(element => {
       const style = getComputedStyle(element);
@@ -35,7 +36,6 @@ try {
     await page.locator('.sg-detail .ant-modal-close').focus();
     await page.keyboard.press('Shift+Tab');
     await expect(page.getByRole('button', { name: '加入购物车', exact: true })).toBeFocused();
-    void close;
   }
   await writeFile(`${out}/style-focus.json`, JSON.stringify({ browser: browser.version(), observations }, null, 2));
   console.log(JSON.stringify(observations, null, 2));

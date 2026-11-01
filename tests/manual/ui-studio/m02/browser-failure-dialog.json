@@ -1,0 +1,10 @@
+{
+  "outcome": "failed",
+  "checks": [
+    "AND keyword/category/scene filters and empty clear action",
+    "keyboard detail open/Escape/focus return, reset and actual emitted design event independent of runtime",
+    "Tabs/Slider/manual progress/reduced motion/Hero carousel/Skeleton operate"
+  ],
+  "errors": [],
+  "error": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  getByRole('dialog', { name: '编辑成员', exact: true })\nExpected: 0\nReceived: 1\nTimeout:  5000ms\n\nCall log:\n  - Expect \"to.have.count\" with timeout 5000ms\n  - waiting for getByRole('dialog', { name: '编辑成员', exact: true })\n    14 × locator resolved to 1 element\n       - unexpected value \"1\"\n"
+}
