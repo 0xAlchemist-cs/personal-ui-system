@@ -98,6 +98,15 @@
 @media (max-width: 767px) {
   .sg-gallery { padding: var(--pui-space-page-mobile); }
   .sg-gallery-header { padding-block: var(--pui-space-panel); }
+  .sg-gallery-header { padding-block: 8px 16px; }
+  .sg-gallery h1 { margin-block: 8px; }
+  .sg-heading-row { gap: 8px; }
+  .sg-filters { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto; gap: 8px; padding-block: 12px; }
+  .sg-filters .sg-search { grid-column: 1 / -1; }
+  .sg-filters label { gap: 4px; }
+  .sg-filters input, .sg-filters select { padding-inline: 8px; }
+  .sg-filters > .ant-btn { padding-inline: 10px; }
+  .sg-results-heading { gap: 4px; margin-block: 12px; }
   .sg-gallery-grid { grid-template-columns: minmax(0, 1fr); }
   .sg-detail-bottom { grid-template-columns: minmax(0, 1fr); }
   .sg-stage .sg-hero, .sg-stage .sg-two-col, .sg-stage .sg-feature-grid { grid-template-columns: minmax(0, 1fr) !important; }
