@@ -19,13 +19,14 @@ export type DocTreeEditorHooks = {
  * device, leaves reuse the registry business renderers, so gallery covers and candidate docs share
  * one rendering path. Runtime interactions stay in preview state and never write the doc.
  */
-export function DocumentPreview({ doc, pageId, device, mode = 'preview', label, editor }: {
+export function DocumentPreview({ doc, pageId, device, mode = 'preview', label, editor, runtime }: {
   doc: DesignDoc; pageId?: string; device: Device; mode?: 'edit' | 'preview'; label?: string; editor?: DocTreeEditorHooks;
+  runtime?: { active: boolean; reducedMotion: boolean };
 }) {
   const [reducedMotion] = useState(() => typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches);
   const page = doc.pages.find(item => item.id === pageId) ?? doc.pages[0];
   return <StudioPreviewProvider presetId={doc.presetId}>
-    <PreviewRuntime value={{ active: true, reducedMotion }}>
+    <PreviewRuntime value={runtime ?? { active: true, reducedMotion }}>
       <div className="dt-frame" data-device={device} data-page-id={page?.id ?? 'missing'} data-doc-id={doc.id}
         role="region" aria-label={label ?? `${page?.title ?? '无页面'}预览 · ${DEVICE_LABELS[device]}`}
         style={{ width: DEVICE_WIDTHS[device], maxWidth: '100%' }}>
