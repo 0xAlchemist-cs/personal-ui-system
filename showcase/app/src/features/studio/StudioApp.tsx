@@ -49,7 +49,10 @@ export function StudioApp({ parsed }: { parsed: ReturnType<typeof parseStudioHas
     setStatus('正在保存并打开页面…'); setError('');
     // Typed hashes/back-forward have already moved the URL. Keep the current route visible
     // until the same saver really flushes; failure must not push a second history entry.
-    if (fromHash) window.history.replaceState(null, '', formatStudioHash(routeRef.current));
+    if (fromHash) {
+      window.history.replaceState(null, '', formatStudioHash(routeRef.current));
+      window.dispatchEvent(new HashChangeEvent('hashchange'));
+    }
     try {
       if ('projectId' in next) {
         const controls = controlsRef.current;
