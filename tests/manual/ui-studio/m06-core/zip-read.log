@@ -1,0 +1,2 @@
+PASS: ZIP CRC/read, exact file inventory, 36 independently decoded fixture PNGs, per-document/page/device revisions.
+Fixture only: no real DOM screenshot or full M06 acceptance was performed.
