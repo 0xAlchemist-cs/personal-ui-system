@@ -73,7 +73,7 @@ function SaveSession({ session, onChange, onLeave, children, write, onControls }
     {session.requiresReconfirmation && !(project.planConfirmed && metadata && metadata.confirmedInputKey === groupingInput(project, metadata.alternatives)) && <p role="alert">{session.confirmationIssue ?? '请重新确认分组。'} 备选导航需由分组界面重新确认。</p>}
     {children({ project, commit })}
     <Modal open={leaveError} title="项目尚未保存" onCancel={() => setLeaveError(false)} footer={<>
-      <Button onClick={backup}>先下载 JSON 备份</Button><Button onClick={() => setLeaveError(false)}>继续编辑</Button><Button danger onClick={onLeave}>仍然离开</Button>
-    </>}><p>保存失败。留在当前项目可重试；仍然离开会丢失尚未写入本机的修改。</p></Modal>
+      <Button onClick={backup}>先下载 JSON 备份</Button><Button onClick={() => setLeaveError(false)}>继续编辑</Button><Button type="primary" loading={leaving} onClick={() => void leave()}>重试保存并离开</Button>
+    </>}><p>保存失败，当前项目和编辑历史已保留。请下载 JSON 备份，或重试保存后返回项目库。</p></Modal>
   </div>;
 }

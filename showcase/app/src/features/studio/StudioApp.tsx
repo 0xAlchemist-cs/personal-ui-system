@@ -46,7 +46,7 @@ export function StudioApp({ parsed }: { parsed: ReturnType<typeof parseStudioHas
     const leavesProject = next.page === 'projects' && current;
     if (!changesProject && !leavesProject) { settle(next, current, fromHash); return; }
     switchingRef.current = true;
-    setStatus('??????????'); setError('');
+    setStatus('正在保存并打开页面…'); setError('');
     // Typed hashes/back-forward have already moved the URL. Keep the current route visible
     // until the same saver really flushes; failure must not push a second history entry.
     if (fromHash) window.history.replaceState(null, '', formatStudioHash(routeRef.current));
@@ -64,7 +64,7 @@ export function StudioApp({ parsed }: { parsed: ReturnType<typeof parseStudioHas
         settle(next, null, fromHash);
       }
     } catch (failure) {
-      setError(`????????${failure instanceof Error ? failure.message : String(failure)}??????????????? JSON?`);
+      setError(`页面切换未完成：${failure instanceof Error ? failure.message : String(failure)}。当前项目已保留，可重试或下载 JSON。`);
     } finally { switchingRef.current = false; setStatus(''); }
   }, [settle]);
   const targetHash = parsed.status === 'ready' ? formatStudioHash(parsed.route) : null;
@@ -76,11 +76,11 @@ export function StudioApp({ parsed }: { parsed: ReturnType<typeof parseStudioHas
 
   const addFromHomeGallery = async (selection: GallerySelection) => {
     if (switchingRef.current) return;
-    switchingRef.current = true; setStatus('????????'); setError('');
+    switchingRef.current = true; setStatus('正在创建新项目…'); setError('');
     try {
-      const project = await newProject('??????');
+      const project = await newProject('我的界面选型');
       const loaded = await openProject(project.id);
-      if (!loaded) throw new Error('????????????????');
+      if (!loaded) throw new Error('新项目无法打开，请在项目库重试。');
       setPendingSelection(selection);
       settle({ page: 'cart', projectId: project.id }, loaded);
     } catch (failure) { setError(failure instanceof Error ? failure.message : String(failure)); }
