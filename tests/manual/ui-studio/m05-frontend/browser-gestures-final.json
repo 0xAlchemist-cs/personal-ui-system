@@ -1,0 +1,27 @@
+{
+  "browser": "156.0.8078.74",
+  "platform": "win32",
+  "node": "v22.23.4",
+  "locale": "zh-CN",
+  "timezone": "Asia/Shanghai",
+  "results": [
+    {
+      "name": "cross-container pointer gestures: free to flow, flow to free, one batch and exact undo",
+      "status": "passed"
+    },
+    {
+      "name": "styles: actual button typography/paint, generic fields, field/override reset and free-mode roundtrip",
+      "status": "failed",
+      "error": "TimeoutError: locator.click: Timeout 10000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.se-right').getByLabel('宽度 px', { exact: true }).locator('..').locator('..').getByRole('button', { name: '清除该字段' })\u001b[22m\n"
+    },
+    {
+      "name": "free: true geometry, one batch per drag/resize, padding and 50% zoom, cancel",
+      "status": "passed"
+    },
+    {
+      "name": "free: mobile clip locatable, own override, layering, JSON roundtrip and reset without modes",
+      "status": "passed"
+    }
+  ],
+  "pageErrors": []
+}

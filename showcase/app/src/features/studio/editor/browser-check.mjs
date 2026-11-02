@@ -146,6 +146,14 @@ try {
     await select(hero.id); await set('padding 0–96', 20);
     expect((await doc()).nodes[hero.id].overrides.desktop.padding).toBe(96);
     await expect(page.locator('.se-right')).toContainText('会遮住同名基础样式');
+    const resize = page.locator('[data-resize-handle="se"]');
+    await resize.scrollIntoViewIfNeeded();
+    const h = await resize.boundingBox();
+    await page.mouse.move(h.x + h.width / 2, h.y + h.height / 2); await page.mouse.down();
+    await page.mouse.move(h.x + h.width / 2 + 20, h.y + h.height / 2 + 10, { steps: 4 }); await page.mouse.up();
+    expect((await doc()).nodes[hero.id].overrides.desktop.width).toBe(400);
+    expect((await doc()).nodes[hero.id].style.width).toBe(440);
+    await expect(page.locator('.se-feedback')).toContainText('遮住了刚写入基础样式');
     await page.getByLabel('桌面编辑范围').selectOption('desktop');
     expect(await field('padding 0–96').inputValue()).toBe('96'); await set('padding 0–96', 40);
     expect((await doc()).nodes[hero.id].style.padding).toBe(20);
@@ -185,6 +193,12 @@ try {
     await open('runtime-interactions');
     const original = await doc();
     await select('runtime-1-node');
+    const editTrigger = node('runtime-1-node').locator('button').first();
+    const triggerBox = await editTrigger.boundingBox();
+    await page.mouse.click(triggerBox.x + triggerBox.width / 2, triggerBox.y + triggerBox.height / 2);
+    await expect(page.getByRole('dialog')).toHaveCount(0);
+    await expect(node('runtime-1-node')).toHaveAttribute('data-selected', 'true');
+    expect(await doc()).toEqual(original);
     await page.getByTestId('se-preview').click();
     await page.getByRole('tab', { name: '详细信息', exact: true }).click();
     await expect(page.getByRole('tab', { name: '详细信息', exact: true })).toHaveAttribute('aria-selected', 'true');

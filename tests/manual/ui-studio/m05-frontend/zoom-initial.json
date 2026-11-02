@@ -1,0 +1,5 @@
+{
+  "method": "Dedicated Chrome context: chrome.settingsPrivate.setDefaultZoom, independently read back; no CSS or pageScale emulation.",
+  "status": "failed",
+  "error": "Error: page.goto: Target page, context or browser has been closed\nCall log:\n\u001b[2m  - navigating to \"chrome://settings/appearance\", waiting until \"load\"\u001b[22m\n"
+}

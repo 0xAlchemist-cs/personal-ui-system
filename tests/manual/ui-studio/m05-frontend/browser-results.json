@@ -1,0 +1,55 @@
+{
+  "browser": "156.0.8078.74",
+  "platform": "win32",
+  "node": "v22.23.4",
+  "locale": "zh-CN",
+  "timezone": "Asia/Shanghai",
+  "results": [
+    {
+      "name": "free: true geometry, one batch per drag/resize, padding and 50% zoom, cancel",
+      "status": "failed",
+      "error": "TimeoutError: locator.selectOption: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByLabel('缩放', { exact: true })\u001b[22m\n"
+    },
+    {
+      "name": "free: mobile clip locatable, own override, layering, JSON roundtrip and reset without modes",
+      "status": "passed"
+    },
+    {
+      "name": "panel: text/number undo, Escape cancel, device drafts and legacy desktop override",
+      "status": "failed",
+      "error": "TimeoutError: locator.fill: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.se-right').getByLabel('文字', { exact: true })\u001b[22m\n"
+    },
+    {
+      "name": "empty assembly: insert/duplicate/remove, layouts, keyboard cross-container/page, candidate preservation",
+      "status": "failed",
+      "error": "TimeoutError: locator.fill: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.se-right').getByLabel('文字', { exact: true })\u001b[22m\n"
+    },
+    {
+      "name": "runtime: edit click inert, Tabs/Dialog/Hero/continuous Progress, input shortcuts/IME, Escape focus/reset",
+      "status": "failed",
+      "error": "TimeoutError: locator.focus: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.se-right').getByLabel('文字', { exact: true })\u001b[22m\n"
+    },
+    {
+      "name": "comparison: liked candidate and all-disliked empty entry really reach editor",
+      "status": "failed",
+      "error": "TimeoutError: locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: '确认页面分组', exact: true })\u001b[22m\n"
+    },
+    {
+      "name": "DocumentPreview optional runtime freeze reaches continuous runtime",
+      "status": "passed"
+    },
+    {
+      "name": "viewport 1440: controls visible, runtime real width, no global overflow",
+      "status": "passed"
+    },
+    {
+      "name": "viewport 768: controls visible, runtime real width, no global overflow",
+      "status": "passed"
+    },
+    {
+      "name": "viewport 375: controls visible, runtime real width, no global overflow",
+      "status": "passed"
+    }
+  ],
+  "pageErrors": []
+}

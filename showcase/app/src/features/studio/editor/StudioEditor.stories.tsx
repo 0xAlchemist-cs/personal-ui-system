@@ -44,7 +44,7 @@ function overlapDraft(): StudioProject {
 function desktopOverrideDraft(): StudioProject {
   const project = candidateDraft();
   const doc = applyEdits(project.workingDoc!, [
-    { type: 'set-style', nodeId: Object.keys(project.workingDoc!.nodes).find(id => project.workingDoc!.nodes[id]!.componentId === 'Hero')!, device: 'desktop', patch: { padding: 96 } },
+    { type: 'set-style', nodeId: Object.keys(project.workingDoc!.nodes).find(id => project.workingDoc!.nodes[id]!.componentId === 'Hero')!, device: 'desktop', patch: { padding: 96, widthMode: 'fixed', width: 400 } },
   ]);
   return { ...project, workingDoc: doc };
 }

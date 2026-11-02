@@ -1,0 +1,24 @@
+{
+  "method": "Dedicated Chrome context: chrome.settingsPrivate.setDefaultZoom, independently read back; no CSS or pageScale emulation.",
+  "before": {
+    "width": 1440,
+    "height": 900,
+    "dpr": 1,
+    "outerWidth": 1440,
+    "documentWidth": 1440,
+    "scale": 1,
+    "bodyZoom": "1"
+  },
+  "zoomBefore": 1,
+  "during": {
+    "width": 720,
+    "height": 450,
+    "dpr": 2,
+    "outerWidth": 1440,
+    "documentWidth": 720,
+    "scale": 1,
+    "bodyZoom": "1"
+  },
+  "zoomDuring": 2,
+  "status": "passed"
+}

@@ -1,0 +1,103 @@
+{
+  "results": [
+    {
+      "name": "free: true geometry, one batch per drag/resize, padding and 50% zoom, cancel",
+      "status": "passed",
+      "evidence": "browser-gestures-final.json"
+    },
+    {
+      "name": "free: mobile clip locatable, own override, layering, JSON roundtrip and reset without modes",
+      "status": "passed",
+      "evidence": "browser-gestures-final.json"
+    },
+    {
+      "name": "panel: text/number undo, Escape cancel, device drafts and legacy desktop override",
+      "status": "passed",
+      "evidence": "browser-panel-runtime-final.json"
+    },
+    {
+      "name": "empty assembly: insert/duplicate/remove, layouts, keyboard cross-container/page, candidate preservation",
+      "status": "passed",
+      "evidence": "browser-empty-repaired.json"
+    },
+    {
+      "name": "runtime: edit click inert, Tabs/Dialog/Hero/continuous Progress, input shortcuts/IME, Escape focus/reset",
+      "status": "passed",
+      "evidence": "browser-panel-runtime-final.json"
+    },
+    {
+      "name": "comparison: liked candidate and all-disliked empty entry really reach editor",
+      "status": "passed",
+      "evidence": "browser-repaired.json"
+    },
+    {
+      "name": "DocumentPreview optional runtime freeze reaches continuous runtime",
+      "status": "passed",
+      "evidence": "browser-initial.json"
+    },
+    {
+      "name": "viewport 1440: controls visible, runtime real width, no global overflow",
+      "status": "passed",
+      "evidence": "browser-viewports-fit-final.json"
+    },
+    {
+      "name": "viewport 768: controls visible, runtime real width, no global overflow",
+      "status": "passed",
+      "evidence": "browser-viewports-fit-final.json"
+    },
+    {
+      "name": "viewport 375: controls visible, runtime real width, no global overflow",
+      "status": "passed",
+      "evidence": "browser-viewports-fit-final.json"
+    },
+    {
+      "name": "cross-container pointer gestures: free to flow, flow to free, one batch and exact undo",
+      "status": "passed",
+      "evidence": "browser-gestures-final.json"
+    },
+    {
+      "name": "styles: actual button typography/paint, generic fields, field/override reset and free-mode roundtrip",
+      "status": "passed",
+      "evidence": "browser-styles-viewports-final.json"
+    }
+  ],
+  "initialFailures": [
+    {
+      "name": "free: true geometry, one batch per drag/resize, padding and 50% zoom, cancel",
+      "error": "TimeoutError: locator.selectOption: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByLabel('缩放', { exact: true })\u001b[22m\n",
+      "evidence": "browser-initial.json"
+    },
+    {
+      "name": "panel: text/number undo, Escape cancel, device drafts and legacy desktop override",
+      "error": "TimeoutError: locator.fill: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.se-right').getByLabel('文字', { exact: true })\u001b[22m\n",
+      "evidence": "browser-initial.json"
+    },
+    {
+      "name": "empty assembly: insert/duplicate/remove, layouts, keyboard cross-container/page, candidate preservation",
+      "error": "TimeoutError: locator.fill: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.se-right').getByLabel('文字', { exact: true })\u001b[22m\n",
+      "evidence": "browser-initial.json"
+    },
+    {
+      "name": "runtime: edit click inert, Tabs/Dialog/Hero/continuous Progress, input shortcuts/IME, Escape focus/reset",
+      "error": "TimeoutError: locator.focus: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.se-right').getByLabel('文字', { exact: true })\u001b[22m\n",
+      "evidence": "browser-initial.json"
+    },
+    {
+      "name": "comparison: liked candidate and all-disliked empty entry really reach editor",
+      "error": "TimeoutError: locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: '确认页面分组', exact: true })\u001b[22m\n",
+      "evidence": "browser-initial.json"
+    },
+    {
+      "name": "empty assembly: insert/duplicate/remove, layouts, keyboard cross-container/page, candidate preservation",
+      "error": "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: \"rgb(18, 52, 86)\"\nReceived: \"rgb(35, 94, 219)\"",
+      "evidence": "browser-repaired.json"
+    },
+    {
+      "name": "styles: actual button typography/paint, generic fields, field/override reset and free-mode roundtrip",
+      "error": "TimeoutError: locator.click: Timeout 10000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.se-right').getByLabel('宽度 px', { exact: true }).locator('..').locator('..').getByRole('button', { name: '清除该字段' })\u001b[22m\n",
+      "evidence": "browser-gestures-final.json"
+    }
+  ],
+  "passed": 12,
+  "total": 12
+}
