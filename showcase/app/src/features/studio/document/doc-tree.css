@@ -1,0 +1,26 @@
+/* Document tree preview: device behaviour is keyed on data-device so tablet/mobile render
+   identically regardless of the actual browser viewport. */
+.dt-frame { margin-inline: auto; background: var(--pui-color-surface); color: var(--pui-color-text); border: 1px solid var(--pui-color-border); overflow: hidden; }
+.dt-node, .dt-child, .dt-leaf { min-width: 0; }
+.dt-missing { margin: 0; padding: 16px; color: var(--pui-color-warning); overflow-wrap: anywhere; }
+/* Tables keep their own local scroll instead of stretching the grid track. */
+.dt-frame [data-component="DataTable"] { overflow-x: auto; }
+
+/* Gallery business components replay their mobile behaviour inside the doc preview. */
+[data-device="mobile"] .sg-hero { grid-template-columns: minmax(0, 1fr) !important; }
+[data-device="mobile"] .sg-two-col { grid-template-columns: minmax(0, 1fr) !important; }
+[data-device="mobile"] .sg-feature-grid { grid-template-columns: minmax(0, 1fr) !important; }
+[data-device="mobile"] .sg-sidebar-demo { grid-template-columns: minmax(0, 1fr); }
+[data-device="mobile"] .sg-sidebar-demo nav { border-right: 0; padding-right: 0; }
+[data-device="mobile"] .sg-mobile-menu { display: inline-flex; }
+[data-device="mobile"] .sg-site-header nav { display: none; width: 100%; }
+[data-device="mobile"] .sg-site-header nav.is-expanded { display: flex; flex-wrap: wrap; }
+[data-device="mobile"] .sg-profile { flex-wrap: wrap; }
+[data-device="mobile"] .sg-stats dd { font-size: 28px; }
+
+/* Story harness chrome */
+.dts-wrap { padding: 24px; display: grid; gap: 16px; justify-items: center; background: var(--pui-color-canvas); }
+.dts-controls { display: flex; flex-wrap: wrap; gap: 16px 32px; align-items: end; justify-self: start; }
+.dts-controls fieldset { display: flex; gap: 16px; border: 0; padding: 0; margin: 0; }
+.dts-controls label { display: flex; align-items: center; gap: 6px; font-family: var(--pui-font-mono); font-size: 12px; }
+.dts-controls select { border: 1px solid var(--pui-color-control-border); border-radius: 6px; padding: 6px 10px; font: inherit; background: var(--pui-color-surface); }

@@ -1,0 +1,10 @@
+{
+  "outcome": "failed",
+  "checks": [
+    "desktop 1440 frame: 2:1 hero ratio tracks, mirrored media-first hero DOM, article capped to 720px and centered, 240px nav column beside main",
+    "tablet 768 frame: nav column fills instead of fixed 240, plain row stacks vertically, 3-col grid clamps to 2, ratio row keeps main (results) above tools",
+    "mobile 375 frame: hero stacks with media still first, grids single column, header collapses to real menu toggle, admin page keeps table inside local scroll without frame overflow"
+  ],
+  "errors": [],
+  "error": "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: \"demo-guide\"\nReceived: \"demo-home\"\n\nCall Log:\n- Timeout 5000ms exceeded while waiting on the predicate"
+}

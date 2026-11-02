@@ -1,0 +1,11 @@
+{
+  "outcome": "failed",
+  "checks": [
+    "confirmation event opens step 03 with a truthful not-yet-generated state",
+    "fixture A renders three candidates with unique signatures, difference notes and real desktop doc previews",
+    "换一批 keeps three unique candidates and avoids every previously shown signature",
+    "device switch drives all three previews at real 768/375 widths; radios work by keyboard"
+  ],
+  "errors": [],
+  "error": "Error: expect(locator).toContainText(expected) failed\n\nLocator: locator('.sc-handoff')\nExpected substring: \"来源：方案 B\"\nReceived string:    \"已交接工作稿 · 来源：Brevision 0 · 1 页。重新生成候选不修改此稿；编辑器由后续模块提供，本页不伪造编辑完成。\"\nTimeout: 5000ms\n\nCall log:\n  - Expect \"to.have.text\" with timeout 5000ms\n  - waiting for locator('.sc-handoff')\n    14 × locator resolved to <aside class=\"sc-handoff\" aria-label=\"已交接稿件状态\">…</aside>\n       - unexpected value \"已交接工作稿 · 来源：Brevision 0 · 1 页。重新生成候选不修改此稿；编辑器由后续模块提供，本页不伪造编辑完成。\"\n"
+}

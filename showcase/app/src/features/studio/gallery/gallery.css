@@ -58,6 +58,7 @@
 .sg-mobile-menu { display: none; }
 .sg-hero { display: grid; gap: var(--pui-space-panel); align-items: center; }
 .sg-hero--split { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); }
+.sg-hero--media-text { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); }
 .sg-hero h2 { margin-block: var(--pui-space-group); }
 .sg-hero-panel { background: var(--pui-color-canvas); border: 1px solid var(--pui-color-border); padding: var(--pui-space-panel); border-radius: var(--pui-radius-panel); }
 .sg-feature-grid { display: grid; gap: var(--pui-space-group); }
