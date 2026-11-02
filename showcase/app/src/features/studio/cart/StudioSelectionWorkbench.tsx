@@ -41,12 +41,13 @@ export function StudioSelectionWorkbench({ initialProject, onConfirm, project: u
   const initial = initialProject ?? upstreamProject;
   const [project, setProject] = useState(() => {
     const base = initial ?? createProject('我的界面选型');
-    return base.planConfirmed && confirmationIssues(base).length ? { ...base, planConfirmed: false } : base;
+    return base.planConfirmed && confirmationIssues(base, initialAlternatives ?? {}).length ? { ...base, planConfirmed: false } : base;
   });
   const [view, setView] = useState<'gallery' | 'grouping' | 'candidates' | 'editor'>(() => {
     // A genuinely blank project starts from the gallery; the re-confirmation gate only
     // pins the grouping step for sessions that actually carry prior content.
     const blank = !initial || (!initial.cart.length && !initial.pagePlan.pages.length && !initial.candidates.length && !initial.workingDoc);
+    if (routeView) return routeView === 'edit' ? 'editor' : routeView === 'compare' ? 'candidates' : routeView === 'cart' ? 'grouping' : 'gallery';
     if (requiresReconfirmation && !blank) return 'grouping';
     return initial?.workingDoc ? 'editor' : initial && !blank ? 'grouping' : 'gallery';
   });
@@ -56,9 +57,9 @@ export function StudioSelectionWorkbench({ initialProject, onConfirm, project: u
   const [selected, setSelected] = useState<string | null>(null);
   const [alternatives, setAlternatives] = useState<NavigationAlternatives>(() => initialAlternatives ? structuredClone(initialAlternatives) : {});
   const [feedback, setFeedback] = useState(() => requiresReconfirmation ? (confirmationIssue ?? '分组需要重新确认，请重新确认页面归属。') : '');
-  const [event, setEvent] = useState<GroupingConfirmation | null>(null);
+  const [event, setEvent] = useState<GroupingConfirmation | null>(() => initial?.planConfirmed && !requiresReconfirmation && !confirmationIssues(initial, initialAlternatives ?? {}).length
+    ? { project: initial, alternatives: structuredClone(initialAlternatives ?? {}), inputKey: groupingInput(initial, initialAlternatives ?? {}) } : null);
   const [exportOpen, setExportOpen] = useState(false);
-  const routeViewRef = useRef(routeView);
   useEffect(() => { if (view === 'grouping' && selected) document.getElementById(`cart-${selected}`)?.focus(); }, [selected, view, project.cart.length]);
   const upstreamRef = useRef(upstreamProject);
   // Boundary echoes committed projects back; adopt them unless it is our own reference.

@@ -1,6 +1,7 @@
 import { Button, Modal } from 'antd';
 import { useCallback, useEffect, useState } from 'react';
 import type { ReactNode } from 'react';
+import { groupingInput } from '../cart/transitions';
 import type { StudioProject } from '../document/types';
 import { createProjectSaver } from './autosave';
 import type { SaveState } from './autosave';
@@ -69,7 +70,7 @@ function SaveSession({ session, onChange, onLeave, children, write, onControls }
       <Button onClick={backup}>下载项目 JSON</Button><Button loading={state?.status === 'saving'} onClick={() => void saver.retry().catch(() => {})}>立即保存 / 重试</Button>
       <Button loading={leaving} onClick={() => void leave()}>保存并返回项目库</Button></header>
     {state?.status === 'unsaved' && state.error && <p role="alert" className="sl-error">未保存：{state.error}。内存稿仍在，请重试或下载 JSON 备份。</p>}
-    {session.requiresReconfirmation && <p role="alert">{session.confirmationIssue ?? '请重新确认分组。'} 备选导航需由分组界面重新确认。</p>}
+    {session.requiresReconfirmation && !(project.planConfirmed && metadata && metadata.confirmedInputKey === groupingInput(project, metadata.alternatives)) && <p role="alert">{session.confirmationIssue ?? '请重新确认分组。'} 备选导航需由分组界面重新确认。</p>}
     {children({ project, commit })}
     <Modal open={leaveError} title="项目尚未保存" onCancel={() => setLeaveError(false)} footer={<>
       <Button onClick={backup}>先下载 JSON 备份</Button><Button onClick={() => setLeaveError(false)}>继续编辑</Button><Button danger onClick={onLeave}>仍然离开</Button>
