@@ -36,9 +36,17 @@ export const PUBLIC_COMPONENTS: readonly ComponentDefinition[] = CATALOG.map(ite
 
 export const LAYOUT_COMPONENTS: readonly ComponentDefinition[] = ['row', 'column', 'grid', 'free'].map((kind): ComponentDefinition => ({
   id: `layout.${kind}`, title: `${kind} 容器`, level: 'section', scenes: ['website', 'blog', 'admin', 'webapp'],
-  roles: ['main'], supportedPresets: [...PRESETS], defaultPageKind: 'detail', layoutFields: kind === 'grid' ? ['columns'] : [],
+  roles: ['main'], supportedPresets: [...PRESETS], defaultPageKind: 'detail', layoutFields: kind === 'grid' ? ['columns'] : kind === 'row' ? ['mainRatio', 'mainIndex'] : [],
   variants: [{ id: 'default', title: '默认容器', props: kind === 'grid' ? { columns: 2 } : {} }], interactions: [],
-  validateProps: input => parseProps(`layout.${kind}`, kind === 'grid' ? [{ key: 'columns', label: '列数', type: 'number', min: 1, max: 4 }] : [], input),
+  validateProps: input => {
+    if (kind !== 'row') return parseProps(`layout.${kind}`, kind === 'grid' ? [{ key: 'columns', label: '列数', type: 'number', min: 1, max: 4 }] : [], input);
+    if (input === null || typeof input !== 'object' || Array.isArray(input)) throw new Error('layout.row: expected props object');
+    const props = input as Record<string, Json>;
+    for (const key of Object.keys(props)) if (!['mainRatio', 'mainIndex'].includes(key)) throw new Error(`layout.row.${key}: unknown field`);
+    if (props.mainRatio === undefined && props.mainIndex === undefined) return {};
+    if (![2, 3].includes(props.mainRatio as number) || ![0, 1].includes(props.mainIndex as number)) throw new Error('layout.row: expected mainRatio 2|3 and mainIndex 0|1 together');
+    return { mainRatio: props.mainRatio!, mainIndex: props.mainIndex! };
+  },
   render: props => <div className={`sg-layout sg-layout--${kind}`} style={{ display: kind === 'grid' ? 'grid' : 'flex', flexDirection: kind === 'column' ? 'column' : 'row', gridTemplateColumns: kind === 'grid' ? `repeat(${props.columns}, minmax(0, 1fr))` : undefined, position: kind === 'free' ? 'relative' : undefined }} />,
 }));
 

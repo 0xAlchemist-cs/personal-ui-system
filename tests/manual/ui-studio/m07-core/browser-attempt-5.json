@@ -1,0 +1,13 @@
+{
+  "baseline": "595f10d58ee0f552963c802cb8dc615a88d741f6",
+  "profile": "C:\\Users\\Lenovo\\AppData\\Local\\Temp/ui-studio-m07-test-3rmwyb",
+  "origin": "http://127.0.0.1:12423/",
+  "checks": [],
+  "errors": [
+    "The requested module '/node_modules/dayjs/dayjs.min.js?v=b7faad7d' does not provide an export named 'default'",
+    "page.waitForFunction: Timeout 120000ms exceeded.\n    at load (C:\\Users\\Lenovo\\orca\\workspaces\\personal-ui-systerm\\ui-studio-m00-core\\showcase\\app\\src\\features\\studio\\storage\\browser-check.mjs:40:14)\n    at async file:///C:/Users/Lenovo/orca/workspaces/personal-ui-systerm/ui-studio-m00-core/showcase/app/src/features/studio/storage/browser-check.mjs:46:39"
+  ],
+  "passed": false,
+  "browser": "156.0.8078.74",
+  "finishedAt": "2026-11-02T04:16:41.392Z"
+}

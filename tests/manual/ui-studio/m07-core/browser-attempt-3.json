@@ -1,0 +1,12 @@
+{
+  "baseline": "595f10d58ee0f552963c802cb8dc615a88d741f6",
+  "profile": "C:\\Users\\Lenovo\\AppData\\Local\\Temp/ui-studio-m07-test-bE1Shf",
+  "origin": "http://127.0.0.1:56567/",
+  "checks": [],
+  "errors": [
+    "page.waitForFunction: Timeout 120000ms exceeded.\n    at load (C:\\Users\\Lenovo\\orca\\workspaces\\personal-ui-systerm\\ui-studio-m00-core\\showcase\\app\\src\\features\\studio\\storage\\browser-check.mjs:35:14)\n    at async file:///C:/Users/Lenovo/orca/workspaces/personal-ui-systerm/ui-studio-m00-core/showcase/app/src/features/studio/storage/browser-check.mjs:41:39"
+  ],
+  "passed": false,
+  "browser": "156.0.8078.74",
+  "finishedAt": "2026-11-02T04:13:17.068Z"
+}

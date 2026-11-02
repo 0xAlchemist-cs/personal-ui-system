@@ -40,6 +40,19 @@ describe('docTreeStyle', () => {
   it('turns free positions into absolute offsets', () => {
     expect(docTreeStyle(node('Button', {}, { position: 'free', x: 12, y: 40 }), 'desktop')).toMatchObject({ position: 'absolute', left: '12px', top: '40px' });
   });
+  it('keeps true fixed sizes for free nodes while flow nodes keep the width cap', () => {
+    const free = docTreeStyle(node('Button', {}, { position: 'free', widthMode: 'fixed', width: 1200 }), 'desktop');
+    expect(free.width).toBe('1200px');
+    expect(free.marginInline).toBeUndefined();
+    const flow = docTreeStyle(node('Button', {}, { widthMode: 'fixed', width: 1200 }), 'desktop');
+    expect(flow.width).toBe('min(1200px, 100%)');
+  });
+  it('renders a free container’s required size even when a reset left the modes empty', () => {
+    // reset-node-style on layout.free legally yields bare numbers; the canvas still needs the box.
+    const style = docTreeStyle(node('layout.free', {}, { width: 720, height: 480 }), 'mobile');
+    expect(style.width).toBe('720px');
+    expect(style.height).toBe('480px');
+  });
 });
 
 describe('planContainer device rules', () => {

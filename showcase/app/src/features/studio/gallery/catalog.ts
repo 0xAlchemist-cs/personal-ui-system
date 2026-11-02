@@ -44,7 +44,7 @@ export const CATALOG: readonly CatalogEntry[] = [
   primitive('Progress', '进度指示', '演示可暂停、可手动推进的本地任务。', [n('initialValue', '初始进度', 0, 100)], { initialValue: 35 }, '启动或推进', '进度增加至100%；离屏暂停，减少动态时仅手动推进'),
   section('SiteHeader', '站点页头', '品牌、主导航与移动导航入口。', ['website', 'blog'], ['header', 'navigation'], 'marketing', [s('title', '站点名称')], { title: '界面笔记' }, '选择导航或展开菜单', '选中内容与当前导航同步'),
   section('SiteFooter', '站点页脚', '提供清楚的站点说明与本地内容入口。', ['website', 'blog'], ['footer'], 'marketing', [s('title', '站点名称')], { title: '界面笔记' }, '选择说明', '显示对应站点说明'),
-  section('Hero', '首屏介绍', '用主标题、说明和手动轮播介绍产品用途。', ['website'], ['main'], 'marketing', [s('title', '标题'), s('description', '说明'), s('composition', '排版', ['stack', 'split'])], { title: '把界面想法变成可用的起点', description: '浏览真实组件，先体验，再选择。', composition: 'split' }, '点击下一项或开始了解', '轮播切换内容，操作显示本地反馈', ['composition']),
+  section('Hero', '首屏介绍', '用主标题、说明和手动轮播介绍产品用途。', ['website'], ['main'], 'marketing', [s('title', '标题'), s('description', '说明'), s('composition', '排版', ['stack', 'split', 'media-text'])], { title: '把界面想法变成可用的起点', description: '浏览真实组件，先体验，再选择。', composition: 'split' }, '点击下一项或开始了解', '轮播切换内容，操作显示本地反馈', ['composition']),
   section('FeatureGrid', '功能网格', '以有层次的短说明组织功能。', ['website', 'webapp'], ['main'], 'marketing', [s('title', '标题'), n('columns', '列数', 1, 3)], { title: '从真实体验开始', columns: 3 }, '', '', ['columns']),
   section('PricingSection', '方案比较', '比较固定示例方案；金额与权益均为演示。', ['website'], ['main'], 'marketing', [s('title', '标题')], { title: '选择适合的使用方式' }, '选择示例方案', '显示所选方案，不创建订单'),
   section('FaqSection', '常见问题', '展开与收起常见问题答案。', ['website', 'webapp'], ['main'], 'detail', [s('title', '标题')], { title: '开始之前' }, '展开问题', '显示对应答案'),

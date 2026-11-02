@@ -2,6 +2,7 @@ import type { ReactNode } from 'react';
 
 export type Json = null | boolean | number | string | Json[] | { [key: string]: Json };
 export type Device = 'desktop' | 'tablet' | 'mobile';
+export type LayoutMode = 'row' | 'column' | 'grid' | 'free';
 export type PresetId = 'minimal-saas' | 'developer-editorial' | 'enterprise-data';
 export type Paint = { kind: 'token'; name: string } | { kind: 'hex'; value: string };
 export type StylePatch = {
@@ -57,6 +58,11 @@ export type ComponentDefinition = {
 };
 
 export type EditCommand =
+  | { type: 'set-preset'; presetId: PresetId }
+  | { type: 'reset-style'; nodeId: string; device: Device | 'base'; keys?: (keyof StylePatch)[] }
+  | { type: 'reset-node-style'; nodeId: string }
+  | { type: 'set-layout'; nodeId: string; mode: LayoutMode; columns?: number; style?: StylePatch }
+  | { type: 'insert-container'; pageId: string; parentId: string; index: number; mode: LayoutMode; columns?: number; style?: StylePatch }
   | { type: 'set-props'; nodeId: string; patch: Record<string, Json> }
   | { type: 'set-style'; nodeId: string; device: Device | 'base'; patch: StylePatch }
   | { type: 'move'; nodeId: string; parentId: string; index: number }

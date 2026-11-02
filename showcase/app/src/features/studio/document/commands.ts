@@ -1,16 +1,46 @@
-import type { DesignDoc, EditCommand, Json } from './types';
+import type { DesignDoc, DocNode, EditCommand, Json } from './types';
 import { check, containers, validateNodeStyles, validateStyle } from './validation';
 
 export function applyEdit(doc: DesignDoc, command: EditCommand): DesignDoc {
   const path = `command.${command.type}`;
-  const current = command.type === 'insert' ? undefined : doc.nodes[command.nodeId];
-  if (command.type !== 'insert') check(current, `${path}.nodeId`, 'unknown node');
+  if (command.type === 'set-preset') {
+    check(['minimal-saas', 'developer-editorial', 'enterprise-data'].includes(command.presetId), `${path}.presetId`, 'unknown preset');
+    return { ...doc, presetId: command.presetId, revision: doc.revision + 1 };
+  }
+  const current = 'nodeId' in command ? doc.nodes[command.nodeId] : undefined;
+  if ('nodeId' in command) check(current, `${path}.nodeId`, 'unknown node');
   const isRoot = (id: string) => doc.pages.some(p => p.rootNodeId === id);
   const parentOf = (id: string) => Object.values(doc.nodes).find(n => n.children.includes(id));
   const descendants = (id: string): string[] => [id, ...doc.nodes[id]!.children.flatMap(descendants)];
   const nodes = { ...doc.nodes };
   let sourceCart = doc.sourceCart;
   switch (command.type) {
+    case 'reset-style': {
+      const node = structuredClone(current!);
+      const style = command.device === 'base' ? node.style : node.overrides[command.device];
+      if (style) {
+        for (const key of command.keys ?? Object.keys(style) as (keyof typeof style)[]) delete style[key];
+        if (command.device !== 'base' && !Object.keys(style).length) delete node.overrides[command.device];
+      }
+      validateNodeStyles(node, path);
+      nodes[node.id] = node;
+      break;
+    }
+    case 'reset-node-style': {
+      const style = current!.componentId === 'layout.free' ? { width: current!.style.width!, height: current!.style.height! } : {};
+      nodes[current!.id] = { ...current!, style, overrides: {} };
+      break;
+    }
+    case 'set-layout': {
+      check(containers.includes(current!.componentId), `${path}.nodeId`, 'expected container');
+      check(['row', 'column', 'grid', 'free'].includes(command.mode), `${path}.mode`, 'unknown layout');
+      if (command.mode === 'grid') check(Number.isInteger(command.columns ?? 2) && (command.columns ?? 2) >= 1 && (command.columns ?? 2) <= 4, `${path}.columns`, 'expected 1..4 columns');
+      if (command.style) validateStyle(command.style, `${path}.style`);
+      const node: DocNode = { ...current!, componentId: `layout.${command.mode}`, props: command.mode === 'grid' ? { columns: command.columns ?? 2 } : {}, style: { ...current!.style, ...command.style } };
+      validateNodeStyles(node, path);
+      nodes[node.id] = structuredClone(node);
+      break;
+    }
     case 'set-props': {
       const props = { ...current!.props, ...command.patch };
       nodes[current!.id] = { ...current!, props: structuredClone(props) };
@@ -26,6 +56,7 @@ export function applyEdit(doc: DesignDoc, command: EditCommand): DesignDoc {
       break;
     }
     case 'move':
+    case 'insert-container':
     case 'insert': {
       const parent = doc.nodes[command.parentId];
       check(parent && containers.includes(parent.componentId), `${path}.parentId`, 'expected container');
@@ -41,20 +72,31 @@ export function applyEdit(doc: DesignDoc, command: EditCommand): DesignDoc {
       } else {
         const page = doc.pages.find(p => p.id === command.pageId);
         check(page && descendants(page.rootNodeId).includes(parent.id), `${path}.pageId`, 'parent must belong to page');
-        const existing = sourceCart.find(i => i.id === command.item.id);
-        // JSON object field order is not part of a source snapshot; array order is.
-        const sameValue = (left: Json, right: Json): boolean => {
-          if (left === right) return true;
-          if (left === null || right === null || typeof left !== 'object' || typeof right !== 'object') return false;
-          if (Array.isArray(left)) return Array.isArray(right) && left.length === right.length && left.every((value, i) => sameValue(value, right[i]!));
-          if (Array.isArray(right)) return false;
-          return Object.keys(left).length === Object.keys(right).length && Object.entries(left).every(([key, value]) => Object.hasOwn(right, key) && sameValue(value, right[key]!));
-        };
-        check(!existing || sameValue(existing, command.item), `${path}.item.id`, 'conflicting source snapshot');
-        if (!existing) sourceCart = [...sourceCart, structuredClone(command.item)];
-        id = `${command.item.id}-node`;
-        for (let suffix = 2; Object.hasOwn(nodes, id); suffix++) id = `${command.item.id}-node-${suffix}`;
-        nodes[id] = { id, componentId: command.item.componentId, sourceCartId: command.item.id, props: structuredClone(command.item.props), children: [], style: {}, overrides: {} };
+        if (command.type === 'insert-container') {
+          check(['row', 'column', 'grid', 'free'].includes(command.mode), `${path}.mode`, 'unknown layout');
+          if (command.mode === 'grid') check(Number.isInteger(command.columns ?? 2) && (command.columns ?? 2) >= 1 && (command.columns ?? 2) <= 4, `${path}.columns`, 'expected 1..4 columns');
+          validateStyle(command.style ?? {}, `${path}.style`);
+          id = `${parent.id}-container`;
+          for (let suffix = 2; Object.hasOwn(nodes, id); suffix++) id = `${parent.id}-container-${suffix}`;
+          const node: DocNode = { id, componentId: `layout.${command.mode}`, sourceCartId: null, props: command.mode === 'grid' ? { columns: command.columns ?? 2 } : {}, children: [], style: structuredClone(command.style ?? {}), overrides: {} };
+          validateNodeStyles(node, path);
+          nodes[id] = node;
+        } else {
+          const existing = sourceCart.find(i => i.id === command.item.id);
+          // JSON object field order is not part of a source snapshot; array order is.
+          const sameValue = (left: Json, right: Json): boolean => {
+            if (left === right) return true;
+            if (left === null || right === null || typeof left !== 'object' || typeof right !== 'object') return false;
+            if (Array.isArray(left)) return Array.isArray(right) && left.length === right.length && left.every((value, i) => sameValue(value, right[i]!));
+            if (Array.isArray(right)) return false;
+            return Object.keys(left).length === Object.keys(right).length && Object.entries(left).every(([key, value]) => Object.hasOwn(right, key) && sameValue(value, right[key]!));
+          };
+          check(!existing || sameValue(existing, command.item), `${path}.item.id`, 'conflicting source snapshot');
+          if (!existing) sourceCart = [...sourceCart, structuredClone(command.item)];
+          id = `${command.item.id}-node`;
+          for (let suffix = 2; Object.hasOwn(nodes, id); suffix++) id = `${command.item.id}-node-${suffix}`;
+          nodes[id] = { id, componentId: command.item.componentId, sourceCartId: command.item.id, props: structuredClone(command.item.props), children: [], style: {}, overrides: {} };
+        }
       }
       check(Number.isInteger(command.index) && command.index >= 0 && command.index <= children.length, `${path}.index`, 'outside child list (after removal for same-parent move)');
       children.splice(command.index, 0, id);
@@ -89,6 +131,14 @@ export function applyEdit(doc: DesignDoc, command: EditCommand): DesignDoc {
   return { ...doc, revision: doc.revision + 1, nodes, sourceCart };
 }
 
+/** A completed compound gesture is one revision; failed operations never escape. */
+export function applyEdits(doc: DesignDoc, commands: readonly EditCommand[]): DesignDoc {
+  if (!commands.length) return doc;
+  let next = doc;
+  for (const command of commands) next = applyEdit(next, command);
+  return { ...next, revision: doc.revision + 1 };
+}
+
 /** Session-only history: submit one command on drag completion, never per pointer event. */
 export type EditHistory = { past: DesignDoc[]; present: DesignDoc; future: DesignDoc[] };
 export function createHistory(doc: DesignDoc): EditHistory {
@@ -96,6 +146,11 @@ export function createHistory(doc: DesignDoc): EditHistory {
 }
 export function execute(history: EditHistory, command: EditCommand): EditHistory {
   const present = applyEdit(history.present, command);
+  return { past: [...history.past, history.present].slice(-100), present, future: [] };
+}
+export function executeBatch(history: EditHistory, commands: readonly EditCommand[]): EditHistory {
+  if (!commands.length) return history;
+  const present = applyEdits(history.present, commands);
   return { past: [...history.past, history.present].slice(-100), present, future: [] };
 }
 export function undo(history: EditHistory): EditHistory {

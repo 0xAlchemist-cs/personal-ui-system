@@ -1,4 +1,4 @@
-import type { CartItem, PagePlan, StudioProject } from '../document/types';
+import type { CartItem, Json, PagePlan, StudioProject } from '../document/types';
 import type { GallerySelection } from '../gallery/ComponentDetail';
 import { getDefinition } from '../gallery/registry';
 
@@ -48,9 +48,19 @@ export function confirmationIssues(project: StudioProject, alternatives: Navigat
   return [!project.cart.length && '购物车为空，请先从图库选择组件。', !project.pagePlan.pages.length && '请至少新建一个页面。',
     project.cart.some(item => !assigned.has(item.id)) && '仍有待分配组件。', navigationConflicts(project, alternatives).length > 0 && '请处理同页主导航冲突。'].filter((value): value is string => Boolean(value));
 }
-/** M04 may reuse this canonical input; no snapshots are mutated to mark staleness. */
+/** Object keys are unordered; JSON arrays retain their content order. */
+export function canonicalJson(value: Json): string {
+  if (Array.isArray(value)) return `[${value.map(canonicalJson).join(',')}]`;
+  if (value !== null && typeof value === 'object') return `{${Object.keys(value).sort().map(key => `${JSON.stringify(key)}:${canonicalJson(value[key]!)}`).join(',')}}`;
+  return JSON.stringify(value);
+}
+/** Shared by confirmation, candidate staleness and generation history. */
 export function groupingInput(project: StudioProject, alternatives: NavigationAlternatives = {}): string {
-  return JSON.stringify({ presetId: project.presetId, cart: project.cart, pagePlan: project.pagePlan, alternatives });
+  return canonicalJson({ presetId: project.presetId,
+    cart: [...project.cart].sort((a, b) => a.id < b.id ? -1 : a.id > b.id ? 1 : 0),
+    pagePlan: { pages: project.pagePlan.pages, assignments: Object.fromEntries(project.pagePlan.pages.map(page => [page.id, [...(project.pagePlan.assignments[page.id] ?? [])].sort()])) },
+    alternatives: Object.fromEntries(Object.entries(alternatives).filter(([, ids]) => ids.length).map(([page, ids]) => [page, [...new Set(ids)].sort()])),
+  });
 }
 export function confirmPlan(project: StudioProject, alternatives: NavigationAlternatives = {}): StudioProject {
   const issues = confirmationIssues(project, alternatives);

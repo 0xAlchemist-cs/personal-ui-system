@@ -1,0 +1,12 @@
+{
+  "baseline": "595f10d58ee0f552963c802cb8dc615a88d741f6",
+  "profile": "C:\\Users\\Lenovo\\AppData\\Local\\Temp/ui-studio-m07-test-dgK9WL",
+  "origin": "http://127.0.0.1:37385/",
+  "checks": [],
+  "errors": [
+    "page.evaluate: Execution context was destroyed, most likely because of a navigation.\n    at C:\\Users\\Lenovo\\orca\\workspaces\\personal-ui-systerm\\ui-studio-m00-core\\showcase\\app\\src\\features\\studio\\storage\\browser-check.mjs:45:30"
+  ],
+  "passed": false,
+  "browser": "156.0.8078.74",
+  "finishedAt": "2026-11-02T04:13:51.124Z"
+}

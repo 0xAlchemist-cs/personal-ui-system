@@ -1,0 +1,17 @@
+{
+  "baseline": "595f10d58ee0f552963c802cb8dc615a88d741f6",
+  "profile": "C:\\Users\\Lenovo\\AppData\\Local\\Temp/ui-studio-m07-test-JcAa72",
+  "origin": "http://127.0.0.1:1639/",
+  "checks": [
+    "Full project JSON equality: cart/pagePlan/candidates/history/workingDoc/device overrides/source relations; ordered writes snapshot caller data; single-argument save preserves sidecar",
+    "Create/read/rename/copy/delete/open; prepare import writes nothing; confirmed import assigns new ID without overwrite and retains internal relationships; ordinary legacy import stays usable",
+    "Bad JSON/version/unknown component preserve current and database data; concurrent favorite dedupe, cancellation and invalid favorite retention leave cart and lastOpenProject intact",
+    "Real database legacy dual-navigation requires confirmation; valid sidecar and copy restore alternatives; file import omits sidecar and requires confirmation for conflict; stale confirmation is not activated even after rename",
+    "Actual IndexedDB transaction abort clears saved state, retains memory and serializable JSON, keeps previous disk version, and retries successfully",
+    "Closed persistent context/browser process, reopened same dedicated profile and origin, recovered every project session including valid/stale sidecars and confirmation semantics, complete project JSON and preferences exactly"
+  ],
+  "errors": [],
+  "passed": true,
+  "browser": "156.0.8078.74",
+  "finishedAt": "2026-11-02T04:18:23.698Z"
+}

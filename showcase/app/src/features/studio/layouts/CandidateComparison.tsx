@@ -13,9 +13,10 @@ const DEVICES: { id: Device; label: string }[] = [
   { id: 'desktop', label: '桌面 1440' }, { id: 'tablet', label: '平板 768' }, { id: 'mobile', label: '手机 375' },
 ];
 
-export function CandidateComparison({ event, project, currentInputKey, onChange }: {
+export function CandidateComparison({ event, project, currentInputKey, onChange, onEnterEditor }: {
   event: ComparisonEvent | null; project: StudioProject; currentInputKey: string;
   onChange: (project: StudioProject) => void;
+  onEnterEditor?: () => void;
 }) {
   const [seed, setSeed] = useState(1);
   const [device, setDevice] = useState<Device>('desktop');
@@ -100,7 +101,10 @@ export function CandidateComparison({ event, project, currentInputKey, onChange 
     </div>
     {project.workingDoc && <aside className="sc-handoff" aria-label="已交接稿件状态">
       <strong>已交接工作稿 · 来源：{workingSource}</strong>
-      <p>revision {project.workingDoc.revision} · {project.workingDoc.pages.length} 页。重新生成候选不修改此稿；编辑器由后续模块提供，本页不伪造编辑完成。</p>
+      <p>revision {project.workingDoc.revision} · {project.workingDoc.pages.length} 页。重新生成候选不修改此稿。</p>
+      {onEnterEditor
+        ? <Button type="primary" onClick={onEnterEditor} data-testid="enter-editor">进入编辑</Button>
+        : <p>编辑器由 M05 提供；本页不伪造编辑完成。</p>}
     </aside>}
   </section>;
 }

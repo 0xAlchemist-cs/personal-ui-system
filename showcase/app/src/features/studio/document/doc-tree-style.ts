@@ -31,7 +31,18 @@ export function boxStyles(resolved: StylePatch): CSSProperties {
 export function docTreeStyle(node: DocNode, device: Device): CSSProperties {
   const s = resolveStyle(node, device);
   const style: CSSProperties = { ...boxStyles(s) };
-  if (s.heightMode === 'fixed' && typeof s.height === 'number' && s.height > 0) style.height = `${s.height}px`;
+  // Free geometry renders at its true size: an oversized free node must stay oversized so
+  // clipping diagnostics see real geometry, and a free container must keep its required
+  // width/height even when a reset left the numbers without explicit modes.
+  const freeContainer = node.componentId === 'layout.free';
+  if (freeContainer && typeof s.width === 'number' && s.width > 0) {
+    style.width = `${s.width}px`;
+    style.marginInline = undefined;
+  } else if (s.position === 'free' && s.widthMode === 'fixed' && typeof s.width === 'number' && s.width > 0) {
+    style.width = `${s.width}px`;
+    style.marginInline = undefined;
+  }
+  if ((s.heightMode === 'fixed' || freeContainer) && typeof s.height === 'number' && s.height > 0) style.height = `${s.height}px`;
   if (typeof s.gap === 'number') style.gap = `${s.gap}px`;
   if (typeof s.padding === 'number') style.padding = `${s.padding}px`;
   if (typeof s.radius === 'number') style.borderRadius = `${s.radius}px`;

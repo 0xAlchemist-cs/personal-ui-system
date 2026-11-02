@@ -1,0 +1,8 @@
+
+ RUN  v5.0.5 C:/Users/Lenovo/orca/workspaces/personal-ui-systerm/ui-studio-m00-core/showcase/app
+
+
+ Test Files  1 passed (1)
+      Tests  16 passed (16)
+   Start at  09:02:15
+   Duration  27.57s (import 96%, tests 2%, transform 2%)
