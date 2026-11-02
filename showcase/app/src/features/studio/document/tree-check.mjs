@@ -19,6 +19,7 @@ const setPage = async pageId => {
   await page.getByLabel('预览页面').selectOption(pageId);
   await expect.poll(() => frame.evaluate(element => element.dataset.pageId)).toBe(pageId);
 };
+const noAlerts = async () => expect(page.locator('.dt-frame [role="alert"]')).toHaveCount(0);
 try {
   await page.goto(`${base}/iframe.html?id=studio-doc-tree--document&viewMode=story`);
   await expect(frame).toBeVisible();
@@ -37,6 +38,7 @@ try {
   });
   expect(mediaFirst.first).toBe(true);
   expect(mediaFirst.panelX).toBeLessThan(mediaFirst.textX);
+  await noAlerts();
   await page.screenshot({ path: `${out}/tree-home-desktop.png`, fullPage: true });
   await setPage('demo-guide');
   await expect.poll(async () => page.evaluate(() => {
@@ -45,6 +47,7 @@ try {
     const box = root.getBoundingClientRect();
     return { width: root.offsetWidth, centered: Math.abs(box.x - (frameBox.x + (frameBox.width - root.offsetWidth) / 2)) < 2 };
   })).toEqual({ width: 720, centered: true });
+  await noAlerts();
   await page.screenshot({ path: `${out}/tree-guide-desktop.png`, fullPage: true });
   await setPage('demo-admin');
   await expect.poll(async () => nodeBox('admin-side').evaluate(element => element.offsetWidth)).toBe(240);
@@ -53,6 +56,7 @@ try {
     const main = document.querySelector('[data-node-id="admin-main"]').getBoundingClientRect();
     return Math.abs(side.y - main.y) < 1;
   })).toBe(true);
+  await noAlerts();
   checks.push('desktop 1440 frame: 2:1 hero ratio tracks, mirrored media-first hero DOM, article capped to 720px and centered, 240px nav column beside main');
 
   // Tablet: nav column fills, plain row stacks, grids clamp to two columns, main zone first.
@@ -69,6 +73,10 @@ try {
   expect(tablet.stacked).toBe(true);
   expect(tablet.mainFirst).toBe(true);
   expect(await tracks('admin-stats-grid')).toHaveLength(2);
+  const domOrder = await page.evaluate(() => [...document.querySelector('[data-node-id="admin-filters-row"]').children]
+    .map(child => child.querySelector('[data-node-id]')?.dataset.nodeId));
+  expect(domOrder).toEqual(['admin-results', 'admin-tools']);
+  await noAlerts();
   await page.screenshot({ path: `${out}/tree-admin-tablet.png`, fullPage: true });
   checks.push('tablet 768 frame: nav column fills instead of fixed 240, plain row stacks vertically, 3-col grid clamps to 2, ratio row keeps main (results) above tools');
 
@@ -86,6 +94,7 @@ try {
   expect(mobileHero.stacked).toBe(true);
   expect(mobileHero.mediaFirst).toBe(true);
   expect(await tracks('home-grid')).toHaveLength(1);
+  await noAlerts();
   const collapsed = await page.evaluate(() => {
     const nav = document.querySelector('.sg-site-header nav');
     return { navHidden: nav.offsetParent === null, menuVisible: document.querySelector('.sg-mobile-menu').offsetParent !== null };
@@ -99,8 +108,9 @@ try {
   await page.screenshot({ path: `${out}/tree-home-mobile.png`, fullPage: true });
   await setPage('demo-admin');
   expect(await page.evaluate(() => document.querySelector('.dt-frame').scrollWidth <= document.querySelector('.dt-frame').clientWidth + 1)).toBe(true);
-  const tableVisible = await page.locator('[data-node-id="admin-table"] [data-component="DataTable"], [data-node-id="admin-table"]').last().isVisible();
+  const tableVisible = await page.locator('[data-node-id="admin-table"]').isVisible();
   expect(tableVisible).toBe(true);
+  await noAlerts();
   await page.screenshot({ path: `${out}/tree-admin-mobile.png`, fullPage: true });
   checks.push('mobile 375 frame: hero stacks with media still first, grids single column, header collapses to real menu toggle, admin page keeps table inside local scroll without frame overflow');
 

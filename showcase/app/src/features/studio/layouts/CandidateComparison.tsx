@@ -24,7 +24,13 @@ export function CandidateComparison({ event, project, currentInputKey, onChange 
   const [error, setError] = useState('');
   const deviceGroup = useId();
   const stale = Boolean(event && event.inputKey !== currentInputKey);
-  const canGenerate = Boolean(event) && !stale;
+  // Generation and manual assembly need the current confirmed grouping; an unconfirmed project
+  // must not sneak past re-confirmation even when the input key happens to match.
+  const canGenerate = Boolean(event) && !stale && project.planConfirmed;
+  // Every candidate carries its own input key: after a rename-and-reconfirm the old batch keeps
+  // its snapshots but is honestly stale and unselectable until a fresh batch is generated.
+  const candidateStale = (candidate: { inputKey: string }) => candidate.inputKey !== currentInputKey || !project.planConfirmed;
+  const batchStale = project.candidates.length > 0 && candidateStale(project.candidates[0]!);
   const pages = project.candidates[0]?.doc.pages ?? [];
   const currentPage = pages.find(page => page.id === pageId) ?? pages[0];
   const workingSource = project.workingDoc
@@ -72,17 +78,20 @@ export function CandidateComparison({ event, project, currentInputKey, onChange 
       {!event && '尚未确认分组；先在第 02 步确认页面归属。'}
       {event && stale && '分组已变化：候选已过期，请回到第 02 步重新确认后再生成。'}
       {event && !stale && !project.candidates.length && !note && '尚未生成方案；点击“生成方案”查看最多三套结构。'}
+      {batchStale && <span>当前候选来自已变更的分组输入，仅作历史参考；重新生成后才能选择，工作稿保留。</span>}
       {note && <span>{note}</span>}
-      {project.candidates.length > 0 && <small>seed {seed} · 同输入同 seed 可复现；候选原稿不会被编辑覆盖。</small>}
+      {project.candidates.length > 0 && !batchStale && <small>seed {seed} · 同输入同 seed 可复现；候选原稿不会被编辑覆盖。</small>}
     </div>
     {error && <p className="sc-compare-error" role="alert">{error}</p>}
-    {project.candidates.length > 0 ? <ol className="sc-candidates">{project.candidates.map((candidate, index) => <li key={candidate.id} className="sc-candidate" data-candidate-id={candidate.id}>
+    {project.candidates.length > 0 ? <ol className="sc-candidates">{project.candidates.map((candidate, index) => <li key={candidate.id} className={candidateStale(candidate) ? 'sc-candidate sc-candidate--stale' : 'sc-candidate'} data-candidate-id={candidate.id}>
       <header><h2>方案 {PLAN_LETTERS[index] ?? index + 1}</h2><code title={candidate.signature}>{candidate.signature.slice(0, 8)}…{candidate.signature.slice(-6)}</code></header>
       <ul className="sc-candidate-notes">{candidate.explanation.map((line, item) => <li key={item}>{line}</li>)}</ul>
       <div className="sc-candidate-stage">
         <DocumentPreview doc={candidate.doc} pageId={currentPage?.id} device={device} label={`方案 ${PLAN_LETTERS[index] ?? index + 1} · ${currentPage?.title ?? '页面'} · ${device} 预览`} />
       </div>
-      <footer><Button type="primary" disabled={!canGenerate} onClick={() => handOff(candidate.id)}>使用此方案并交接</Button>
+      <footer>
+        {candidateStale(candidate) && <span className="sc-candidate-stale">来自旧分组输入 · 重新生成后可选</span>}
+        <Button type="primary" disabled={!canGenerate || candidateStale(candidate)} onClick={() => handOff(candidate.id)}>使用此方案并交接</Button>
         {project.sourceVariantId === candidate.id && <span className="sc-muted">当前工作稿起点</span>}</footer>
     </li>)}</ol> : <div className="sc-compare-empty"><p>{event ? '当前没有可比较的候选；可重新生成，或直接自由拼装。' : '完成分组确认后，这里会出现真实候选。'}</p></div>}
     <div className="sc-compare-footer">

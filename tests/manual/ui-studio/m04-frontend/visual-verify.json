@@ -1,0 +1,9 @@
+{
+  "base": "http://127.0.0.1:6016",
+  "outcome": "passed",
+  "checks": [
+    "reconfirm-stale visual state: 3 dashed cards, all handoff buttons disabled with not-allowed cursor, per-card and status staleness copy visible",
+    "zoomed crops saved: reconfirm-stale-status.png, reconfirm-stale-card-head.png, reconfirm-stale-card-footer.png"
+  ],
+  "errors": []
+}

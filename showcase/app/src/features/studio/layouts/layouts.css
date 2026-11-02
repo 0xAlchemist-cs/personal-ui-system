@@ -19,6 +19,8 @@
 .sc-candidate-notes{margin:0;padding-left:20px;color:var(--pui-color-muted);display:grid;gap:4px}
 .sc-candidate-stage{overflow:auto;border-radius:8px}
 .sc-candidate>footer{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.sc-candidate--stale{border-style:dashed}
+.sc-candidate-stale{color:var(--pui-color-warning);font-size:12px}
 .sc-compare-empty{padding:32px;text-align:center;color:var(--pui-color-muted);background:var(--pui-color-surface);border:1px dashed var(--pui-color-border);border-radius:12px}
 .sc-compare-footer{display:flex;gap:12px;align-items:center;flex-wrap:wrap;padding-top:8px;border-top:1px solid var(--pui-color-border)}
 .sc-handoff{padding:16px 20px;border:1px solid var(--pui-color-success);border-radius:8px;display:grid;gap:4px}

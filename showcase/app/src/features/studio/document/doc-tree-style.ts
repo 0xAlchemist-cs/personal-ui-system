@@ -56,6 +56,16 @@ export function flexItemStyle(node: DocNode, device: Device): CSSProperties {
   return {};
 }
 
+/**
+ * Single-column ratio rows render the main zone first in the DOM, so reading order and keyboard
+ * order match the lifted visual order instead of relying on CSS `order`.
+ */
+export function orderedChildren(node: DocNode, plan: ContainerPlan): number[] {
+  const indices = node.children.map((_, index) => index);
+  if (plan.mainIndex === null || plan.display !== 'flex') return indices;
+  return [plan.mainIndex, ...indices.filter(index => index !== plan.mainIndex)];
+}
+
 export type ContainerPlan = {
   kind: 'row' | 'column' | 'grid' | 'free';
   display: 'flex' | 'grid' | 'block';

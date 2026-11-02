@@ -85,6 +85,28 @@ try {
   await page.screenshot({ path: `${out}/comparison-stale.png`, fullPage: false });
   checks.push('cart change marks candidates stale: generation, selection and manual assembly pause until re-confirmation');
 
+  // Coordinator fix loop: rename a page, re-confirm, and require per-candidate staleness until a
+  // fresh batch for the new input is generated and selected.
+  await page.getByRole('button', { name: /02 购物车与分组/ }).click();
+  await page.locator('.sc-items li').last().getByRole('button', { name: '移除', exact: true }).click();
+  await page.getByRole('textbox', { name: /重命名示例页面/ }).fill('改名后的官网');
+  await confirm().click();
+  await expect(page.locator('.sc-candidate--stale')).toHaveCount(3);
+  await expect(page.locator('.sc-candidate').first().getByRole('button', { name: '使用此方案并交接', exact: true })).toBeDisabled();
+  await expect(page.locator('.sc-compare-status')).toContainText('来自已变更的分组输入');
+  await expect(generate()).toBeEnabled();
+  await page.screenshot({ path: `${out}/comparison-reconfirm-stale.png`, fullPage: true });
+  const beforeRenameBatch = await project();
+  await generate().click();
+  await expect(page.locator('.sc-candidate--stale')).toHaveCount(0);
+  const afterRenameBatch = await project();
+  expect(afterRenameBatch.candidates.map(candidate => candidate.id)).not.toEqual(beforeRenameBatch.candidates.map(candidate => candidate.id));
+  await page.locator('.sc-candidate').nth(1).getByRole('button', { name: '使用此方案并交接', exact: true }).click();
+  const renamedHandoff = await project();
+  expect(renamedHandoff.workingDoc.pages[0].title).toBe('改名后的官网');
+  expect(renamedHandoff.sourceVariantId).toBe(renamedHandoff.candidates[1].id);
+  checks.push('rename → re-confirm: old-input candidates stay visibly stale and unselectable, generation stays open, and the fresh batch hands off the renamed page');
+
   await open('journey-a');
   await page.getByRole('button', { name: /02 购物车与分组/ }).click();
   await confirm().click();
@@ -104,6 +126,8 @@ try {
 
   await page.setViewportSize({ width: 375, height: 812 });
   await expect.poll(() => page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  await page.locator('.sc-candidate').first().scrollIntoViewIfNeeded();
+  await expect(page.locator('.sc-candidate-stage .dt-frame').first()).toBeVisible();
   await page.screenshot({ path: `${out}/comparison-page-mobile.png`, fullPage: false });
   checks.push('comparison page itself at a real 375x812 viewport keeps everything reachable without horizontal overflow');
   await page.setViewportSize({ width: 1440, height: 900 });

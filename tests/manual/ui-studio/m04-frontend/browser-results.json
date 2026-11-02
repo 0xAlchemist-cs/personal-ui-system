@@ -1,6 +1,6 @@
 {
   "outcome": "passed",
-  "base": "http://127.0.0.1:6014",
+  "base": "http://127.0.0.1:6016",
   "browser": "156.0.8078.74",
   "viewport": "1440x900",
   "locale": "zh-CN",
@@ -15,6 +15,7 @@
     "selecting plan B deep-copies a working draft, keeps candidates untouched and names the handoff source",
     "regenerating after handoff replaces candidates but never touches the existing working draft",
     "cart change marks candidates stale: generation, selection and manual assembly pause until re-confirmation",
+    "rename → re-confirm: old-input candidates stay visibly stale and unselectable, generation stays open, and the fresh batch hands off the renamed page",
     "manual assembly keeps cart/grouping and creates an empty container draft per confirmed page, candidates retained",
     "comparison page itself at a real 375x812 viewport keeps everything reachable without horizontal overflow",
     "fixture B harness: three candidates with distinct difference notes render real admin previews including the table",

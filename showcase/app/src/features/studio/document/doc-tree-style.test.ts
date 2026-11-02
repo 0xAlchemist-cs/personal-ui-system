@@ -1,6 +1,6 @@
 import { expect, describe, it } from 'vitest';
 import type { Device, DocNode } from './types';
-import { boxStyles, docTreeStyle, flexItemStyle, paintValue, planContainer } from './doc-tree-style';
+import { boxStyles, docTreeStyle, flexItemStyle, orderedChildren, paintValue, planContainer } from './doc-tree-style';
 
 const node = (componentId: string, props: DocNode['props'] = {}, style: DocNode['style'] = {}, overrides: DocNode['overrides'] = {}): DocNode =>
   ({ id: 'n', componentId, sourceCartId: null, props, children: [], style, overrides });
@@ -75,5 +75,14 @@ describe('planContainer device rules', () => {
     expect(planContainer(node('Hero'), 'desktop')).toBeNull();
     expect(planContainer(node('layout.column'), 'mobile')).toMatchObject({ display: 'flex', flexDirection: 'column' });
     expect(planContainer(node('layout.free'), 'desktop')).toMatchObject({ display: 'block', kind: 'free' });
+  });
+  it('lifts the main zone first in the DOM only for single-column ratio rows', () => {
+    const mainRow = node('layout.row', { mainRatio: 3, mainIndex: 1 }, {});
+    mainRow.children = ['a', 'b'];
+    expect(orderedChildren(mainRow, planContainer(mainRow, 'tablet')!)).toEqual([1, 0]);
+    expect(orderedChildren(mainRow, planContainer(mainRow, 'desktop')!)).toEqual([0, 1]);
+    const plainRow = node('layout.row');
+    plainRow.children = ['a', 'b'];
+    expect(orderedChildren(plainRow, planContainer(plainRow, 'mobile')!)).toEqual([0, 1]);
   });
 });

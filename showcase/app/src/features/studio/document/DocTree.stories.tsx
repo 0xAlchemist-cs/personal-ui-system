@@ -50,7 +50,7 @@ function demoDoc(): DesignDoc {
       'admin-root': node('admin-root', 'layout.row', { children: ['admin-side', 'admin-main'] }),
       'admin-side': node('admin-side', 'layout.column', { children: ['admin-sidebar'], style: { widthMode: 'fixed', width: 240 }, overrides: { tablet: { widthMode: 'fill' }, mobile: { widthMode: 'fill' } } }),
       'admin-sidebar': leaf('admin-sidebar', 'SidebarNavigation', 'item-side'),
-      'admin-main': node('admin-main', 'layout.column', { children: ['admin-filters-row', 'admin-stats-grid', 'admin-result-group'], style: { gap: 24, padding: 24, widthMode: 'fill' } }),
+      'admin-main': node('admin-main', 'layout.column', { children: ['admin-filters-row', 'admin-stats-grid'], style: { gap: 24, padding: 24, widthMode: 'fill' } }),
       'admin-filters-row': node('admin-filters-row', 'layout.row', { children: ['admin-tools', 'admin-results'], props: { mainRatio: 3, mainIndex: 1 }, style: { gap: 24 } }),
       'admin-tools': node('admin-tools', 'layout.column', { children: ['admin-filters'] }),
       'admin-filters': leaf('admin-filters', 'SearchFilters', 'item-filters'),

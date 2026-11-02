@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import type { Device, DesignDoc } from './types';
-import { DEVICE_LABELS, DEVICE_WIDTHS, docTreeStyle, flexItemStyle, planContainer } from './doc-tree-style';
+import { DEVICE_LABELS, DEVICE_WIDTHS, docTreeStyle, flexItemStyle, orderedChildren, planContainer } from './doc-tree-style';
 import { getDefinition } from '../gallery/registry';
 import { StudioPreviewProvider } from '../StudioPreviewProvider';
 import { PreviewRuntime } from '../gallery/runtime';
@@ -46,12 +46,11 @@ function DocNodeView({ doc, nodeId, device, mode, visited }: {
   }
   return <div className={`dt-node dt-container dt-${plan.kind}`} data-node-id={node.id} data-container={node.componentId}
     style={{ ...style, display: plan.display, flexDirection: plan.flexDirection, gridTemplateColumns: plan.gridTemplateColumns, position: plan.kind === 'free' ? 'relative' : style.position }}>
-    {node.children.map((childId, index) => {
+    {orderedChildren(node, plan).map(index => {
+      const childId = node.children[index]!;
       const childNode = doc.nodes[childId];
-      const mainFirst = plan.mainIndex === index && plan.display === 'flex';
       const flexItem = plan.display === 'flex' && plan.flexDirection === 'row' && childNode ? flexItemStyle(childNode, device) : undefined;
-      return <div className="dt-child" key={childId} data-child-index={index}
-        style={{ ...flexItem, ...(mainFirst ? { order: -1 } : undefined) }}>
+      return <div className="dt-child" key={childId} data-child-index={index} style={flexItem}>
         <DocNodeView doc={doc} nodeId={childId} device={device} mode={mode} visited={[...visited, nodeId]} />
       </div>;
     })}
