@@ -53,7 +53,7 @@ export function StudioSelectionWorkbench({ initialProject, onConfirm, project: u
   });
   // Keep-alive: once entered, the editor stays mounted (hidden) so cart/compare switches inside
   // the same project never rebuild history; external replacement still rebuilds inside StudioEditor.
-  const [editorOpened, setEditorOpened] = useState(() => Boolean(initial?.workingDoc) && !requiresReconfirmation);
+  const [editorOpened, setEditorOpened] = useState(() => routeView ? routeView === 'edit' : Boolean(initial?.workingDoc) && !requiresReconfirmation);
   const [selected, setSelected] = useState<string | null>(null);
   const [alternatives, setAlternatives] = useState<NavigationAlternatives>(() => initialAlternatives ? structuredClone(initialAlternatives) : {});
   const [feedback, setFeedback] = useState(() => requiresReconfirmation ? (confirmationIssue ?? '分组需要重新确认，请重新确认页面归属。') : '');
