@@ -1,0 +1,966 @@
+{
+  "kind": "personal-ui-studio",
+  "schemaVersion": "1.0",
+  "id": "8746d2d4-1a03-4b34-b73b-480a9f4c83ce",
+  "title": "集成旅程项目",
+  "purpose": "团队管理员检索成员并编辑姓名和邮箱",
+  "targetStack": {
+    "framework": "React",
+    "language": "TypeScript",
+    "ui": "Ant Design"
+  },
+  "presetId": "minimal-saas",
+  "cart": [
+    {
+      "componentId": "SidebarNavigation",
+      "variantId": "default",
+      "props": {
+        "title": "演示工作区"
+      },
+      "id": "f9e9f607-0956-4779-abf7-38bae7b8db00"
+    },
+    {
+      "componentId": "SearchFilters",
+      "variantId": "default",
+      "props": {
+        "title": "查找演示成员"
+      },
+      "id": "db4438e6-4b2b-404a-908d-cce2ec893112"
+    },
+    {
+      "componentId": "StatsOverview",
+      "variantId": "default",
+      "props": {
+        "title": "演示成员概览"
+      },
+      "id": "7a64550a-6d3b-4bac-b300-103ec3ddf668"
+    },
+    {
+      "componentId": "DataTable",
+      "variantId": "default",
+      "props": {
+        "title": "演示成员"
+      },
+      "id": "133d08e5-7f5f-48be-9f9f-80b59b60d463"
+    },
+    {
+      "componentId": "PaginationBar",
+      "variantId": "default",
+      "props": {
+        "initialPage": 1
+      },
+      "id": "3bbbb561-df61-4f88-95b8-95ba035f5aec"
+    }
+  ],
+  "pagePlan": {
+    "pages": [
+      {
+        "id": "suggested-admin",
+        "title": "管理页",
+        "kind": "listing"
+      }
+    ],
+    "assignments": {
+      "suggested-admin": [
+        "db4438e6-4b2b-404a-908d-cce2ec893112",
+        "7a64550a-6d3b-4bac-b300-103ec3ddf668",
+        "133d08e5-7f5f-48be-9f9f-80b59b60d463",
+        "f9e9f607-0956-4779-abf7-38bae7b8db00",
+        "3bbbb561-df61-4f88-95b8-95ba035f5aec"
+      ]
+    }
+  },
+  "planConfirmed": true,
+  "candidates": [
+    {
+      "id": "8746d2d4-1a03-4b34-b73b-480a9f4c83ce-candidate-31ik2o1z6s77e-1-21",
+      "seed": 1,
+      "inputKey": "{\"alternatives\":{},\"cart\":[{\"componentId\":\"DataTable\",\"id\":\"133d08e5-7f5f-48be-9f9f-80b59b60d463\",\"props\":{\"title\":\"演示成员\"},\"variantId\":\"default\"},{\"componentId\":\"PaginationBar\",\"id\":\"3bbbb561-df61-4f88-95b8-95ba035f5aec\",\"props\":{\"initialPage\":1},\"variantId\":\"default\"},{\"componentId\":\"StatsOverview\",\"id\":\"7a64550a-6d3b-4bac-b300-103ec3ddf668\",\"props\":{\"title\":\"演示成员概览\"},\"variantId\":\"default\"},{\"componentId\":\"SearchFilters\",\"id\":\"db4438e6-4b2b-404a-908d-cce2ec893112\",\"props\":{\"title\":\"查找演示成员\"},\"variantId\":\"default\"},{\"componentId\":\"SidebarNavigation\",\"id\":\"f9e9f607-0956-4779-abf7-38bae7b8db00\",\"props\":{\"title\":\"演示工作区\"},\"variantId\":\"default\"}],\"pagePlan\":{\"assignments\":{\"suggested-admin\":[\"133d08e5-7f5f-48be-9f9f-80b59b60d463\",\"3bbbb561-df61-4f88-95b8-95ba035f5aec\",\"7a64550a-6d3b-4bac-b300-103ec3ddf668\",\"db4438e6-4b2b-404a-908d-cce2ec893112\",\"f9e9f607-0956-4779-abf7-38bae7b8db00\"]},\"pages\":[{\"id\":\"suggested-admin\",\"kind\":\"listing\",\"title\":\"管理页\"}]},\"presetId\":\"minimal-saas\"}",
+      "signature": "[{\"kind\":\"listing\",\"root\":{\"children\":[{\"children\":[{\"children\":[{\"children\":[],\"component\":\"SidebarNavigation\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{\"mobile\":{\"widthMode\":\"fill\"},\"tablet\":{\"widthMode\":\"fill\"}},\"props\":{},\"style\":{\"gap\":24,\"width\":240,\"widthMode\":\"fixed\"}},{\"children\":[{\"children\":[{\"children\":[{\"children\":[],\"component\":\"SearchFilters\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{},\"props\":{},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}},{\"children\":[{\"children\":[],\"component\":\"DataTable\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}},{\"children\":[],\"component\":\"PaginationBar\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{},\"props\":{},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}}],\"component\":\"layout.row\",\"overrides\":{},\"props\":{\"mainIndex\":1,\"mainRatio\":2},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}},{\"children\":[],\"component\":\"StatsOverview\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{},\"props\":{},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}}],\"component\":\"layout.row\",\"overrides\":{},\"props\":{},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{\"mobile\":{\"padding\":16}},\"props\":{},\"style\":{\"gap\":24,\"padding\":24,\"widthMode\":\"fill\"}}}]",
+      "explanation": [
+        "管理页：导航侧置，区域主区在右，主辅2:1，结果优先。",
+        "所有启用条目保留原文案与演示数据；手机主区优先，分栏降为单列。"
+      ],
+      "doc": {
+        "id": "8746d2d4-1a03-4b34-b73b-480a9f4c83ce-candidate-31ik2o1z6s77e-1-21-doc",
+        "revision": 0,
+        "presetId": "minimal-saas",
+        "sourceCart": [
+          {
+            "componentId": "DataTable",
+            "variantId": "default",
+            "props": {
+              "title": "演示成员"
+            },
+            "id": "133d08e5-7f5f-48be-9f9f-80b59b60d463"
+          },
+          {
+            "componentId": "PaginationBar",
+            "variantId": "default",
+            "props": {
+              "initialPage": 1
+            },
+            "id": "3bbbb561-df61-4f88-95b8-95ba035f5aec"
+          },
+          {
+            "componentId": "StatsOverview",
+            "variantId": "default",
+            "props": {
+              "title": "演示成员概览"
+            },
+            "id": "7a64550a-6d3b-4bac-b300-103ec3ddf668"
+          },
+          {
+            "componentId": "SearchFilters",
+            "variantId": "default",
+            "props": {
+              "title": "查找演示成员"
+            },
+            "id": "db4438e6-4b2b-404a-908d-cce2ec893112"
+          },
+          {
+            "componentId": "SidebarNavigation",
+            "variantId": "default",
+            "props": {
+              "title": "演示工作区"
+            },
+            "id": "f9e9f607-0956-4779-abf7-38bae7b8db00"
+          }
+        ],
+        "pages": [
+          {
+            "id": "suggested-admin",
+            "title": "管理页",
+            "kind": "listing",
+            "rootNodeId": "node-11"
+          }
+        ],
+        "nodes": {
+          "node-0": {
+            "id": "node-0",
+            "componentId": "SidebarNavigation",
+            "sourceCartId": "f9e9f607-0956-4779-abf7-38bae7b8db00",
+            "props": {
+              "title": "演示工作区"
+            },
+            "children": [],
+            "style": {
+              "widthMode": "fill"
+            },
+            "overrides": {}
+          },
+          "node-1": {
+            "id": "node-1",
+            "componentId": "DataTable",
+            "sourceCartId": "133d08e5-7f5f-48be-9f9f-80b59b60d463",
+            "props": {
+              "title": "演示成员"
+            },
+            "children": [],
+            "style": {
+              "widthMode": "fill"
+            },
+            "overrides": {}
+          },
+          "node-2": {
+            "id": "node-2",
+            "componentId": "PaginationBar",
+            "sourceCartId": "3bbbb561-df61-4f88-95b8-95ba035f5aec",
+            "props": {
+              "initialPage": 1
+            },
+            "children": [],
+            "style": {
+              "widthMode": "fill"
+            },
+            "overrides": {}
+          },
+          "node-3": {
+            "id": "node-3",
+            "componentId": "StatsOverview",
+            "sourceCartId": "7a64550a-6d3b-4bac-b300-103ec3ddf668",
+            "props": {
+              "title": "演示成员概览"
+            },
+            "children": [],
+            "style": {
+              "widthMode": "fill"
+            },
+            "overrides": {}
+          },
+          "node-4": {
+            "id": "node-4",
+            "componentId": "SearchFilters",
+            "sourceCartId": "db4438e6-4b2b-404a-908d-cce2ec893112",
+            "props": {
+              "title": "查找演示成员"
+            },
+            "children": [],
+            "style": {
+              "widthMode": "fill"
+            },
+            "overrides": {}
+          },
+          "node-5": {
+            "id": "node-5",
+            "componentId": "layout.column",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-1",
+              "node-2"
+            ],
+            "style": {
+              "widthMode": "fill",
+              "gap": 24
+            },
+            "overrides": {}
+          },
+          "node-6": {
+            "id": "node-6",
+            "componentId": "layout.column",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-4"
+            ],
+            "style": {
+              "widthMode": "fill",
+              "gap": 24
+            },
+            "overrides": {}
+          },
+          "node-7": {
+            "id": "node-7",
+            "componentId": "layout.row",
+            "sourceCartId": null,
+            "props": {
+              "mainRatio": 2,
+              "mainIndex": 1
+            },
+            "children": [
+              "node-6",
+              "node-5"
+            ],
+            "style": {
+              "widthMode": "fill",
+              "gap": 24
+            },
+            "overrides": {}
+          },
+          "node-8": {
+            "id": "node-8",
+            "componentId": "layout.column",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-7",
+              "node-3"
+            ],
+            "style": {
+              "widthMode": "fill",
+              "gap": 24
+            },
+            "overrides": {}
+          },
+          "node-9": {
+            "id": "node-9",
+            "componentId": "layout.column",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-0"
+            ],
+            "style": {
+              "widthMode": "fixed",
+              "width": 240,
+              "gap": 24
+            },
+            "overrides": {
+              "tablet": {
+                "widthMode": "fill"
+              },
+              "mobile": {
+                "widthMode": "fill"
+              }
+            }
+          },
+          "node-10": {
+            "id": "node-10",
+            "componentId": "layout.row",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-9",
+              "node-8"
+            ],
+            "style": {
+              "widthMode": "fill",
+              "gap": 24
+            },
+            "overrides": {}
+          },
+          "node-11": {
+            "id": "node-11",
+            "componentId": "layout.column",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-10"
+            ],
+            "style": {
+              "widthMode": "fill",
+              "gap": 24,
+              "padding": 24
+            },
+            "overrides": {
+              "mobile": {
+                "padding": 16
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "8746d2d4-1a03-4b34-b73b-480a9f4c83ce-candidate-31ik2o1z6s77e-1-8",
+      "seed": 1,
+      "inputKey": "{\"alternatives\":{},\"cart\":[{\"componentId\":\"DataTable\",\"id\":\"133d08e5-7f5f-48be-9f9f-80b59b60d463\",\"props\":{\"title\":\"演示成员\"},\"variantId\":\"default\"},{\"componentId\":\"PaginationBar\",\"id\":\"3bbbb561-df61-4f88-95b8-95ba035f5aec\",\"props\":{\"initialPage\":1},\"variantId\":\"default\"},{\"componentId\":\"StatsOverview\",\"id\":\"7a64550a-6d3b-4bac-b300-103ec3ddf668\",\"props\":{\"title\":\"演示成员概览\"},\"variantId\":\"default\"},{\"componentId\":\"SearchFilters\",\"id\":\"db4438e6-4b2b-404a-908d-cce2ec893112\",\"props\":{\"title\":\"查找演示成员\"},\"variantId\":\"default\"},{\"componentId\":\"SidebarNavigation\",\"id\":\"f9e9f607-0956-4779-abf7-38bae7b8db00\",\"props\":{\"title\":\"演示工作区\"},\"variantId\":\"default\"}],\"pagePlan\":{\"assignments\":{\"suggested-admin\":[\"133d08e5-7f5f-48be-9f9f-80b59b60d463\",\"3bbbb561-df61-4f88-95b8-95ba035f5aec\",\"7a64550a-6d3b-4bac-b300-103ec3ddf668\",\"db4438e6-4b2b-404a-908d-cce2ec893112\",\"f9e9f607-0956-4779-abf7-38bae7b8db00\"]},\"pages\":[{\"id\":\"suggested-admin\",\"kind\":\"listing\",\"title\":\"管理页\"}]},\"presetId\":\"minimal-saas\"}",
+      "signature": "[{\"kind\":\"listing\",\"root\":{\"children\":[{\"children\":[{\"children\":[],\"component\":\"SidebarNavigation\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}},{\"children\":[{\"children\":[],\"component\":\"StatsOverview\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}},{\"children\":[{\"children\":[{\"children\":[],\"component\":\"SearchFilters\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{},\"props\":{},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}},{\"children\":[{\"children\":[],\"component\":\"DataTable\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}},{\"children\":[],\"component\":\"PaginationBar\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{},\"props\":{},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}}],\"component\":\"layout.row\",\"overrides\":{},\"props\":{\"mainIndex\":1,\"mainRatio\":2},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{},\"props\":{},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{},\"props\":{},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{\"mobile\":{\"padding\":16}},\"props\":{},\"style\":{\"gap\":24,\"padding\":24,\"widthMode\":\"fill\"}}}]",
+      "explanation": [
+        "管理页：导航置顶，区域主区在右，主辅2:1，概览优先。",
+        "所有启用条目保留原文案与演示数据；手机主区优先，分栏降为单列。"
+      ],
+      "doc": {
+        "id": "8746d2d4-1a03-4b34-b73b-480a9f4c83ce-candidate-31ik2o1z6s77e-1-8-doc",
+        "revision": 0,
+        "presetId": "minimal-saas",
+        "sourceCart": [
+          {
+            "componentId": "DataTable",
+            "variantId": "default",
+            "props": {
+              "title": "演示成员"
+            },
+            "id": "133d08e5-7f5f-48be-9f9f-80b59b60d463"
+          },
+          {
+            "componentId": "PaginationBar",
+            "variantId": "default",
+            "props": {
+              "initialPage": 1
+            },
+            "id": "3bbbb561-df61-4f88-95b8-95ba035f5aec"
+          },
+          {
+            "componentId": "StatsOverview",
+            "variantId": "default",
+            "props": {
+              "title": "演示成员概览"
+            },
+            "id": "7a64550a-6d3b-4bac-b300-103ec3ddf668"
+          },
+          {
+            "componentId": "SearchFilters",
+            "variantId": "default",
+            "props": {
+              "title": "查找演示成员"
+            },
+            "id": "db4438e6-4b2b-404a-908d-cce2ec893112"
+          },
+          {
+            "componentId": "SidebarNavigation",
+            "variantId": "default",
+            "props": {
+              "title": "演示工作区"
+            },
+            "id": "f9e9f607-0956-4779-abf7-38bae7b8db00"
+          }
+        ],
+        "pages": [
+          {
+            "id": "suggested-admin",
+            "title": "管理页",
+            "kind": "listing",
+            "rootNodeId": "node-10"
+          }
+        ],
+        "nodes": {
+          "node-0": {
+            "id": "node-0",
+            "componentId": "SidebarNavigation",
+            "sourceCartId": "f9e9f607-0956-4779-abf7-38bae7b8db00",
+            "props": {
+              "title": "演示工作区"
+            },
+            "children": [],
+            "style": {
+              "widthMode": "fill"
+            },
+            "overrides": {}
+          },
+          "node-1": {
+            "id": "node-1",
+            "componentId": "DataTable",
+            "sourceCartId": "133d08e5-7f5f-48be-9f9f-80b59b60d463",
+            "props": {
+              "title": "演示成员"
+            },
+            "children": [],
+            "style": {
+              "widthMode": "fill"
+            },
+            "overrides": {}
+          },
+          "node-2": {
+            "id": "node-2",
+            "componentId": "PaginationBar",
+            "sourceCartId": "3bbbb561-df61-4f88-95b8-95ba035f5aec",
+            "props": {
+              "initialPage": 1
+            },
+            "children": [],
+            "style": {
+              "widthMode": "fill"
+            },
+            "overrides": {}
+          },
+          "node-3": {
+            "id": "node-3",
+            "componentId": "StatsOverview",
+            "sourceCartId": "7a64550a-6d3b-4bac-b300-103ec3ddf668",
+            "props": {
+              "title": "演示成员概览"
+            },
+            "children": [],
+            "style": {
+              "widthMode": "fill"
+            },
+            "overrides": {}
+          },
+          "node-4": {
+            "id": "node-4",
+            "componentId": "SearchFilters",
+            "sourceCartId": "db4438e6-4b2b-404a-908d-cce2ec893112",
+            "props": {
+              "title": "查找演示成员"
+            },
+            "children": [],
+            "style": {
+              "widthMode": "fill"
+            },
+            "overrides": {}
+          },
+          "node-5": {
+            "id": "node-5",
+            "componentId": "layout.column",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-1",
+              "node-2"
+            ],
+            "style": {
+              "widthMode": "fill",
+              "gap": 24
+            },
+            "overrides": {}
+          },
+          "node-6": {
+            "id": "node-6",
+            "componentId": "layout.column",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-4"
+            ],
+            "style": {
+              "widthMode": "fill",
+              "gap": 24
+            },
+            "overrides": {}
+          },
+          "node-7": {
+            "id": "node-7",
+            "componentId": "layout.row",
+            "sourceCartId": null,
+            "props": {
+              "mainRatio": 2,
+              "mainIndex": 1
+            },
+            "children": [
+              "node-6",
+              "node-5"
+            ],
+            "style": {
+              "widthMode": "fill",
+              "gap": 24
+            },
+            "overrides": {}
+          },
+          "node-8": {
+            "id": "node-8",
+            "componentId": "layout.column",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-3",
+              "node-7"
+            ],
+            "style": {
+              "widthMode": "fill",
+              "gap": 24
+            },
+            "overrides": {}
+          },
+          "node-9": {
+            "id": "node-9",
+            "componentId": "layout.column",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-0",
+              "node-8"
+            ],
+            "style": {
+              "widthMode": "fill",
+              "gap": 24
+            },
+            "overrides": {}
+          },
+          "node-10": {
+            "id": "node-10",
+            "componentId": "layout.column",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-9"
+            ],
+            "style": {
+              "widthMode": "fill",
+              "gap": 24,
+              "padding": 24
+            },
+            "overrides": {
+              "mobile": {
+                "padding": 16
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "8746d2d4-1a03-4b34-b73b-480a9f4c83ce-candidate-31ik2o1z6s77e-1-1",
+      "seed": 1,
+      "inputKey": "{\"alternatives\":{},\"cart\":[{\"componentId\":\"DataTable\",\"id\":\"133d08e5-7f5f-48be-9f9f-80b59b60d463\",\"props\":{\"title\":\"演示成员\"},\"variantId\":\"default\"},{\"componentId\":\"PaginationBar\",\"id\":\"3bbbb561-df61-4f88-95b8-95ba035f5aec\",\"props\":{\"initialPage\":1},\"variantId\":\"default\"},{\"componentId\":\"StatsOverview\",\"id\":\"7a64550a-6d3b-4bac-b300-103ec3ddf668\",\"props\":{\"title\":\"演示成员概览\"},\"variantId\":\"default\"},{\"componentId\":\"SearchFilters\",\"id\":\"db4438e6-4b2b-404a-908d-cce2ec893112\",\"props\":{\"title\":\"查找演示成员\"},\"variantId\":\"default\"},{\"componentId\":\"SidebarNavigation\",\"id\":\"f9e9f607-0956-4779-abf7-38bae7b8db00\",\"props\":{\"title\":\"演示工作区\"},\"variantId\":\"default\"}],\"pagePlan\":{\"assignments\":{\"suggested-admin\":[\"133d08e5-7f5f-48be-9f9f-80b59b60d463\",\"3bbbb561-df61-4f88-95b8-95ba035f5aec\",\"7a64550a-6d3b-4bac-b300-103ec3ddf668\",\"db4438e6-4b2b-404a-908d-cce2ec893112\",\"f9e9f607-0956-4779-abf7-38bae7b8db00\"]},\"pages\":[{\"id\":\"suggested-admin\",\"kind\":\"listing\",\"title\":\"管理页\"}]},\"presetId\":\"minimal-saas\"}",
+      "signature": "[{\"kind\":\"listing\",\"root\":{\"children\":[{\"children\":[{\"children\":[],\"component\":\"SidebarNavigation\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}},{\"children\":[{\"children\":[],\"component\":\"SearchFilters\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}},{\"children\":[],\"component\":\"DataTable\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}},{\"children\":[],\"component\":\"PaginationBar\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}},{\"children\":[],\"component\":\"StatsOverview\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{},\"props\":{},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{},\"props\":{},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{\"mobile\":{\"padding\":16}},\"props\":{},\"style\":{\"gap\":24,\"padding\":24,\"widthMode\":\"fill\"}}}]",
+      "explanation": [
+        "管理页：导航置顶，区域单列，结果优先。",
+        "所有启用条目保留原文案与演示数据；手机主区优先，分栏降为单列。"
+      ],
+      "doc": {
+        "id": "8746d2d4-1a03-4b34-b73b-480a9f4c83ce-candidate-31ik2o1z6s77e-1-1-doc",
+        "revision": 0,
+        "presetId": "minimal-saas",
+        "sourceCart": [
+          {
+            "componentId": "DataTable",
+            "variantId": "default",
+            "props": {
+              "title": "演示成员"
+            },
+            "id": "133d08e5-7f5f-48be-9f9f-80b59b60d463"
+          },
+          {
+            "componentId": "PaginationBar",
+            "variantId": "default",
+            "props": {
+              "initialPage": 1
+            },
+            "id": "3bbbb561-df61-4f88-95b8-95ba035f5aec"
+          },
+          {
+            "componentId": "StatsOverview",
+            "variantId": "default",
+            "props": {
+              "title": "演示成员概览"
+            },
+            "id": "7a64550a-6d3b-4bac-b300-103ec3ddf668"
+          },
+          {
+            "componentId": "SearchFilters",
+            "variantId": "default",
+            "props": {
+              "title": "查找演示成员"
+            },
+            "id": "db4438e6-4b2b-404a-908d-cce2ec893112"
+          },
+          {
+            "componentId": "SidebarNavigation",
+            "variantId": "default",
+            "props": {
+              "title": "演示工作区"
+            },
+            "id": "f9e9f607-0956-4779-abf7-38bae7b8db00"
+          }
+        ],
+        "pages": [
+          {
+            "id": "suggested-admin",
+            "title": "管理页",
+            "kind": "listing",
+            "rootNodeId": "node-7"
+          }
+        ],
+        "nodes": {
+          "node-0": {
+            "id": "node-0",
+            "componentId": "SidebarNavigation",
+            "sourceCartId": "f9e9f607-0956-4779-abf7-38bae7b8db00",
+            "props": {
+              "title": "演示工作区"
+            },
+            "children": [],
+            "style": {
+              "widthMode": "fill"
+            },
+            "overrides": {}
+          },
+          "node-1": {
+            "id": "node-1",
+            "componentId": "DataTable",
+            "sourceCartId": "133d08e5-7f5f-48be-9f9f-80b59b60d463",
+            "props": {
+              "title": "演示成员"
+            },
+            "children": [],
+            "style": {
+              "widthMode": "fill"
+            },
+            "overrides": {}
+          },
+          "node-2": {
+            "id": "node-2",
+            "componentId": "PaginationBar",
+            "sourceCartId": "3bbbb561-df61-4f88-95b8-95ba035f5aec",
+            "props": {
+              "initialPage": 1
+            },
+            "children": [],
+            "style": {
+              "widthMode": "fill"
+            },
+            "overrides": {}
+          },
+          "node-3": {
+            "id": "node-3",
+            "componentId": "StatsOverview",
+            "sourceCartId": "7a64550a-6d3b-4bac-b300-103ec3ddf668",
+            "props": {
+              "title": "演示成员概览"
+            },
+            "children": [],
+            "style": {
+              "widthMode": "fill"
+            },
+            "overrides": {}
+          },
+          "node-4": {
+            "id": "node-4",
+            "componentId": "SearchFilters",
+            "sourceCartId": "db4438e6-4b2b-404a-908d-cce2ec893112",
+            "props": {
+              "title": "查找演示成员"
+            },
+            "children": [],
+            "style": {
+              "widthMode": "fill"
+            },
+            "overrides": {}
+          },
+          "node-5": {
+            "id": "node-5",
+            "componentId": "layout.column",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-4",
+              "node-1",
+              "node-2",
+              "node-3"
+            ],
+            "style": {
+              "widthMode": "fill",
+              "gap": 24
+            },
+            "overrides": {}
+          },
+          "node-6": {
+            "id": "node-6",
+            "componentId": "layout.column",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-0",
+              "node-5"
+            ],
+            "style": {
+              "widthMode": "fill",
+              "gap": 24
+            },
+            "overrides": {}
+          },
+          "node-7": {
+            "id": "node-7",
+            "componentId": "layout.column",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-6"
+            ],
+            "style": {
+              "widthMode": "fill",
+              "gap": 24,
+              "padding": 24
+            },
+            "overrides": {
+              "mobile": {
+                "padding": 16
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "generationHistory": [
+    {
+      "inputKey": "{\"alternatives\":{},\"cart\":[{\"componentId\":\"DataTable\",\"id\":\"133d08e5-7f5f-48be-9f9f-80b59b60d463\",\"props\":{\"title\":\"演示成员\"},\"variantId\":\"default\"},{\"componentId\":\"PaginationBar\",\"id\":\"3bbbb561-df61-4f88-95b8-95ba035f5aec\",\"props\":{\"initialPage\":1},\"variantId\":\"default\"},{\"componentId\":\"StatsOverview\",\"id\":\"7a64550a-6d3b-4bac-b300-103ec3ddf668\",\"props\":{\"title\":\"演示成员概览\"},\"variantId\":\"default\"},{\"componentId\":\"SearchFilters\",\"id\":\"db4438e6-4b2b-404a-908d-cce2ec893112\",\"props\":{\"title\":\"查找演示成员\"},\"variantId\":\"default\"},{\"componentId\":\"SidebarNavigation\",\"id\":\"f9e9f607-0956-4779-abf7-38bae7b8db00\",\"props\":{\"title\":\"演示工作区\"},\"variantId\":\"default\"}],\"pagePlan\":{\"assignments\":{\"suggested-admin\":[\"133d08e5-7f5f-48be-9f9f-80b59b60d463\",\"3bbbb561-df61-4f88-95b8-95ba035f5aec\",\"7a64550a-6d3b-4bac-b300-103ec3ddf668\",\"db4438e6-4b2b-404a-908d-cce2ec893112\",\"f9e9f607-0956-4779-abf7-38bae7b8db00\"]},\"pages\":[{\"id\":\"suggested-admin\",\"kind\":\"listing\",\"title\":\"管理页\"}]},\"presetId\":\"minimal-saas\"}",
+      "signatures": [
+        "[{\"kind\":\"listing\",\"root\":{\"children\":[{\"children\":[{\"children\":[{\"children\":[],\"component\":\"SidebarNavigation\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{\"mobile\":{\"widthMode\":\"fill\"},\"tablet\":{\"widthMode\":\"fill\"}},\"props\":{},\"style\":{\"gap\":24,\"width\":240,\"widthMode\":\"fixed\"}},{\"children\":[{\"children\":[{\"children\":[{\"children\":[],\"component\":\"SearchFilters\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{},\"props\":{},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}},{\"children\":[{\"children\":[],\"component\":\"DataTable\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}},{\"children\":[],\"component\":\"PaginationBar\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{},\"props\":{},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}}],\"component\":\"layout.row\",\"overrides\":{},\"props\":{\"mainIndex\":1,\"mainRatio\":2},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}},{\"children\":[],\"component\":\"StatsOverview\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{},\"props\":{},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}}],\"component\":\"layout.row\",\"overrides\":{},\"props\":{},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{\"mobile\":{\"padding\":16}},\"props\":{},\"style\":{\"gap\":24,\"padding\":24,\"widthMode\":\"fill\"}}}]",
+        "[{\"kind\":\"listing\",\"root\":{\"children\":[{\"children\":[{\"children\":[],\"component\":\"SidebarNavigation\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}},{\"children\":[{\"children\":[],\"component\":\"StatsOverview\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}},{\"children\":[{\"children\":[{\"children\":[],\"component\":\"SearchFilters\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{},\"props\":{},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}},{\"children\":[{\"children\":[],\"component\":\"DataTable\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}},{\"children\":[],\"component\":\"PaginationBar\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{},\"props\":{},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}}],\"component\":\"layout.row\",\"overrides\":{},\"props\":{\"mainIndex\":1,\"mainRatio\":2},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{},\"props\":{},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{},\"props\":{},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{\"mobile\":{\"padding\":16}},\"props\":{},\"style\":{\"gap\":24,\"padding\":24,\"widthMode\":\"fill\"}}}]",
+        "[{\"kind\":\"listing\",\"root\":{\"children\":[{\"children\":[{\"children\":[],\"component\":\"SidebarNavigation\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}},{\"children\":[{\"children\":[],\"component\":\"SearchFilters\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}},{\"children\":[],\"component\":\"DataTable\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}},{\"children\":[],\"component\":\"PaginationBar\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}},{\"children\":[],\"component\":\"StatsOverview\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{},\"props\":{},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{},\"props\":{},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{\"mobile\":{\"padding\":16}},\"props\":{},\"style\":{\"gap\":24,\"padding\":24,\"widthMode\":\"fill\"}}}]"
+      ]
+    }
+  ],
+  "workingDoc": {
+    "id": "8746d2d4-1a03-4b34-b73b-480a9f4c83ce-working-8746d2d4-1a03-4b34-b73b-480a9f4c83ce-candidate-31ik2o1z6s77e-1-8",
+    "revision": 1,
+    "presetId": "minimal-saas",
+    "sourceCart": [
+      {
+        "componentId": "DataTable",
+        "variantId": "default",
+        "props": {
+          "title": "演示成员"
+        },
+        "id": "133d08e5-7f5f-48be-9f9f-80b59b60d463"
+      },
+      {
+        "componentId": "PaginationBar",
+        "variantId": "default",
+        "props": {
+          "initialPage": 1
+        },
+        "id": "3bbbb561-df61-4f88-95b8-95ba035f5aec"
+      },
+      {
+        "componentId": "StatsOverview",
+        "variantId": "default",
+        "props": {
+          "title": "演示成员概览"
+        },
+        "id": "7a64550a-6d3b-4bac-b300-103ec3ddf668"
+      },
+      {
+        "componentId": "SearchFilters",
+        "variantId": "default",
+        "props": {
+          "title": "查找演示成员"
+        },
+        "id": "db4438e6-4b2b-404a-908d-cce2ec893112"
+      },
+      {
+        "componentId": "SidebarNavigation",
+        "variantId": "default",
+        "props": {
+          "title": "演示工作区"
+        },
+        "id": "f9e9f607-0956-4779-abf7-38bae7b8db00"
+      }
+    ],
+    "pages": [
+      {
+        "id": "suggested-admin",
+        "title": "管理页",
+        "kind": "listing",
+        "rootNodeId": "node-10"
+      }
+    ],
+    "nodes": {
+      "node-0": {
+        "id": "node-0",
+        "componentId": "SidebarNavigation",
+        "sourceCartId": "f9e9f607-0956-4779-abf7-38bae7b8db00",
+        "props": {
+          "title": "演示工作区"
+        },
+        "children": [],
+        "style": {
+          "widthMode": "fill"
+        },
+        "overrides": {}
+      },
+      "node-1": {
+        "id": "node-1",
+        "componentId": "DataTable",
+        "sourceCartId": "133d08e5-7f5f-48be-9f9f-80b59b60d463",
+        "props": {
+          "title": "演示成员"
+        },
+        "children": [],
+        "style": {
+          "widthMode": "fill"
+        },
+        "overrides": {}
+      },
+      "node-2": {
+        "id": "node-2",
+        "componentId": "PaginationBar",
+        "sourceCartId": "3bbbb561-df61-4f88-95b8-95ba035f5aec",
+        "props": {
+          "initialPage": 1
+        },
+        "children": [],
+        "style": {
+          "widthMode": "fill"
+        },
+        "overrides": {}
+      },
+      "node-3": {
+        "id": "node-3",
+        "componentId": "StatsOverview",
+        "sourceCartId": "7a64550a-6d3b-4bac-b300-103ec3ddf668",
+        "props": {
+          "title": "演示成员概览"
+        },
+        "children": [],
+        "style": {
+          "widthMode": "fill"
+        },
+        "overrides": {}
+      },
+      "node-4": {
+        "id": "node-4",
+        "componentId": "SearchFilters",
+        "sourceCartId": "db4438e6-4b2b-404a-908d-cce2ec893112",
+        "props": {
+          "title": "查找演示成员"
+        },
+        "children": [],
+        "style": {
+          "widthMode": "fill"
+        },
+        "overrides": {}
+      },
+      "node-5": {
+        "id": "node-5",
+        "componentId": "layout.column",
+        "sourceCartId": null,
+        "props": {},
+        "children": [
+          "node-1",
+          "node-2"
+        ],
+        "style": {
+          "widthMode": "fill",
+          "gap": 24
+        },
+        "overrides": {}
+      },
+      "node-6": {
+        "id": "node-6",
+        "componentId": "layout.column",
+        "sourceCartId": null,
+        "props": {},
+        "children": [
+          "node-4"
+        ],
+        "style": {
+          "widthMode": "fill",
+          "gap": 24
+        },
+        "overrides": {}
+      },
+      "node-7": {
+        "id": "node-7",
+        "componentId": "layout.row",
+        "sourceCartId": null,
+        "props": {
+          "mainRatio": 2,
+          "mainIndex": 1
+        },
+        "children": [
+          "node-6",
+          "node-5"
+        ],
+        "style": {
+          "widthMode": "fill",
+          "gap": 24
+        },
+        "overrides": {}
+      },
+      "node-8": {
+        "id": "node-8",
+        "componentId": "layout.column",
+        "sourceCartId": null,
+        "props": {},
+        "children": [
+          "node-3",
+          "node-7"
+        ],
+        "style": {
+          "widthMode": "fill",
+          "gap": 24
+        },
+        "overrides": {}
+      },
+      "node-9": {
+        "id": "node-9",
+        "componentId": "layout.column",
+        "sourceCartId": null,
+        "props": {},
+        "children": [
+          "node-0",
+          "node-8"
+        ],
+        "style": {
+          "widthMode": "fill",
+          "gap": 24
+        },
+        "overrides": {}
+      },
+      "node-10": {
+        "id": "node-10",
+        "componentId": "layout.column",
+        "sourceCartId": null,
+        "props": {},
+        "children": [
+          "node-9"
+        ],
+        "style": {
+          "widthMode": "fill",
+          "gap": 24,
+          "padding": 20
+        },
+        "overrides": {
+          "mobile": {
+            "padding": 16
+          }
+        }
+      }
+    }
+  },
+  "sourceVariantId": "8746d2d4-1a03-4b34-b73b-480a9f4c83ce-candidate-31ik2o1z6s77e-1-8"
+}
