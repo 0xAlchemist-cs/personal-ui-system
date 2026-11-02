@@ -2,6 +2,9 @@ import type { Meta, StoryObj } from '@storybook/react-vite';
 import { useState } from 'react';
 import { applyEdits } from '../document/commands';
 import { createWorkingDoc } from '../document/working-doc';
+import { createProject } from '../document/project';
+import { getDefinition } from '../gallery/registry';
+import { DocumentPreview } from '../document/DocTree';
 import type { StudioProject } from '../document/types';
 import { acceptCandidateBatch, generateCandidates } from '../layouts/generate';
 import { fixtureA, fixtureD } from '../layouts/fixtures';
@@ -46,6 +49,26 @@ function desktopOverrideDraft(): StudioProject {
   return { ...project, workingDoc: doc };
 }
 
+function dragDraft(): StudioProject {
+  const project = overlapDraft();
+  return { ...project, workingDoc: applyEdits(project.workingDoc!, [
+    { type: 'set-style', nodeId: 'root-0-container', device: 'base', patch: { width: 600, height: 220, padding: 24 } },
+    { type: 'insert-container', pageId: 'website', parentId: 'root-0', index: 1, mode: 'column', style: { widthMode: 'fixed', width: 600, heightMode: 'fixed', height: 180, padding: 24 } },
+    { type: 'insert', pageId: 'website', parentId: 'root-0-container-2', index: 0, item: project.cart.find(item => item.componentId === 'Button')! },
+  ]) };
+}
+
+function runtimeDraft(): StudioProject {
+  const project = createProject('编辑与运行分离');
+  project.cart = ['Tabs', 'EditDialog', 'Hero', 'Progress', 'TextInput', 'Button'].map((componentId, i) => ({
+    id: `runtime-${i}`, componentId, variantId: 'default', props: structuredClone(getDefinition(componentId)!.variants[0]!.props),
+  }));
+  project.pagePlan = { pages: [{ id: 'runtime', title: '运行交互', kind: 'detail' }], assignments: { runtime: project.cart.map(item => item.id) } };
+  project.planConfirmed = true;
+  const draft = createWorkingDoc(project, null);
+  return { ...draft, workingDoc: applyEdits(draft.workingDoc!, project.cart.map((item, index) => ({ type: 'insert' as const, pageId: 'runtime', parentId: 'root-0', index, item }))) };
+}
+
 const meta = { id: 'studio-editor', title: 'Studio/编辑器', parameters: { layout: 'fullscreen' } } satisfies Meta;
 export default meta;
 type Story = StoryObj<typeof meta>;
@@ -54,6 +77,7 @@ function Interactive({ initial }: { initial: StudioProject }) {
   const [project, setProject] = useState(initial);
   return <StudioPreviewProvider presetId={project.workingDoc?.presetId ?? 'minimal-saas'}>
     <StudioEditor project={project} onChange={setProject} />
+    <details><summary>验收数据 · 当前项目</summary><pre data-testid="editor-project">{JSON.stringify(project, null, 2)}</pre></details>
   </StudioPreviewProvider>;
 }
 
@@ -61,4 +85,7 @@ export const CandidateEdit: Story = { render: () => <Interactive initial={candid
 export const FreeAssembly: Story = { render: () => <Interactive initial={freeAssemblyDraft()} /> };
 export const FreeOverlapAndMobileClip: Story = { render: () => <Interactive initial={overlapDraft()} /> };
 export const LegacyDesktopOverride: Story = { render: () => <Interactive initial={desktopOverrideDraft()} /> };
-export const JourneyFromComparison: Story = { render: () => <StudioSelectionWorkbench initialProject={candidateDraft()} /> };
+export const CrossContainerDrag: Story = { render: () => <Interactive initial={dragDraft()} /> };
+export const RuntimeInteractions: Story = { render: () => <Interactive initial={runtimeDraft()} /> };
+export const FrozenRuntime: Story = { render: () => <DocumentPreview doc={runtimeDraft().workingDoc!} device="desktop" runtime={{ active: false, reducedMotion: true }} /> };
+export const JourneyFromComparison: Story = { render: () => <StudioSelectionWorkbench initialProject={fixtureD()} /> };

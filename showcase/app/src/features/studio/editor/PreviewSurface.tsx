@@ -3,7 +3,7 @@ import type { CSSProperties, RefObject } from 'react';
 import type { Device, DesignDoc, DocNode, EditCommand, StylePatch } from '../document/types';
 import { DocumentPreview } from '../document/DocTree';
 import { resolveStyle } from '../document/styles';
-import { DEVICE_LABELS } from '../document/doc-tree-style';
+import { DEVICE_LABELS, DEVICE_WIDTHS } from '../document/doc-tree-style';
 import { projectFreeLayout } from './free-layout';
 import type { FreeLayoutIssue, FreeRect } from './free-layout';
 import {
@@ -82,6 +82,8 @@ export function PreviewSurface({ doc, pageId, device, zoom, mode, selectedId, pr
     canvasRef.current?.focus();
     const target = event.target as Element;
     if (target.closest('.se-issue')) return; // diagnostic chips select their node on click
+    event.preventDefault();
+    event.currentTarget.setPointerCapture(event.pointerId);
     const handle = target.closest('[data-resize-handle]');
     const nodeId = handle ? selectedId : target.closest('[data-node-id]')?.getAttribute('data-node-id') ?? null;
     if (!nodeId || !doc.nodes[nodeId]) { onSelect(null); return; }
@@ -94,7 +96,7 @@ export function PreviewSurface({ doc, pageId, device, zoom, mode, selectedId, pr
       setGesture({ kind: 'resize', nodeId, dir, startClient: start, current: start, startRect: measuredRect(el, nodeId) });
       return;
     }
-    if (resolveStyle(doc.nodes[nodeId]!, device).position === 'free') {
+    if (resolveStyle(doc.nodes[nodeId]!, device).position === 'free' && parentOf(doc, nodeId)?.componentId === 'layout.free') {
       setGesture({ kind: 'free-move', nodeId, startClient: start, current: start, startRect: measuredRect(el, nodeId) });
     } else setGesture({ kind: 'flow-move', nodeId, client: start, targetParentId: null });
   };
@@ -118,6 +120,23 @@ export function PreviewSurface({ doc, pageId, device, zoom, mode, selectedId, pr
       const dx = Math.round((client.x - gesture.startClient.x) / zoom);
       const dy = Math.round((client.y - gesture.startClient.y) / zoom);
       if (dx === 0 && dy === 0) return;
+      const targetId = dropTargetFor(doc, node.id, client.x, client.y, page?.rootNodeId);
+      const currentParent = parentOf(doc, node.id);
+      if (targetId && targetId !== currentParent?.id) {
+        const target = doc.nodes[targetId]!;
+        const targetEl = nodeElement(frameRef.current, targetId);
+        if (target.componentId === 'layout.free' && targetEl) {
+          const local = pointInContainer(targetEl, client.x, client.y, zoom);
+          onGesture([
+            { type: 'move', nodeId: node.id, parentId: targetId, index: target.children.length },
+            { type: 'set-style', nodeId: node.id, device: scope, patch: { position: 'free', x: local.x, y: local.y } },
+          ]);
+        } else onGesture([
+          { type: 'move', nodeId: node.id, parentId: targetId, index: target.children.length },
+          { type: 'set-style', nodeId: node.id, device: scope, patch: { position: 'flow' } },
+        ]);
+        return;
+      }
       onGesture([{ type: 'set-style', nodeId: node.id, device: scope, patch: { position: 'free', x: gesture.startRect.x + dx, y: gesture.startRect.y + dy } }]);
       return;
     }
@@ -165,11 +184,15 @@ export function PreviewSurface({ doc, pageId, device, zoom, mode, selectedId, pr
 
   return <div className="se-surface" data-mode={mode}>
     {mode === 'edit' && <p className="se-gesture-status" role="status">{gestureStatus(gesture, doc)}</p>}
+    {mode === 'edit' && metrics.issues.length > 0 && <div className="se-diagnostics" aria-label="自由布局诊断">
+      {metrics.issues.map((item, index) => <button key={index} type="button" className="se-chipbtn" title={item.detail}
+        onClick={() => onSelect(item.issue.nodeIds[0] ?? null)}>{issueLabel(item.issue)} · {item.issue.nodeIds.join('、')}</button>)}
+    </div>}
     <div className="se-canvas-scroll" ref={canvasRef} tabIndex={0} data-canvas="true" data-dragging={gesture ? true : undefined}
       aria-label={`设计画布 · ${page?.title ?? '无页面'} · ${DEVICE_LABELS[device]}`}
       onPointerDown={beginGesture} onPointerMove={moveGesture} onPointerUp={endGesture} onPointerCancel={() => setGesture(null)}>
       <div className="se-frame-wrap">
-        <div ref={frameRef} style={{ zoom }} data-testid="se-frame">
+        <div ref={frameRef} style={{ zoom: mode === 'preview' ? 1 : zoom, width: DEVICE_WIDTHS[device] }} data-testid="se-frame">
           {page && <DocumentPreview doc={doc} pageId={page.id} device={device} mode={mode === 'preview' ? 'preview' : 'edit'} editor={editorHooks}
             label={`设计画布 · ${page.title} · ${DEVICE_LABELS[device]}`}
             key={mode === 'preview' ? `preview-${previewSession}` : 'edit'} />}
@@ -199,7 +222,7 @@ function overlayOverrides(gesture: Gesture, zoom: number): Record<string, CSSPro
   const rect = gesture.kind === 'free-move'
     ? { ...gesture.startRect, x: gesture.startRect.x + dx, y: gesture.startRect.y + dy }
     : applyResize({ rect: gesture.startRect, origin: { x: 0, y: 0 } }, { x: dx, y: dy }, gesture.dir);
-  return { [gesture.nodeId]: transientOverride(rect) };
+  return { [gesture.nodeId]: { ...transientOverride(rect), pointerEvents: 'none' } };
 }
 
 function measuredRect(el: HTMLElement, nodeId: string): FreeRect {
@@ -222,7 +245,7 @@ function boxStyle(box: LocalBox, zoom: number): CSSProperties {
   return { left: box.left * zoom, top: box.top * zoom, width: box.width * zoom, height: box.height * zoom };
 }
 
-/** Pointer position inside a container's padding box — the free x/y coordinate space. */
+/** Pointer position inside a container's content box — the free x/y coordinate space. */
 function pointInContainer(el: HTMLElement, clientX: number, clientY: number, zoom: number): Point {
   const box = el.getBoundingClientRect();
   const style = getComputedStyle(el);
@@ -232,8 +255,9 @@ function pointInContainer(el: HTMLElement, clientX: number, clientY: number, zoo
 
 /** Innermost valid drop container under the pointer; blank canvas falls back to the page root. */
 function dropTargetFor(doc: DesignDoc, draggedId: string, clientX: number, clientY: number, fallbackRootId?: string): string | null {
-  let nodeId = document.elementFromPoint(clientX, clientY)?.closest('[data-node-id]')?.getAttribute('data-node-id') ?? null;
-  if (!nodeId && fallbackRootId && doc.nodes[fallbackRootId] && fallbackRootId !== draggedId) return fallbackRootId;
+  const hit = document.elementFromPoint(clientX, clientY);
+  let nodeId = hit?.closest('[data-node-id]')?.getAttribute('data-node-id') ?? null;
+  if (!nodeId && hit?.closest('.dt-frame') && fallbackRootId && doc.nodes[fallbackRootId] && fallbackRootId !== draggedId) return fallbackRootId;
   while (nodeId) {
     const node = doc.nodes[nodeId];
     if (!node) return null;

@@ -47,12 +47,12 @@ export function PageTree({ doc, cart, pageId, selectedId, insertTarget, onSelect
               <span className="se-tree-kind">{page.kind}</span>
             </button>
           </div>
-          {selected && selectedPage !== null && selectedPage !== page.id && page.rootNodeId !== selected.id && (
+          {selected && !doc.pages.some(item => item.rootNodeId === selected.id) && selectedPage !== null && selectedPage !== page.id && (
             <button type="button" className="se-tree-node" onClick={() => onGesture([{ type: 'move', nodeId: selected.id, parentId: page.rootNodeId, index: doc.nodes[page.rootNodeId]!.children.length }])}>
               <span className="se-tree-title">↳ 把「{nodeTitle(doc, selected.id)}」移到本页</span>
             </button>
           )}
-          {doc.nodes[page.rootNodeId]?.children.map(childId => <TreeNode key={childId} doc={doc} nodeId={childId} depth={1} selectedId={selectedId} onSelect={onSelect} onGesture={onGesture} moveWithin={moveWithin} />)}
+          <TreeNode doc={doc} nodeId={page.rootNodeId} depth={0} selectedId={selectedId} onSelect={onSelect} onGesture={onGesture} moveWithin={moveWithin} />
         </div>)}
       </div>
     </section>

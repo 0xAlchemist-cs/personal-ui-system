@@ -51,6 +51,14 @@ export function docTreeStyle(node: DocNode, device: Device): CSSProperties {
   if (s.fontFamily) style.fontFamily = FONT_STACKS[s.fontFamily];
   if (typeof s.fontSize === 'number') style.fontSize = `${s.fontSize}px`;
   if (typeof s.fontWeight === 'number') style.fontWeight = s.fontWeight;
+  // Component controls have their own defaults; pass explicit document typography through them.
+  Object.assign(style, {
+    ...(color ? { '--dt-color': color } : {}),
+    ...(background ? { '--dt-background': background } : {}),
+    ...(s.fontFamily ? { '--dt-font-family': FONT_STACKS[s.fontFamily] } : {}),
+    ...(s.fontSize ? { '--dt-font-size': `${s.fontSize}px` } : {}),
+    ...(s.fontWeight ? { '--dt-font-weight': s.fontWeight } : {}),
+  });
   if (s.position === 'free') {
     style.position = 'absolute';
     if (typeof s.x === 'number') style.left = `${s.x}px`;

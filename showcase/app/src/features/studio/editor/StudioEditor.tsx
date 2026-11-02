@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Button } from 'antd';
 import type { CartItem, Device, LayoutMode, PresetId, StudioProject } from '../document/types';
 import type { EditHistory } from '../document/commands';
@@ -32,7 +32,7 @@ function EditorInner({ project, onChange }: { project: StudioProject; onChange: 
   const [device, setDevice] = useState<Device>('desktop');
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const [mode, setMode] = useState<'edit' | 'preview'>('edit');
-  const [zoom, setZoom] = useState(1);
+  const [zoom, setZoom] = useState(0.5);
   const [previewSession, setPreviewSession] = useState(0);
   const [error, setError] = useState('');
   const [note, setNote] = useState('');
@@ -112,20 +112,23 @@ function EditorInner({ project, onChange }: { project: StudioProject; onChange: 
     setPreviewSession(session => session + 1); // runtime remounts, transient inputs never survive
     setMode('preview');
   };
-  const exitPreview = () => {
+  const exitPreview = useCallback(() => {
     setMode('edit');
-    requestAnimationFrame(() => (restoreFocusRef.current ?? canvasRef.current)?.focus());
-  };
+    requestAnimationFrame(() => {
+      const selected = activeSelectedId ? canvasRef.current?.querySelector<HTMLElement>(`[data-node-id="${CSS.escape(activeSelectedId)}"]`) : null;
+      (selected ?? restoreFocusRef.current ?? canvasRef.current)?.focus();
+    });
+  }, [activeSelectedId]);
 
   // Portals (dialogs, selects) escape the React tree, so preview Esc listens on window.
   useEffect(() => {
     if (mode !== 'preview') return;
     const onKey = (event: KeyboardEvent) => {
-      if (event.key === 'Escape') { event.stopPropagation(); exitPreview(); }
+      if (event.key === 'Escape' && !event.isComposing) { event.stopPropagation(); exitPreview(); }
     };
     window.addEventListener('keydown', onKey, true);
     return () => window.removeEventListener('keydown', onKey, true);
-  }, [mode]);
+  }, [mode, exitPreview]);
 
   const handleKey = (event: React.KeyboardEvent<HTMLDivElement>) => {
     const canvasFocus = Boolean(canvasRef.current?.contains(event.target as Node));

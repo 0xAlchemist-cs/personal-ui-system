@@ -2,6 +2,13 @@
    identically regardless of the actual browser viewport. */
 .dt-frame { margin-inline: auto; background: var(--pui-color-surface); color: var(--pui-color-text); border: 1px solid var(--pui-color-border); overflow: hidden; }
 .dt-node, .dt-child, .dt-leaf { min-width: 0; }
+.dt-leaf .ant-btn {
+  font-family: var(--dt-font-family, inherit);
+  font-size: var(--dt-font-size, inherit);
+  font-weight: var(--dt-font-weight, inherit);
+}
+.dt-leaf[style*="--dt-color"] > [data-component="Button"] .ant-btn { color: var(--dt-color); }
+.dt-leaf[style*="--dt-background"] > [data-component="Button"] .ant-btn { background: var(--dt-background); }
 .dt-missing { margin: 0; padding: 16px; color: var(--pui-color-warning); overflow-wrap: anywhere; }
 /* Tables keep their own local scroll instead of stretching the grid track. */
 .dt-frame [data-component="DataTable"] { overflow-x: auto; }

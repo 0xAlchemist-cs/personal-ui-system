@@ -4,7 +4,7 @@ import { resolveStyle } from '../document/styles';
 import { CATALOG } from '../gallery/catalog';
 import type { Field } from '../gallery/catalog';
 import { getDefinition } from '../gallery/registry';
-import { parentOf } from './adapter';
+import { containerTitle, nodeInSubtree, parentOf } from './adapter';
 import { scopeForDevice } from './adapter';
 import semantic from '../../../../../../design-system/tokens/semantic.json';
 import './editor.css';
@@ -61,7 +61,7 @@ export function PropertiesPanel({ doc, device, selectedId, pageRootId, onGesture
     onGesture([{ type: 'set-props', nodeId: node.id, patch }]);
   };
 
-  return <div className="se-right">
+  return <div className="se-right" key={`${node.id}:${device}:${scope}`}>
     {error && <p className="se-feedback" role="alert" data-error>{error}</p>}
     <section className="se-panel">
       <div className="se-nodehead">
@@ -70,7 +70,7 @@ export function PropertiesPanel({ doc, device, selectedId, pageRootId, onGesture
       </div>
       <p className="se-scope">
         {device === 'desktop'
-          ? <>写入范围：<strong>基础样式（全部设备共享）</strong>{hasDesktopOverride && <>；该节点存在旧<strong>桌面覆盖</strong>
+          ? <>写入范围：<strong>{scope === 'desktop' ? '桌面覆盖' : '基础样式（全部设备共享）'}</strong>{hasDesktopOverride && <>；该节点存在旧<strong>桌面覆盖</strong>
             <select aria-label="桌面编辑范围" value={desktopScope} onChange={event => setDesktopScope(event.target.value as 'base' | 'desktop')}>
               <option value="base">编辑基础样式</option>
               <option value="desktop">编辑桌面覆盖</option>
@@ -137,13 +137,13 @@ export function PropertiesPanel({ doc, device, selectedId, pageRootId, onGesture
               <option value="">未设置</option><option value="auto">auto</option><option value="fill">fill</option><option value="fixed">fixed</option>
             </select>
           </label>
-          <NumberField label="宽度 px" value={scopeStyle.width} min={1} onCommit={value => setStyle({ widthMode: 'fixed', width: value })} onReset={() => resetKeys(['width'])} />
+          <NumberField label="宽度 px" value={scopeStyle.width} min={1} onCommit={value => setStyle({ widthMode: 'fixed', width: value })} onReset={node.componentId === 'layout.free' && scope === 'base' ? undefined : () => resetKeys(['width', 'widthMode'])} />
           <label>高度模式
             <select value={scopeStyle.heightMode ?? ''} onChange={event => { const next = event.target.value as StylePatch['heightMode'] | ''; if (next) setStyle({ heightMode: next }); else resetKeys(['heightMode']); }}>
               <option value="">未设置</option><option value="auto">auto</option><option value="fixed">fixed</option>
             </select>
           </label>
-          <NumberField label="高度 px" value={scopeStyle.height} min={1} onCommit={value => setStyle({ heightMode: 'fixed', height: value })} onReset={() => resetKeys(['height'])} />
+          <NumberField label="高度 px" value={scopeStyle.height} min={1} onCommit={value => setStyle({ heightMode: 'fixed', height: value })} onReset={node.componentId === 'layout.free' && scope === 'base' ? undefined : () => resetKeys(['height', 'heightMode'])} />
           <NumberField label="padding 0–96" value={scopeStyle.padding} min={0} max={96} onCommit={value => setStyle({ padding: value })} onReset={() => resetKeys(['padding'])} />
           <NumberField label="gap 0–96" value={scopeStyle.gap} min={0} max={96} onCommit={value => setStyle({ gap: value })} onReset={() => resetKeys(['gap'])} />
           <NumberField label="圆角 0–48" value={scopeStyle.radius} min={0} max={48} onCommit={value => setStyle({ radius: value })} onReset={() => resetKeys(['radius'])} />
@@ -185,6 +185,16 @@ export function PropertiesPanel({ doc, device, selectedId, pageRootId, onGesture
         <h3>操作</h3>
         <div className="se-actions">
           {!isRoot && parent && <>
+            <label>移入目标容器（含跨页）
+              <select aria-label="移入目标容器" value="" onChange={event => {
+                const target = doc.nodes[event.target.value];
+                if (target) run([{ type: 'move', nodeId: node.id, parentId: target.id, index: target.children.filter(id => id !== node.id).length }]);
+              }}>
+                <option value="">选择目标…</option>
+                {Object.values(doc.nodes).filter(target => target.componentId.startsWith('layout.') && target.id !== parent.id && !nodeInSubtree(doc, node.id, target.id)).map(target =>
+                  <option key={target.id} value={target.id}>{containerTitle(doc, target.id)} · {target.id}</option>)}
+              </select>
+            </label>
             <button type="button" className="se-chipbtn" onClick={() => run([{ type: 'duplicate', nodeId: node.id }])}>复制节点</button>
             <button type="button" className="se-chipbtn" onClick={() => run([{ type: 'remove', nodeId: node.id }])}>删除节点</button>
             <button type="button" className="se-chipbtn" disabled={parent.children.indexOf(node.id) === parent.children.length - 1}
@@ -230,8 +240,9 @@ function TextField({ label, value, onCommit }: { label: string; value: string; o
   const commit = () => { if (draft !== value) onCommit(draft); };
   return <label>{label}<input value={draft} onChange={event => setDraft(event.target.value)} onBlur={commit}
     onKeyDown={event => {
+      if (event.nativeEvent.isComposing) return;
       if (event.key === 'Enter') event.currentTarget.blur();
-      if (event.key === 'Escape') { event.stopPropagation(); setDraft(value); event.currentTarget.blur(); }
+      if (event.key === 'Escape') { event.stopPropagation(); setDraft(value); }
     }} /></label>;
 }
 
@@ -254,8 +265,9 @@ function NumberField({ label, value, min, max, onCommit, onReset }: {
     <label>{label}<input type="number" value={draft} min={min} max={max}
       onChange={event => setDraft(event.target.value)} onBlur={commit}
       onKeyDown={event => {
+        if (event.nativeEvent.isComposing) return;
         if (event.key === 'Enter') event.currentTarget.blur();
-        if (event.key === 'Escape') { event.stopPropagation(); setDraft(external); event.currentTarget.blur(); }
+        if (event.key === 'Escape') { event.stopPropagation(); setDraft(external); }
       }}
       placeholder={value === undefined ? '未设置' : undefined} /></label>
     {onReset && value !== undefined && <button type="button" className="se-chipbtn" title="清除该字段" onClick={() => { setDraft(''); onReset(); }}>↺</button>}
