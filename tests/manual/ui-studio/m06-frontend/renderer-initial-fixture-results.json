@@ -1,0 +1,280 @@
+{
+  "renderer": "A ad8dff1",
+  "checks": [
+    {
+      "mode": "free",
+      "metrics": {
+        "x": 152,
+        "y": 112,
+        "position": "absolute",
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(154, 52, 18)",
+        "fontSize": "24px"
+      },
+      "manifest": {
+        "kind": "personal-ui-studio-reference",
+        "exportId": "c6502429-1c76-4d6a-ba90-eafebd084b55",
+        "filename": "ui-system-renderer-dependency-c6502429-1c76-4d6a-ba90-eafebd084b55.zip",
+        "scope": "final",
+        "projectId": "renderer-dependency",
+        "projectSchemaVersion": "1.0",
+        "documents": [
+          {
+            "variantId": null,
+            "edited": true,
+            "docId": "renderer-dependency-working-free",
+            "revision": 6,
+            "presetId": "minimal-saas",
+            "pageIds": [
+              "page-1"
+            ]
+          }
+        ],
+        "images": [
+          {
+            "path": "previews/1-final/1-page-1-desktop.png",
+            "exportId": "c6502429-1c76-4d6a-ba90-eafebd084b55",
+            "variantId": null,
+            "docId": "renderer-dependency-working-free",
+            "revision": 6,
+            "pageId": "page-1",
+            "pageTitle": "示例页面",
+            "device": "desktop",
+            "width": 1440,
+            "height": 500,
+            "frame": "真实运行预览初始静态帧；active=false、reducedMotion=true，动画停用，字体与图片已就绪；PNG 非动态录像。"
+          },
+          {
+            "path": "previews/1-final/1-page-1-mobile.png",
+            "exportId": "c6502429-1c76-4d6a-ba90-eafebd084b55",
+            "variantId": null,
+            "docId": "renderer-dependency-working-free",
+            "revision": 6,
+            "pageId": "page-1",
+            "pageTitle": "示例页面",
+            "device": "mobile",
+            "width": 375,
+            "height": 400,
+            "frame": "真实运行预览初始静态帧；active=false、reducedMotion=true，动画停用，字体与图片已就绪；PNG 非动态录像。"
+          }
+        ],
+        "notices": [],
+        "sources": [
+          {
+            "id": "personal-ui-system",
+            "source": "https://github.com/0xAlchemist-cs/personal-ui-system",
+            "license": "MIT",
+            "licenseSource": "LICENSE",
+            "files": [
+              "showcase/app/src/features/studio/gallery/catalog.ts",
+              "showcase/app/src/features/studio/gallery/registry.tsx",
+              "showcase/app/src/features/studio/gallery/components/",
+              "showcase/app/src/features/members/",
+              "design-system/"
+            ]
+          },
+          {
+            "id": "react",
+            "version": "19.3.1",
+            "source": "https://github.com/facebook/react",
+            "license": "MIT",
+            "licenseSource": "https://github.com/facebook/react/blob/main/LICENSE"
+          },
+          {
+            "id": "react-dom",
+            "version": "19.3.1",
+            "source": "https://github.com/facebook/react",
+            "license": "MIT",
+            "licenseSource": "https://github.com/facebook/react/blob/main/LICENSE"
+          },
+          {
+            "id": "antd",
+            "version": "6.6.7",
+            "source": "https://github.com/ant-design/ant-design",
+            "license": "MIT",
+            "licenseSource": "https://github.com/ant-design/ant-design/blob/master/LICENSE"
+          },
+          {
+            "id": "dayjs",
+            "version": "1.11.23",
+            "source": "https://github.com/iamkun/dayjs",
+            "license": "MIT",
+            "licenseSource": "https://github.com/iamkun/dayjs/blob/dev/LICENSE",
+            "usage": "DatePicker 演示日期；版本来自应用锁文件"
+          },
+          {
+            "id": "fflate",
+            "version": "0.8.3",
+            "source": "https://github.com/101arrowz/fflate",
+            "license": "MIT",
+            "licenseSource": "https://github.com/101arrowz/fflate/blob/v0.8.3/LICENSE",
+            "usage": "ZIP 打包，不是页面依赖"
+          },
+          {
+            "id": "modern-screenshot",
+            "version": "4.7.0",
+            "source": "https://github.com/qq15725/modern-screenshot",
+            "license": "MIT",
+            "licenseSource": "https://github.com/qq15725/modern-screenshot/blob/main/LICENSE",
+            "usage": "真实 DOM 转 PNG，不是目标页面依赖"
+          }
+        ],
+        "files": [
+          "prompt.md",
+          "project.json",
+          "components.json",
+          "interactions.md",
+          "manifest.json",
+          "previews/1-final/1-page-1-desktop.png",
+          "previews/1-final/1-page-1-mobile.png"
+        ]
+      }
+    },
+    {
+      "mode": "flow",
+      "metrics": {
+        "x": 32,
+        "y": 64,
+        "position": "static",
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(154, 52, 18)",
+        "fontSize": "24px"
+      },
+      "manifest": {
+        "kind": "personal-ui-studio-reference",
+        "exportId": "0934a814-865d-40e9-a8b7-be8ef0ab8848",
+        "filename": "ui-system-renderer-dependency-0934a814-865d-40e9-a8b7-be8ef0ab8848.zip",
+        "scope": "final",
+        "projectId": "renderer-dependency",
+        "projectSchemaVersion": "1.0",
+        "documents": [
+          {
+            "variantId": null,
+            "edited": true,
+            "docId": "renderer-dependency-working-free",
+            "revision": 7,
+            "presetId": "minimal-saas",
+            "pageIds": [
+              "page-1"
+            ]
+          }
+        ],
+        "images": [
+          {
+            "path": "previews/1-final/1-page-1-desktop.png",
+            "exportId": "0934a814-865d-40e9-a8b7-be8ef0ab8848",
+            "variantId": null,
+            "docId": "renderer-dependency-working-free",
+            "revision": 7,
+            "pageId": "page-1",
+            "pageTitle": "示例页面",
+            "device": "desktop",
+            "width": 1440,
+            "height": 500,
+            "frame": "真实运行预览初始静态帧；active=false、reducedMotion=true，动画停用，字体与图片已就绪；PNG 非动态录像。"
+          }
+        ],
+        "notices": [],
+        "sources": [
+          {
+            "id": "personal-ui-system",
+            "source": "https://github.com/0xAlchemist-cs/personal-ui-system",
+            "license": "MIT",
+            "licenseSource": "LICENSE",
+            "files": [
+              "showcase/app/src/features/studio/gallery/catalog.ts",
+              "showcase/app/src/features/studio/gallery/registry.tsx",
+              "showcase/app/src/features/studio/gallery/components/",
+              "showcase/app/src/features/members/",
+              "design-system/"
+            ]
+          },
+          {
+            "id": "react",
+            "version": "19.3.1",
+            "source": "https://github.com/facebook/react",
+            "license": "MIT",
+            "licenseSource": "https://github.com/facebook/react/blob/main/LICENSE"
+          },
+          {
+            "id": "react-dom",
+            "version": "19.3.1",
+            "source": "https://github.com/facebook/react",
+            "license": "MIT",
+            "licenseSource": "https://github.com/facebook/react/blob/main/LICENSE"
+          },
+          {
+            "id": "antd",
+            "version": "6.6.7",
+            "source": "https://github.com/ant-design/ant-design",
+            "license": "MIT",
+            "licenseSource": "https://github.com/ant-design/ant-design/blob/master/LICENSE"
+          },
+          {
+            "id": "dayjs",
+            "version": "1.11.23",
+            "source": "https://github.com/iamkun/dayjs",
+            "license": "MIT",
+            "licenseSource": "https://github.com/iamkun/dayjs/blob/dev/LICENSE",
+            "usage": "DatePicker 演示日期；版本来自应用锁文件"
+          },
+          {
+            "id": "fflate",
+            "version": "0.8.3",
+            "source": "https://github.com/101arrowz/fflate",
+            "license": "MIT",
+            "licenseSource": "https://github.com/101arrowz/fflate/blob/v0.8.3/LICENSE",
+            "usage": "ZIP 打包，不是页面依赖"
+          },
+          {
+            "id": "modern-screenshot",
+            "version": "4.7.0",
+            "source": "https://github.com/qq15725/modern-screenshot",
+            "license": "MIT",
+            "licenseSource": "https://github.com/qq15725/modern-screenshot/blob/main/LICENSE",
+            "usage": "真实 DOM 转 PNG，不是目标页面依赖"
+          }
+        ],
+        "files": [
+          "prompt.md",
+          "project.json",
+          "components.json",
+          "interactions.md",
+          "manifest.json",
+          "previews/1-final/1-page-1-desktop.png"
+        ]
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "renderer-free-desktop.png",
+      "width": 1440,
+      "height": 500,
+      "minX": 152,
+      "minY": 112,
+      "count": 16352,
+      "revision": 6
+    },
+    {
+      "file": "renderer-free-mobile.png",
+      "width": 375,
+      "height": 400,
+      "minX": 32,
+      "minY": 56,
+      "count": 15458,
+      "revision": 6
+    },
+    {
+      "file": "renderer-flow-desktop.png",
+      "width": 1440,
+      "height": 500,
+      "minX": 32,
+      "minY": 64,
+      "count": 14278,
+      "revision": 7
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

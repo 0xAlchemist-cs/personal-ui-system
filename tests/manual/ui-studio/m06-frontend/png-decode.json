@@ -1,0 +1,98 @@
+[
+  {
+    "file": "website-desktop.png",
+    "width": 1440,
+    "height": 779,
+    "mode": "RGBA",
+    "revision": 3,
+    "non_placeholder": true
+  },
+  {
+    "file": "website-tablet.png",
+    "width": 768,
+    "height": 779,
+    "mode": "RGBA",
+    "revision": 3,
+    "non_placeholder": true
+  },
+  {
+    "file": "website-mobile.png",
+    "width": 375,
+    "height": 790,
+    "mode": "RGBA",
+    "revision": 3,
+    "non_placeholder": true
+  },
+  {
+    "file": "content-desktop.png",
+    "width": 1440,
+    "height": 243,
+    "mode": "RGBA",
+    "revision": 3,
+    "non_placeholder": true
+  },
+  {
+    "file": "content-tablet.png",
+    "width": 768,
+    "height": 345,
+    "mode": "RGBA",
+    "revision": 3,
+    "non_placeholder": true
+  },
+  {
+    "file": "content-mobile.png",
+    "width": 375,
+    "height": 329,
+    "mode": "RGBA",
+    "revision": 3,
+    "non_placeholder": true
+  },
+  {
+    "file": "admin-desktop.png",
+    "width": 1440,
+    "height": 1174,
+    "mode": "RGBA",
+    "revision": 3,
+    "non_placeholder": true
+  },
+  {
+    "file": "admin-tablet.png",
+    "width": 768,
+    "height": 1174,
+    "mode": "RGBA",
+    "revision": 3,
+    "non_placeholder": true
+  },
+  {
+    "file": "admin-mobile.png",
+    "width": 375,
+    "height": 1287,
+    "mode": "RGBA",
+    "revision": 3,
+    "non_placeholder": true
+  },
+  {
+    "file": "account-desktop.png",
+    "width": 1440,
+    "height": 384,
+    "mode": "RGBA",
+    "revision": 3,
+    "non_placeholder": true
+  },
+  {
+    "file": "account-tablet.png",
+    "width": 768,
+    "height": 384,
+    "mode": "RGBA",
+    "revision": 3,
+    "non_placeholder": true
+  },
+  {
+    "file": "account-mobile.png",
+    "width": 375,
+    "height": 368,
+    "mode": "RGBA",
+    "revision": 3,
+    "non_placeholder": true
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "profile": "C:\\Users\\Lenovo\\AppData\\Local\\Temp/ui-studio-frontend-b-sRLsw2",
+  "origin": "http://127.0.0.1:25056/",
+  "options": {
+    "channel": "chrome",
+    "headless": true,
+    "locale": "zh-CN",
+    "timezoneId": "Asia/Shanghai",
+    "deviceScaleFactor": 1,
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    }
+  },
+  "started": "2026-11-02T10:02:41.781Z",
+  "checks": [
+    "M06: real capture rejects missing CSS image and failed font on named page; no transparent asset fallback"
+  ],
+  "errors": [],
+  "passed": true,
+  "browser": "156.0.8078.74",
+  "ended": "2026-11-02T10:02:45.412Z"
+}

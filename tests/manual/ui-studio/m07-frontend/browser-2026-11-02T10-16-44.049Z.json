@@ -1,0 +1,24 @@
+{
+  "profile": "C:\\Users\\Lenovo\\AppData\\Local\\Temp/ui-studio-frontend-b-iww0lg",
+  "origin": "http://127.0.0.1:7078/",
+  "options": {
+    "channel": "chrome",
+    "headless": true,
+    "locale": "zh-CN",
+    "timezoneId": "Asia/Shanghai",
+    "deviceScaleFactor": 1,
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    }
+  },
+  "started": "2026-11-02T10:16:44.049Z",
+  "checks": [
+    "M07: failed saver keeps current memory purpose in ExportDialog snapshot; clipboard denial still allows full manual copy",
+    "M07: actual IndexedDB write transaction abort leaves original project intact and shows error inside active rename modal"
+  ],
+  "errors": [],
+  "passed": true,
+  "browser": "156.0.8078.74",
+  "ended": "2026-11-02T10:16:51.220Z"
+}

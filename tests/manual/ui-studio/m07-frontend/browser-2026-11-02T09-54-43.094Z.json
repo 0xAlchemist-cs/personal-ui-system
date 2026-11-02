@@ -1,0 +1,23 @@
+{
+  "profile": "C:\\Users\\Lenovo\\AppData\\Local\\Temp/ui-studio-frontend-b-KFK3jG",
+  "origin": "http://127.0.0.1:30206/",
+  "options": {
+    "channel": "chrome",
+    "headless": true,
+    "locale": "zh-CN",
+    "timezoneId": "Asia/Shanghai",
+    "deviceScaleFactor": 1,
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    }
+  },
+  "started": "2026-11-02T09:54:43.094Z",
+  "checks": [],
+  "errors": [],
+  "passed": false,
+  "browser": "156.0.8078.74",
+  "failure": "locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.sl-projects li').filter({ hasText: '真实按钮新建项目' }).getByRole('button', { name: '改名' })\u001b[22m\n\n    at C:\\Users\\Lenovo\\orca\\workspaces\\personal-ui-systerm\\ui-studio-export-library\\showcase\\app\\src\\features\\studio\\storage\\frontend-browser-check.mjs:59:45",
+  "dom": "UI STUDIO · 本机设计\n项目库\n\n设计保存在此浏览器。清除浏览器数据会移除项目；下载项目 JSON 可独立备份。GitHub 只保存程序与内置资产。\n\n项目名称\n新建项目\n导入项目 JSON\n本机项目 (1)\n真实按钮新建项目\n上次打开\n打 开\n改 名\n复 制\n删 除\n组件收藏\n\n收藏与购物车独立，移除收藏不会移除设计中的组件。\n\n首屏介绍 · default\n移除收藏",
+  "ended": "2026-11-02T09:55:17.599Z"
+}

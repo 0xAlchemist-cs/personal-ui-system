@@ -1,0 +1,27 @@
+{
+  "profile": "C:\\Users\\Lenovo\\AppData\\Local\\Temp/ui-studio-frontend-b-4QEGOe",
+  "origin": "http://127.0.0.1:50367/",
+  "options": {
+    "channel": "chrome",
+    "headless": true,
+    "locale": "zh-CN",
+    "timezoneId": "Asia/Shanghai",
+    "deviceScaleFactor": 1,
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    }
+  },
+  "started": "2026-11-02T10:01:11.207Z",
+  "checks": [
+    "M06: real DocumentPreview 4 pages × 3 devices, PNG decode/dimensions/manifest revision, downloaded ZIP filename and same frozen prompt/project despite live purpose edit, clipboard denial manual full selection",
+    "M06: free draft all disabled with explanation; single-page capture failure no ZIP, same-snapshot prompt remains and retry offered",
+    "M06: all actual download selects exactly 3 documents, one source-matched edited replacement; delayed clipboard success only after awaited resolution; modal header/actions remain usable at 1440/375"
+  ],
+  "errors": [],
+  "passed": false,
+  "browser": "156.0.8078.74",
+  "failure": "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: false\nReceived: true\n    at captureRawStack (C:\\Users\\Lenovo\\orca\\workspaces\\personal-ui-systerm\\ui-studio-export-library\\showcase\\app\\node_modules\\playwright-core\\lib\\coreBundle.js:9681:17)\n    at callMatcherAsStep (C:\\Users\\Lenovo\\orca\\workspaces\\personal-ui-systerm\\ui-studio-export-library\\showcase\\app\\node_modules\\playwright\\lib\\matchers\\expect.js:13310:57)\n    at Object.toBe (C:\\Users\\Lenovo\\orca\\workspaces\\personal-ui-systerm\\ui-studio-export-library\\showcase\\app\\node_modules\\playwright\\lib\\matchers\\expect.js:13300:23)\n    at C:\\Users\\Lenovo\\orca\\workspaces\\personal-ui-systerm\\ui-studio-export-library\\showcase\\app\\src\\features\\studio\\storage\\frontend-browser-check.mjs:153:61",
+  "dom": "导出实施参考\n\n提示词、项目 JSON 与 PNG 使用同一冻结版本。PNG 是静态帧，真实交互与动效另附说明。\n\n项目实际用途\n目标项目技术栈（可留空，沿用既有栈）\n框架\n语言\nUI 体系\n导出范围\n最终工作稿\n全部三套（工作稿仅替换其来源候选）\nPNG 设备\n桌面 1440px（始终包含）\n平板 768px\n手机 375px\n以当前项目创建新版本\n本次版本 · 团队设计参考\n候选 · frontend-reference-candidate-3utasxqrsvn0y-42-10-doc · 修订 0 · 1 页\n工作稿 · frontend-reference-working-frontend-reference-candidate-3utasxqrsvn0y-42-12 · 修订 3 · 1 页\n候选 · frontend-reference-candidate-3utasxqrsvn0y-42-2-doc · 修订 0 · 1 页\n\nui-system-frontend-reference-335e902c-79db-4933-aae4-4065c13992a7.zip\n\n完整提示词\n全选文本\n复制提示词\n下载完整参考包\n\n提示词已复制。",
+  "ended": "2026-11-02T10:01:27.183Z"
+}

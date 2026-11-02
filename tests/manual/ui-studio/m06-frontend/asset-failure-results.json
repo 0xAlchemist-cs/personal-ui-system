@@ -1,0 +1,12 @@
+[
+  {
+    "name": "image",
+    "success": false,
+    "message": "示例页面（desktop，修订 3）：资源加载失败：http://127.0.0.1:60800/missing-capture-image.png"
+  },
+  {
+    "name": "font",
+    "success": false,
+    "message": "示例页面（desktop，修订 3）：字体加载失败"
+  }
+]

@@ -1,0 +1,1608 @@
+{
+  "kind": "personal-ui-studio",
+  "schemaVersion": "1.0",
+  "id": "2297393a-74ed-40aa-ab2a-37d235523707",
+  "title": "团队设计参考",
+  "purpose": "团队管理员比较布局并在目标项目实施页面",
+  "targetStack": null,
+  "presetId": "minimal-saas",
+  "cart": [
+    {
+      "id": "item-0",
+      "componentId": "Hero",
+      "variantId": "default",
+      "props": {
+        "title": "把界面想法变成可用的起点",
+        "description": "浏览真实组件，先体验，再选择。",
+        "composition": "split"
+      }
+    },
+    {
+      "id": "item-1",
+      "componentId": "ArticleList",
+      "variantId": "default",
+      "props": {
+        "title": "最近的界面笔记"
+      }
+    },
+    {
+      "id": "item-2",
+      "componentId": "DataTable",
+      "variantId": "default",
+      "props": {
+        "title": "演示成员"
+      }
+    },
+    {
+      "id": "item-3",
+      "componentId": "LoginForm",
+      "variantId": "default",
+      "props": {
+        "title": "欢迎回来"
+      }
+    },
+    {
+      "id": "item-4",
+      "componentId": "Button",
+      "variantId": "default",
+      "props": {
+        "label": "运行演示",
+        "disabled": false
+      }
+    },
+    {
+      "id": "item-5",
+      "componentId": "SiteHeader",
+      "variantId": "default",
+      "props": {
+        "title": "界面笔记"
+      }
+    }
+  ],
+  "pagePlan": {
+    "pages": [
+      {
+        "id": "website",
+        "title": "官网",
+        "kind": "marketing"
+      },
+      {
+        "id": "content",
+        "title": "文章",
+        "kind": "listing"
+      },
+      {
+        "id": "admin",
+        "title": "管理",
+        "kind": "dashboard"
+      },
+      {
+        "id": "account",
+        "title": "账户",
+        "kind": "account"
+      }
+    ],
+    "assignments": {
+      "website": [
+        "item-0",
+        "item-4",
+        "item-5"
+      ],
+      "content": [
+        "item-1",
+        "item-5"
+      ],
+      "admin": [
+        "item-2"
+      ],
+      "account": [
+        "item-3"
+      ]
+    }
+  },
+  "planConfirmed": true,
+  "candidates": [
+    {
+      "id": "frontend-reference-candidate-3i4neykxuuz4g-42-4",
+      "seed": 42,
+      "inputKey": "{\"alternatives\":{},\"cart\":[{\"componentId\":\"Hero\",\"id\":\"item-0\",\"props\":{\"composition\":\"split\",\"description\":\"浏览真实组件，先体验，再选择。\",\"title\":\"把界面想法变成可用的起点\"},\"variantId\":\"default\"},{\"componentId\":\"ArticleList\",\"id\":\"item-1\",\"props\":{\"title\":\"最近的界面笔记\"},\"variantId\":\"default\"},{\"componentId\":\"DataTable\",\"id\":\"item-2\",\"props\":{\"title\":\"演示成员\"},\"variantId\":\"default\"},{\"componentId\":\"LoginForm\",\"id\":\"item-3\",\"props\":{\"title\":\"欢迎回来\"},\"variantId\":\"default\"},{\"componentId\":\"Button\",\"id\":\"item-4\",\"props\":{\"disabled\":false,\"label\":\"运行演示\"},\"variantId\":\"default\"},{\"componentId\":\"SiteHeader\",\"id\":\"item-5\",\"props\":{\"title\":\"界面笔记\"},\"variantId\":\"default\"}],\"pagePlan\":{\"assignments\":{\"account\":[\"item-3\"],\"admin\":[\"item-2\"],\"content\":[\"item-1\",\"item-5\"],\"website\":[\"item-0\",\"item-4\",\"item-5\"]},\"pages\":[{\"id\":\"website\",\"kind\":\"marketing\",\"title\":\"官网\"},{\"id\":\"content\",\"kind\":\"listing\",\"title\":\"文章\"},{\"id\":\"admin\",\"kind\":\"dashboard\",\"title\":\"管理\"},{\"id\":\"account\",\"kind\":\"account\",\"title\":\"账户\"}]},\"presetId\":\"minimal-saas\"}",
+      "signature": "[{\"kind\":\"marketing\",\"root\":{\"children\":[{\"children\":[{\"children\":[],\"component\":\"SiteHeader\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}},{\"children\":[{\"children\":[],\"component\":\"Hero\",\"overrides\":{},\"props\":{\"composition\":\"media-text\"},\"style\":{\"widthMode\":\"fill\"}},{\"children\":[],\"component\":\"Button\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{},\"props\":{},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{},\"props\":{},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{\"mobile\":{\"padding\":16}},\"props\":{},\"style\":{\"gap\":24,\"padding\":24,\"widthMode\":\"fill\"}}},{\"kind\":\"listing\",\"root\":{\"children\":[{\"children\":[{\"children\":[],\"component\":\"SiteHeader\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}},{\"children\":[{\"children\":[],\"component\":\"ArticleList\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{},\"props\":{},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{},\"props\":{},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{\"mobile\":{\"padding\":16}},\"props\":{},\"style\":{\"gap\":24,\"padding\":24,\"widthMode\":\"fill\"}}},{\"kind\":\"dashboard\",\"root\":{\"children\":[{\"children\":[{\"children\":[],\"component\":\"DataTable\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{},\"props\":{},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{\"mobile\":{\"padding\":16}},\"props\":{},\"style\":{\"gap\":24,\"padding\":24,\"widthMode\":\"fill\"}}},{\"kind\":\"account\",\"root\":{\"children\":[{\"children\":[{\"children\":[],\"component\":\"LoginForm\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{},\"props\":{},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{\"mobile\":{\"padding\":16}},\"props\":{},\"style\":{\"gap\":24,\"padding\":24,\"widthMode\":\"fill\"}}}]",
+      "explanation": [
+        "官网：导航置顶，首屏媒体在前。\n文章：导航置顶。\n管理：保持所选组件的单列顺序。\n账户：保持所选组件的单列顺序。",
+        "所有启用条目保留原文案与演示数据；手机主区优先，分栏降为单列。"
+      ],
+      "doc": {
+        "id": "frontend-reference-candidate-3i4neykxuuz4g-42-4-doc",
+        "revision": 0,
+        "presetId": "minimal-saas",
+        "sourceCart": [
+          {
+            "id": "item-0",
+            "componentId": "Hero",
+            "variantId": "default",
+            "props": {
+              "title": "把界面想法变成可用的起点",
+              "description": "浏览真实组件，先体验，再选择。",
+              "composition": "split"
+            }
+          },
+          {
+            "id": "item-1",
+            "componentId": "ArticleList",
+            "variantId": "default",
+            "props": {
+              "title": "最近的界面笔记"
+            }
+          },
+          {
+            "id": "item-2",
+            "componentId": "DataTable",
+            "variantId": "default",
+            "props": {
+              "title": "演示成员"
+            }
+          },
+          {
+            "id": "item-3",
+            "componentId": "LoginForm",
+            "variantId": "default",
+            "props": {
+              "title": "欢迎回来"
+            }
+          },
+          {
+            "id": "item-4",
+            "componentId": "Button",
+            "variantId": "default",
+            "props": {
+              "label": "运行演示",
+              "disabled": false
+            }
+          },
+          {
+            "id": "item-5",
+            "componentId": "SiteHeader",
+            "variantId": "default",
+            "props": {
+              "title": "界面笔记"
+            }
+          }
+        ],
+        "pages": [
+          {
+            "id": "website",
+            "title": "官网",
+            "kind": "marketing",
+            "rootNodeId": "node-5"
+          },
+          {
+            "id": "content",
+            "title": "文章",
+            "kind": "listing",
+            "rootNodeId": "node-10"
+          },
+          {
+            "id": "admin",
+            "title": "管理",
+            "kind": "dashboard",
+            "rootNodeId": "node-13"
+          },
+          {
+            "id": "account",
+            "title": "账户",
+            "kind": "account",
+            "rootNodeId": "node-16"
+          }
+        ],
+        "nodes": {
+          "node-0": {
+            "id": "node-0",
+            "componentId": "SiteHeader",
+            "sourceCartId": "item-5",
+            "props": {
+              "title": "界面笔记"
+            },
+            "children": [],
+            "style": {
+              "widthMode": "fill"
+            },
+            "overrides": {}
+          },
+          "node-1": {
+            "id": "node-1",
+            "componentId": "Hero",
+            "sourceCartId": "item-0",
+            "props": {
+              "title": "把界面想法变成可用的起点",
+              "description": "浏览真实组件，先体验，再选择。",
+              "composition": "media-text"
+            },
+            "children": [],
+            "style": {
+              "widthMode": "fill"
+            },
+            "overrides": {}
+          },
+          "node-2": {
+            "id": "node-2",
+            "componentId": "Button",
+            "sourceCartId": "item-4",
+            "props": {
+              "label": "运行演示",
+              "disabled": false
+            },
+            "children": [],
+            "style": {
+              "widthMode": "fill"
+            },
+            "overrides": {}
+          },
+          "node-3": {
+            "id": "node-3",
+            "componentId": "layout.column",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-1",
+              "node-2"
+            ],
+            "style": {
+              "widthMode": "fill",
+              "gap": 24
+            },
+            "overrides": {}
+          },
+          "node-4": {
+            "id": "node-4",
+            "componentId": "layout.column",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-0",
+              "node-3"
+            ],
+            "style": {
+              "widthMode": "fill",
+              "gap": 24
+            },
+            "overrides": {}
+          },
+          "node-5": {
+            "id": "node-5",
+            "componentId": "layout.column",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-4"
+            ],
+            "style": {
+              "widthMode": "fill",
+              "gap": 24,
+              "padding": 24
+            },
+            "overrides": {
+              "mobile": {
+                "padding": 16
+              }
+            }
+          },
+          "node-6": {
+            "id": "node-6",
+            "componentId": "SiteHeader",
+            "sourceCartId": "item-5",
+            "props": {
+              "title": "界面笔记"
+            },
+            "children": [],
+            "style": {
+              "widthMode": "fill"
+            },
+            "overrides": {}
+          },
+          "node-7": {
+            "id": "node-7",
+            "componentId": "ArticleList",
+            "sourceCartId": "item-1",
+            "props": {
+              "title": "最近的界面笔记"
+            },
+            "children": [],
+            "style": {
+              "widthMode": "fill"
+            },
+            "overrides": {}
+          },
+          "node-8": {
+            "id": "node-8",
+            "componentId": "layout.column",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-7"
+            ],
+            "style": {
+              "widthMode": "fill",
+              "gap": 24
+            },
+            "overrides": {}
+          },
+          "node-9": {
+            "id": "node-9",
+            "componentId": "layout.column",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-6",
+              "node-8"
+            ],
+            "style": {
+              "widthMode": "fill",
+              "gap": 24
+            },
+            "overrides": {}
+          },
+          "node-10": {
+            "id": "node-10",
+            "componentId": "layout.column",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-9"
+            ],
+            "style": {
+              "widthMode": "fill",
+              "gap": 24,
+              "padding": 24
+            },
+            "overrides": {
+              "mobile": {
+                "padding": 16
+              }
+            }
+          },
+          "node-11": {
+            "id": "node-11",
+            "componentId": "DataTable",
+            "sourceCartId": "item-2",
+            "props": {
+              "title": "演示成员"
+            },
+            "children": [],
+            "style": {
+              "widthMode": "fill"
+            },
+            "overrides": {}
+          },
+          "node-12": {
+            "id": "node-12",
+            "componentId": "layout.column",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-11"
+            ],
+            "style": {
+              "widthMode": "fill",
+              "gap": 24
+            },
+            "overrides": {}
+          },
+          "node-13": {
+            "id": "node-13",
+            "componentId": "layout.column",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-12"
+            ],
+            "style": {
+              "widthMode": "fill",
+              "gap": 24,
+              "padding": 24
+            },
+            "overrides": {
+              "mobile": {
+                "padding": 16
+              }
+            }
+          },
+          "node-14": {
+            "id": "node-14",
+            "componentId": "LoginForm",
+            "sourceCartId": "item-3",
+            "props": {
+              "title": "欢迎回来"
+            },
+            "children": [],
+            "style": {
+              "widthMode": "fill"
+            },
+            "overrides": {}
+          },
+          "node-15": {
+            "id": "node-15",
+            "componentId": "layout.column",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-14"
+            ],
+            "style": {
+              "widthMode": "fill",
+              "gap": 24
+            },
+            "overrides": {}
+          },
+          "node-16": {
+            "id": "node-16",
+            "componentId": "layout.column",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-15"
+            ],
+            "style": {
+              "widthMode": "fill",
+              "gap": 24,
+              "padding": 24
+            },
+            "overrides": {
+              "mobile": {
+                "padding": 16
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "frontend-reference-candidate-3i4neykxuuz4g-42-1",
+      "seed": 42,
+      "inputKey": "{\"alternatives\":{},\"cart\":[{\"componentId\":\"Hero\",\"id\":\"item-0\",\"props\":{\"composition\":\"split\",\"description\":\"浏览真实组件，先体验，再选择。\",\"title\":\"把界面想法变成可用的起点\"},\"variantId\":\"default\"},{\"componentId\":\"ArticleList\",\"id\":\"item-1\",\"props\":{\"title\":\"最近的界面笔记\"},\"variantId\":\"default\"},{\"componentId\":\"DataTable\",\"id\":\"item-2\",\"props\":{\"title\":\"演示成员\"},\"variantId\":\"default\"},{\"componentId\":\"LoginForm\",\"id\":\"item-3\",\"props\":{\"title\":\"欢迎回来\"},\"variantId\":\"default\"},{\"componentId\":\"Button\",\"id\":\"item-4\",\"props\":{\"disabled\":false,\"label\":\"运行演示\"},\"variantId\":\"default\"},{\"componentId\":\"SiteHeader\",\"id\":\"item-5\",\"props\":{\"title\":\"界面笔记\"},\"variantId\":\"default\"}],\"pagePlan\":{\"assignments\":{\"account\":[\"item-3\"],\"admin\":[\"item-2\"],\"content\":[\"item-1\",\"item-5\"],\"website\":[\"item-0\",\"item-4\",\"item-5\"]},\"pages\":[{\"id\":\"website\",\"kind\":\"marketing\",\"title\":\"官网\"},{\"id\":\"content\",\"kind\":\"listing\",\"title\":\"文章\"},{\"id\":\"admin\",\"kind\":\"dashboard\",\"title\":\"管理\"},{\"id\":\"account\",\"kind\":\"account\",\"title\":\"账户\"}]},\"presetId\":\"minimal-saas\"}",
+      "signature": "[{\"kind\":\"marketing\",\"root\":{\"children\":[{\"children\":[{\"children\":[],\"component\":\"SiteHeader\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}},{\"children\":[{\"children\":[],\"component\":\"Hero\",\"overrides\":{},\"props\":{\"composition\":\"stack\"},\"style\":{\"widthMode\":\"fill\"}},{\"children\":[],\"component\":\"Button\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{},\"props\":{},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{},\"props\":{},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{\"mobile\":{\"padding\":16}},\"props\":{},\"style\":{\"gap\":24,\"padding\":24,\"widthMode\":\"fill\"}}},{\"kind\":\"listing\",\"root\":{\"children\":[{\"children\":[{\"children\":[{\"children\":[],\"component\":\"SiteHeader\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{\"mobile\":{\"widthMode\":\"fill\"},\"tablet\":{\"widthMode\":\"fill\"}},\"props\":{},\"style\":{\"gap\":24,\"width\":240,\"widthMode\":\"fixed\"}},{\"children\":[{\"children\":[],\"component\":\"ArticleList\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{},\"props\":{},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}}],\"component\":\"layout.row\",\"overrides\":{},\"props\":{},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{\"mobile\":{\"padding\":16}},\"props\":{},\"style\":{\"gap\":24,\"padding\":24,\"widthMode\":\"fill\"}}},{\"kind\":\"dashboard\",\"root\":{\"children\":[{\"children\":[{\"children\":[],\"component\":\"DataTable\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{},\"props\":{},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{\"mobile\":{\"padding\":16}},\"props\":{},\"style\":{\"gap\":24,\"padding\":24,\"widthMode\":\"fill\"}}},{\"kind\":\"account\",\"root\":{\"children\":[{\"children\":[{\"children\":[],\"component\":\"LoginForm\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{},\"props\":{},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{\"mobile\":{\"padding\":16}},\"props\":{},\"style\":{\"gap\":24,\"padding\":24,\"widthMode\":\"fill\"}}}]",
+      "explanation": [
+        "官网：导航置顶，首屏上下排列。\n文章：导航侧置。\n管理：保持所选组件的单列顺序。\n账户：保持所选组件的单列顺序。",
+        "所有启用条目保留原文案与演示数据；手机主区优先，分栏降为单列。"
+      ],
+      "doc": {
+        "id": "frontend-reference-candidate-3i4neykxuuz4g-42-1-doc",
+        "revision": 0,
+        "presetId": "minimal-saas",
+        "sourceCart": [
+          {
+            "id": "item-0",
+            "componentId": "Hero",
+            "variantId": "default",
+            "props": {
+              "title": "把界面想法变成可用的起点",
+              "description": "浏览真实组件，先体验，再选择。",
+              "composition": "split"
+            }
+          },
+          {
+            "id": "item-1",
+            "componentId": "ArticleList",
+            "variantId": "default",
+            "props": {
+              "title": "最近的界面笔记"
+            }
+          },
+          {
+            "id": "item-2",
+            "componentId": "DataTable",
+            "variantId": "default",
+            "props": {
+              "title": "演示成员"
+            }
+          },
+          {
+            "id": "item-3",
+            "componentId": "LoginForm",
+            "variantId": "default",
+            "props": {
+              "title": "欢迎回来"
+            }
+          },
+          {
+            "id": "item-4",
+            "componentId": "Button",
+            "variantId": "default",
+            "props": {
+              "label": "运行演示",
+              "disabled": false
+            }
+          },
+          {
+            "id": "item-5",
+            "componentId": "SiteHeader",
+            "variantId": "default",
+            "props": {
+              "title": "界面笔记"
+            }
+          }
+        ],
+        "pages": [
+          {
+            "id": "website",
+            "title": "官网",
+            "kind": "marketing",
+            "rootNodeId": "node-5"
+          },
+          {
+            "id": "content",
+            "title": "文章",
+            "kind": "listing",
+            "rootNodeId": "node-11"
+          },
+          {
+            "id": "admin",
+            "title": "管理",
+            "kind": "dashboard",
+            "rootNodeId": "node-14"
+          },
+          {
+            "id": "account",
+            "title": "账户",
+            "kind": "account",
+            "rootNodeId": "node-17"
+          }
+        ],
+        "nodes": {
+          "node-0": {
+            "id": "node-0",
+            "componentId": "SiteHeader",
+            "sourceCartId": "item-5",
+            "props": {
+              "title": "界面笔记"
+            },
+            "children": [],
+            "style": {
+              "widthMode": "fill"
+            },
+            "overrides": {}
+          },
+          "node-1": {
+            "id": "node-1",
+            "componentId": "Hero",
+            "sourceCartId": "item-0",
+            "props": {
+              "title": "把界面想法变成可用的起点",
+              "description": "浏览真实组件，先体验，再选择。",
+              "composition": "stack"
+            },
+            "children": [],
+            "style": {
+              "widthMode": "fill"
+            },
+            "overrides": {}
+          },
+          "node-2": {
+            "id": "node-2",
+            "componentId": "Button",
+            "sourceCartId": "item-4",
+            "props": {
+              "label": "运行演示",
+              "disabled": false
+            },
+            "children": [],
+            "style": {
+              "widthMode": "fill"
+            },
+            "overrides": {}
+          },
+          "node-3": {
+            "id": "node-3",
+            "componentId": "layout.column",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-1",
+              "node-2"
+            ],
+            "style": {
+              "widthMode": "fill",
+              "gap": 24
+            },
+            "overrides": {}
+          },
+          "node-4": {
+            "id": "node-4",
+            "componentId": "layout.column",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-0",
+              "node-3"
+            ],
+            "style": {
+              "widthMode": "fill",
+              "gap": 24
+            },
+            "overrides": {}
+          },
+          "node-5": {
+            "id": "node-5",
+            "componentId": "layout.column",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-4"
+            ],
+            "style": {
+              "widthMode": "fill",
+              "gap": 24,
+              "padding": 24
+            },
+            "overrides": {
+              "mobile": {
+                "padding": 16
+              }
+            }
+          },
+          "node-6": {
+            "id": "node-6",
+            "componentId": "SiteHeader",
+            "sourceCartId": "item-5",
+            "props": {
+              "title": "界面笔记"
+            },
+            "children": [],
+            "style": {
+              "widthMode": "fill"
+            },
+            "overrides": {}
+          },
+          "node-7": {
+            "id": "node-7",
+            "componentId": "ArticleList",
+            "sourceCartId": "item-1",
+            "props": {
+              "title": "最近的界面笔记"
+            },
+            "children": [],
+            "style": {
+              "widthMode": "fill"
+            },
+            "overrides": {}
+          },
+          "node-8": {
+            "id": "node-8",
+            "componentId": "layout.column",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-7"
+            ],
+            "style": {
+              "widthMode": "fill",
+              "gap": 24
+            },
+            "overrides": {}
+          },
+          "node-9": {
+            "id": "node-9",
+            "componentId": "layout.column",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-6"
+            ],
+            "style": {
+              "widthMode": "fixed",
+              "width": 240,
+              "gap": 24
+            },
+            "overrides": {
+              "tablet": {
+                "widthMode": "fill"
+              },
+              "mobile": {
+                "widthMode": "fill"
+              }
+            }
+          },
+          "node-10": {
+            "id": "node-10",
+            "componentId": "layout.row",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-9",
+              "node-8"
+            ],
+            "style": {
+              "widthMode": "fill",
+              "gap": 24
+            },
+            "overrides": {}
+          },
+          "node-11": {
+            "id": "node-11",
+            "componentId": "layout.column",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-10"
+            ],
+            "style": {
+              "widthMode": "fill",
+              "gap": 24,
+              "padding": 24
+            },
+            "overrides": {
+              "mobile": {
+                "padding": 16
+              }
+            }
+          },
+          "node-12": {
+            "id": "node-12",
+            "componentId": "DataTable",
+            "sourceCartId": "item-2",
+            "props": {
+              "title": "演示成员"
+            },
+            "children": [],
+            "style": {
+              "widthMode": "fill"
+            },
+            "overrides": {}
+          },
+          "node-13": {
+            "id": "node-13",
+            "componentId": "layout.column",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-12"
+            ],
+            "style": {
+              "widthMode": "fill",
+              "gap": 24
+            },
+            "overrides": {}
+          },
+          "node-14": {
+            "id": "node-14",
+            "componentId": "layout.column",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-13"
+            ],
+            "style": {
+              "widthMode": "fill",
+              "gap": 24,
+              "padding": 24
+            },
+            "overrides": {
+              "mobile": {
+                "padding": 16
+              }
+            }
+          },
+          "node-15": {
+            "id": "node-15",
+            "componentId": "LoginForm",
+            "sourceCartId": "item-3",
+            "props": {
+              "title": "欢迎回来"
+            },
+            "children": [],
+            "style": {
+              "widthMode": "fill"
+            },
+            "overrides": {}
+          },
+          "node-16": {
+            "id": "node-16",
+            "componentId": "layout.column",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-15"
+            ],
+            "style": {
+              "widthMode": "fill",
+              "gap": 24
+            },
+            "overrides": {}
+          },
+          "node-17": {
+            "id": "node-17",
+            "componentId": "layout.column",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-16"
+            ],
+            "style": {
+              "widthMode": "fill",
+              "gap": 24,
+              "padding": 24
+            },
+            "overrides": {
+              "mobile": {
+                "padding": 16
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "frontend-reference-candidate-3i4neykxuuz4g-42-9",
+      "seed": 42,
+      "inputKey": "{\"alternatives\":{},\"cart\":[{\"componentId\":\"Hero\",\"id\":\"item-0\",\"props\":{\"composition\":\"split\",\"description\":\"浏览真实组件，先体验，再选择。\",\"title\":\"把界面想法变成可用的起点\"},\"variantId\":\"default\"},{\"componentId\":\"ArticleList\",\"id\":\"item-1\",\"props\":{\"title\":\"最近的界面笔记\"},\"variantId\":\"default\"},{\"componentId\":\"DataTable\",\"id\":\"item-2\",\"props\":{\"title\":\"演示成员\"},\"variantId\":\"default\"},{\"componentId\":\"LoginForm\",\"id\":\"item-3\",\"props\":{\"title\":\"欢迎回来\"},\"variantId\":\"default\"},{\"componentId\":\"Button\",\"id\":\"item-4\",\"props\":{\"disabled\":false,\"label\":\"运行演示\"},\"variantId\":\"default\"},{\"componentId\":\"SiteHeader\",\"id\":\"item-5\",\"props\":{\"title\":\"界面笔记\"},\"variantId\":\"default\"}],\"pagePlan\":{\"assignments\":{\"account\":[\"item-3\"],\"admin\":[\"item-2\"],\"content\":[\"item-1\",\"item-5\"],\"website\":[\"item-0\",\"item-4\",\"item-5\"]},\"pages\":[{\"id\":\"website\",\"kind\":\"marketing\",\"title\":\"官网\"},{\"id\":\"content\",\"kind\":\"listing\",\"title\":\"文章\"},{\"id\":\"admin\",\"kind\":\"dashboard\",\"title\":\"管理\"},{\"id\":\"account\",\"kind\":\"account\",\"title\":\"账户\"}]},\"presetId\":\"minimal-saas\"}",
+      "signature": "[{\"kind\":\"marketing\",\"root\":{\"children\":[{\"children\":[{\"children\":[{\"children\":[],\"component\":\"SiteHeader\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{\"mobile\":{\"widthMode\":\"fill\"},\"tablet\":{\"widthMode\":\"fill\"}},\"props\":{},\"style\":{\"gap\":24,\"width\":240,\"widthMode\":\"fixed\"}},{\"children\":[{\"children\":[],\"component\":\"Hero\",\"overrides\":{},\"props\":{\"composition\":\"split\"},\"style\":{\"widthMode\":\"fill\"}},{\"children\":[],\"component\":\"Button\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{},\"props\":{},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}}],\"component\":\"layout.row\",\"overrides\":{},\"props\":{},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{\"mobile\":{\"padding\":16}},\"props\":{},\"style\":{\"gap\":24,\"padding\":24,\"widthMode\":\"fill\"}}},{\"kind\":\"listing\",\"root\":{\"children\":[{\"children\":[{\"children\":[{\"children\":[],\"component\":\"SiteHeader\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{\"mobile\":{\"widthMode\":\"fill\"},\"tablet\":{\"widthMode\":\"fill\"}},\"props\":{},\"style\":{\"gap\":24,\"width\":240,\"widthMode\":\"fixed\"}},{\"children\":[{\"children\":[],\"component\":\"ArticleList\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{},\"props\":{},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}}],\"component\":\"layout.row\",\"overrides\":{},\"props\":{},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{\"mobile\":{\"padding\":16}},\"props\":{},\"style\":{\"gap\":24,\"padding\":24,\"widthMode\":\"fill\"}}},{\"kind\":\"dashboard\",\"root\":{\"children\":[{\"children\":[{\"children\":[],\"component\":\"DataTable\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{},\"props\":{},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{\"mobile\":{\"padding\":16}},\"props\":{},\"style\":{\"gap\":24,\"padding\":24,\"widthMode\":\"fill\"}}},{\"kind\":\"account\",\"root\":{\"children\":[{\"children\":[{\"children\":[],\"component\":\"LoginForm\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{},\"props\":{},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{\"mobile\":{\"padding\":16}},\"props\":{},\"style\":{\"gap\":24,\"padding\":24,\"widthMode\":\"fill\"}}}]",
+      "explanation": [
+        "官网：导航侧置，首屏文字在前。\n文章：导航侧置。\n管理：保持所选组件的单列顺序。\n账户：保持所选组件的单列顺序。",
+        "所有启用条目保留原文案与演示数据；手机主区优先，分栏降为单列。"
+      ],
+      "doc": {
+        "id": "frontend-reference-candidate-3i4neykxuuz4g-42-9-doc",
+        "revision": 0,
+        "presetId": "minimal-saas",
+        "sourceCart": [
+          {
+            "id": "item-0",
+            "componentId": "Hero",
+            "variantId": "default",
+            "props": {
+              "title": "把界面想法变成可用的起点",
+              "description": "浏览真实组件，先体验，再选择。",
+              "composition": "split"
+            }
+          },
+          {
+            "id": "item-1",
+            "componentId": "ArticleList",
+            "variantId": "default",
+            "props": {
+              "title": "最近的界面笔记"
+            }
+          },
+          {
+            "id": "item-2",
+            "componentId": "DataTable",
+            "variantId": "default",
+            "props": {
+              "title": "演示成员"
+            }
+          },
+          {
+            "id": "item-3",
+            "componentId": "LoginForm",
+            "variantId": "default",
+            "props": {
+              "title": "欢迎回来"
+            }
+          },
+          {
+            "id": "item-4",
+            "componentId": "Button",
+            "variantId": "default",
+            "props": {
+              "label": "运行演示",
+              "disabled": false
+            }
+          },
+          {
+            "id": "item-5",
+            "componentId": "SiteHeader",
+            "variantId": "default",
+            "props": {
+              "title": "界面笔记"
+            }
+          }
+        ],
+        "pages": [
+          {
+            "id": "website",
+            "title": "官网",
+            "kind": "marketing",
+            "rootNodeId": "node-6"
+          },
+          {
+            "id": "content",
+            "title": "文章",
+            "kind": "listing",
+            "rootNodeId": "node-12"
+          },
+          {
+            "id": "admin",
+            "title": "管理",
+            "kind": "dashboard",
+            "rootNodeId": "node-15"
+          },
+          {
+            "id": "account",
+            "title": "账户",
+            "kind": "account",
+            "rootNodeId": "node-18"
+          }
+        ],
+        "nodes": {
+          "node-0": {
+            "id": "node-0",
+            "componentId": "SiteHeader",
+            "sourceCartId": "item-5",
+            "props": {
+              "title": "界面笔记"
+            },
+            "children": [],
+            "style": {
+              "widthMode": "fill"
+            },
+            "overrides": {}
+          },
+          "node-1": {
+            "id": "node-1",
+            "componentId": "Hero",
+            "sourceCartId": "item-0",
+            "props": {
+              "title": "把界面想法变成可用的起点",
+              "description": "浏览真实组件，先体验，再选择。",
+              "composition": "split"
+            },
+            "children": [],
+            "style": {
+              "widthMode": "fill"
+            },
+            "overrides": {}
+          },
+          "node-2": {
+            "id": "node-2",
+            "componentId": "Button",
+            "sourceCartId": "item-4",
+            "props": {
+              "label": "运行演示",
+              "disabled": false
+            },
+            "children": [],
+            "style": {
+              "widthMode": "fill"
+            },
+            "overrides": {}
+          },
+          "node-3": {
+            "id": "node-3",
+            "componentId": "layout.column",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-1",
+              "node-2"
+            ],
+            "style": {
+              "widthMode": "fill",
+              "gap": 24
+            },
+            "overrides": {}
+          },
+          "node-4": {
+            "id": "node-4",
+            "componentId": "layout.column",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-0"
+            ],
+            "style": {
+              "widthMode": "fixed",
+              "width": 240,
+              "gap": 24
+            },
+            "overrides": {
+              "tablet": {
+                "widthMode": "fill"
+              },
+              "mobile": {
+                "widthMode": "fill"
+              }
+            }
+          },
+          "node-5": {
+            "id": "node-5",
+            "componentId": "layout.row",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-4",
+              "node-3"
+            ],
+            "style": {
+              "widthMode": "fill",
+              "gap": 24
+            },
+            "overrides": {}
+          },
+          "node-6": {
+            "id": "node-6",
+            "componentId": "layout.column",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-5"
+            ],
+            "style": {
+              "widthMode": "fill",
+              "gap": 24,
+              "padding": 24
+            },
+            "overrides": {
+              "mobile": {
+                "padding": 16
+              }
+            }
+          },
+          "node-7": {
+            "id": "node-7",
+            "componentId": "SiteHeader",
+            "sourceCartId": "item-5",
+            "props": {
+              "title": "界面笔记"
+            },
+            "children": [],
+            "style": {
+              "widthMode": "fill"
+            },
+            "overrides": {}
+          },
+          "node-8": {
+            "id": "node-8",
+            "componentId": "ArticleList",
+            "sourceCartId": "item-1",
+            "props": {
+              "title": "最近的界面笔记"
+            },
+            "children": [],
+            "style": {
+              "widthMode": "fill"
+            },
+            "overrides": {}
+          },
+          "node-9": {
+            "id": "node-9",
+            "componentId": "layout.column",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-8"
+            ],
+            "style": {
+              "widthMode": "fill",
+              "gap": 24
+            },
+            "overrides": {}
+          },
+          "node-10": {
+            "id": "node-10",
+            "componentId": "layout.column",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-7"
+            ],
+            "style": {
+              "widthMode": "fixed",
+              "width": 240,
+              "gap": 24
+            },
+            "overrides": {
+              "tablet": {
+                "widthMode": "fill"
+              },
+              "mobile": {
+                "widthMode": "fill"
+              }
+            }
+          },
+          "node-11": {
+            "id": "node-11",
+            "componentId": "layout.row",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-10",
+              "node-9"
+            ],
+            "style": {
+              "widthMode": "fill",
+              "gap": 24
+            },
+            "overrides": {}
+          },
+          "node-12": {
+            "id": "node-12",
+            "componentId": "layout.column",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-11"
+            ],
+            "style": {
+              "widthMode": "fill",
+              "gap": 24,
+              "padding": 24
+            },
+            "overrides": {
+              "mobile": {
+                "padding": 16
+              }
+            }
+          },
+          "node-13": {
+            "id": "node-13",
+            "componentId": "DataTable",
+            "sourceCartId": "item-2",
+            "props": {
+              "title": "演示成员"
+            },
+            "children": [],
+            "style": {
+              "widthMode": "fill"
+            },
+            "overrides": {}
+          },
+          "node-14": {
+            "id": "node-14",
+            "componentId": "layout.column",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-13"
+            ],
+            "style": {
+              "widthMode": "fill",
+              "gap": 24
+            },
+            "overrides": {}
+          },
+          "node-15": {
+            "id": "node-15",
+            "componentId": "layout.column",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-14"
+            ],
+            "style": {
+              "widthMode": "fill",
+              "gap": 24,
+              "padding": 24
+            },
+            "overrides": {
+              "mobile": {
+                "padding": 16
+              }
+            }
+          },
+          "node-16": {
+            "id": "node-16",
+            "componentId": "LoginForm",
+            "sourceCartId": "item-3",
+            "props": {
+              "title": "欢迎回来"
+            },
+            "children": [],
+            "style": {
+              "widthMode": "fill"
+            },
+            "overrides": {}
+          },
+          "node-17": {
+            "id": "node-17",
+            "componentId": "layout.column",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-16"
+            ],
+            "style": {
+              "widthMode": "fill",
+              "gap": 24
+            },
+            "overrides": {}
+          },
+          "node-18": {
+            "id": "node-18",
+            "componentId": "layout.column",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-17"
+            ],
+            "style": {
+              "widthMode": "fill",
+              "gap": 24,
+              "padding": 24
+            },
+            "overrides": {
+              "mobile": {
+                "padding": 16
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "generationHistory": [],
+  "workingDoc": {
+    "id": "frontend-reference-working-frontend-reference-candidate-3i4neykxuuz4g-42-1",
+    "revision": 3,
+    "presetId": "minimal-saas",
+    "sourceCart": [
+      {
+        "id": "item-0",
+        "componentId": "Hero",
+        "variantId": "default",
+        "props": {
+          "title": "把界面想法变成可用的起点",
+          "description": "浏览真实组件，先体验，再选择。",
+          "composition": "split"
+        }
+      },
+      {
+        "id": "item-1",
+        "componentId": "ArticleList",
+        "variantId": "default",
+        "props": {
+          "title": "最近的界面笔记"
+        }
+      },
+      {
+        "id": "item-2",
+        "componentId": "DataTable",
+        "variantId": "default",
+        "props": {
+          "title": "演示成员"
+        }
+      },
+      {
+        "id": "item-3",
+        "componentId": "LoginForm",
+        "variantId": "default",
+        "props": {
+          "title": "欢迎回来"
+        }
+      },
+      {
+        "id": "item-4",
+        "componentId": "Button",
+        "variantId": "default",
+        "props": {
+          "label": "运行演示",
+          "disabled": false
+        }
+      },
+      {
+        "id": "item-5",
+        "componentId": "SiteHeader",
+        "variantId": "default",
+        "props": {
+          "title": "界面笔记"
+        }
+      }
+    ],
+    "pages": [
+      {
+        "id": "website",
+        "title": "官网",
+        "kind": "marketing",
+        "rootNodeId": "node-5"
+      },
+      {
+        "id": "content",
+        "title": "文章",
+        "kind": "listing",
+        "rootNodeId": "node-11"
+      },
+      {
+        "id": "admin",
+        "title": "管理",
+        "kind": "dashboard",
+        "rootNodeId": "node-14"
+      },
+      {
+        "id": "account",
+        "title": "账户",
+        "kind": "account",
+        "rootNodeId": "node-17"
+      }
+    ],
+    "nodes": {
+      "node-0": {
+        "id": "node-0",
+        "componentId": "SiteHeader",
+        "sourceCartId": "item-5",
+        "props": {
+          "title": "界面笔记"
+        },
+        "children": [],
+        "style": {
+          "widthMode": "fill"
+        },
+        "overrides": {}
+      },
+      "node-1": {
+        "id": "node-1",
+        "componentId": "Hero",
+        "sourceCartId": "item-0",
+        "props": {
+          "title": "团队成员 · 冻结版本",
+          "description": "浏览真实组件，先体验，再选择。",
+          "composition": "stack"
+        },
+        "children": [],
+        "style": {
+          "widthMode": "fill",
+          "background": {
+            "kind": "hex",
+            "value": "#e0f2fe"
+          },
+          "padding": 24
+        },
+        "overrides": {
+          "mobile": {
+            "padding": 12,
+            "fontSize": 18
+          }
+        }
+      },
+      "node-2": {
+        "id": "node-2",
+        "componentId": "Button",
+        "sourceCartId": "item-4",
+        "props": {
+          "label": "运行演示",
+          "disabled": false
+        },
+        "children": [],
+        "style": {
+          "widthMode": "fill"
+        },
+        "overrides": {}
+      },
+      "node-3": {
+        "id": "node-3",
+        "componentId": "layout.column",
+        "sourceCartId": null,
+        "props": {},
+        "children": [
+          "node-1",
+          "node-2"
+        ],
+        "style": {
+          "widthMode": "fill",
+          "gap": 24
+        },
+        "overrides": {}
+      },
+      "node-4": {
+        "id": "node-4",
+        "componentId": "layout.column",
+        "sourceCartId": null,
+        "props": {},
+        "children": [
+          "node-0",
+          "node-3"
+        ],
+        "style": {
+          "widthMode": "fill",
+          "gap": 24
+        },
+        "overrides": {}
+      },
+      "node-5": {
+        "id": "node-5",
+        "componentId": "layout.column",
+        "sourceCartId": null,
+        "props": {},
+        "children": [
+          "node-4"
+        ],
+        "style": {
+          "widthMode": "fill",
+          "gap": 24,
+          "padding": 24
+        },
+        "overrides": {
+          "mobile": {
+            "padding": 16
+          }
+        }
+      },
+      "node-6": {
+        "id": "node-6",
+        "componentId": "SiteHeader",
+        "sourceCartId": "item-5",
+        "props": {
+          "title": "界面笔记"
+        },
+        "children": [],
+        "style": {
+          "widthMode": "fill"
+        },
+        "overrides": {}
+      },
+      "node-7": {
+        "id": "node-7",
+        "componentId": "ArticleList",
+        "sourceCartId": "item-1",
+        "props": {
+          "title": "最近的界面笔记"
+        },
+        "children": [],
+        "style": {
+          "widthMode": "fill"
+        },
+        "overrides": {}
+      },
+      "node-8": {
+        "id": "node-8",
+        "componentId": "layout.column",
+        "sourceCartId": null,
+        "props": {},
+        "children": [
+          "node-7"
+        ],
+        "style": {
+          "widthMode": "fill",
+          "gap": 24
+        },
+        "overrides": {}
+      },
+      "node-9": {
+        "id": "node-9",
+        "componentId": "layout.column",
+        "sourceCartId": null,
+        "props": {},
+        "children": [
+          "node-6"
+        ],
+        "style": {
+          "widthMode": "fixed",
+          "width": 240,
+          "gap": 24
+        },
+        "overrides": {
+          "tablet": {
+            "widthMode": "fill"
+          },
+          "mobile": {
+            "widthMode": "fill"
+          }
+        }
+      },
+      "node-10": {
+        "id": "node-10",
+        "componentId": "layout.row",
+        "sourceCartId": null,
+        "props": {},
+        "children": [
+          "node-9",
+          "node-8"
+        ],
+        "style": {
+          "widthMode": "fill",
+          "gap": 24
+        },
+        "overrides": {}
+      },
+      "node-11": {
+        "id": "node-11",
+        "componentId": "layout.column",
+        "sourceCartId": null,
+        "props": {},
+        "children": [
+          "node-10"
+        ],
+        "style": {
+          "widthMode": "fill",
+          "gap": 24,
+          "padding": 24
+        },
+        "overrides": {
+          "mobile": {
+            "padding": 16
+          }
+        }
+      },
+      "node-12": {
+        "id": "node-12",
+        "componentId": "DataTable",
+        "sourceCartId": "item-2",
+        "props": {
+          "title": "演示成员"
+        },
+        "children": [],
+        "style": {
+          "widthMode": "fill"
+        },
+        "overrides": {}
+      },
+      "node-13": {
+        "id": "node-13",
+        "componentId": "layout.column",
+        "sourceCartId": null,
+        "props": {},
+        "children": [
+          "node-12"
+        ],
+        "style": {
+          "widthMode": "fill",
+          "gap": 24
+        },
+        "overrides": {}
+      },
+      "node-14": {
+        "id": "node-14",
+        "componentId": "layout.column",
+        "sourceCartId": null,
+        "props": {},
+        "children": [
+          "node-13"
+        ],
+        "style": {
+          "widthMode": "fill",
+          "gap": 24,
+          "padding": 24
+        },
+        "overrides": {
+          "mobile": {
+            "padding": 16
+          }
+        }
+      },
+      "node-15": {
+        "id": "node-15",
+        "componentId": "LoginForm",
+        "sourceCartId": "item-3",
+        "props": {
+          "title": "欢迎回来"
+        },
+        "children": [],
+        "style": {
+          "widthMode": "fill"
+        },
+        "overrides": {}
+      },
+      "node-16": {
+        "id": "node-16",
+        "componentId": "layout.column",
+        "sourceCartId": null,
+        "props": {},
+        "children": [
+          "node-15"
+        ],
+        "style": {
+          "widthMode": "fill",
+          "gap": 24
+        },
+        "overrides": {}
+      },
+      "node-17": {
+        "id": "node-17",
+        "componentId": "layout.column",
+        "sourceCartId": null,
+        "props": {},
+        "children": [
+          "node-16"
+        ],
+        "style": {
+          "widthMode": "fill",
+          "gap": 24,
+          "padding": 24
+        },
+        "overrides": {
+          "mobile": {
+            "padding": 16
+          }
+        }
+      }
+    }
+  },
+  "sourceVariantId": "frontend-reference-candidate-3i4neykxuuz4g-42-1"
+}

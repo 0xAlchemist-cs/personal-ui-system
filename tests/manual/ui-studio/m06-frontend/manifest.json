@@ -1,0 +1,261 @@
+{
+  "kind": "personal-ui-studio-reference",
+  "exportId": "f65164c7-1f74-4064-a2c3-e87f74d12723",
+  "filename": "ui-system-frontend-reference-f65164c7-1f74-4064-a2c3-e87f74d12723.zip",
+  "scope": "final",
+  "projectId": "frontend-reference",
+  "projectSchemaVersion": "1.0",
+  "documents": [
+    {
+      "variantId": "frontend-reference-candidate-3i4neykxuuz4g-42-1",
+      "edited": true,
+      "docId": "frontend-reference-working-frontend-reference-candidate-3i4neykxuuz4g-42-1",
+      "revision": 3,
+      "presetId": "minimal-saas",
+      "pageIds": [
+        "website",
+        "content",
+        "admin",
+        "account"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "path": "previews/1-frontend-reference-candidate-3i4neykxuuz4g-42-1/1-website-desktop.png",
+      "exportId": "f65164c7-1f74-4064-a2c3-e87f74d12723",
+      "variantId": "frontend-reference-candidate-3i4neykxuuz4g-42-1",
+      "docId": "frontend-reference-working-frontend-reference-candidate-3i4neykxuuz4g-42-1",
+      "revision": 3,
+      "pageId": "website",
+      "pageTitle": "官网",
+      "device": "desktop",
+      "width": 1440,
+      "height": 779,
+      "frame": "真实运行预览初始静态帧；active=false、reducedMotion=true，动画停用，字体与图片已就绪；PNG 非动态录像。"
+    },
+    {
+      "path": "previews/1-frontend-reference-candidate-3i4neykxuuz4g-42-1/1-website-tablet.png",
+      "exportId": "f65164c7-1f74-4064-a2c3-e87f74d12723",
+      "variantId": "frontend-reference-candidate-3i4neykxuuz4g-42-1",
+      "docId": "frontend-reference-working-frontend-reference-candidate-3i4neykxuuz4g-42-1",
+      "revision": 3,
+      "pageId": "website",
+      "pageTitle": "官网",
+      "device": "tablet",
+      "width": 768,
+      "height": 779,
+      "frame": "真实运行预览初始静态帧；active=false、reducedMotion=true，动画停用，字体与图片已就绪；PNG 非动态录像。"
+    },
+    {
+      "path": "previews/1-frontend-reference-candidate-3i4neykxuuz4g-42-1/1-website-mobile.png",
+      "exportId": "f65164c7-1f74-4064-a2c3-e87f74d12723",
+      "variantId": "frontend-reference-candidate-3i4neykxuuz4g-42-1",
+      "docId": "frontend-reference-working-frontend-reference-candidate-3i4neykxuuz4g-42-1",
+      "revision": 3,
+      "pageId": "website",
+      "pageTitle": "官网",
+      "device": "mobile",
+      "width": 375,
+      "height": 790,
+      "frame": "真实运行预览初始静态帧；active=false、reducedMotion=true，动画停用，字体与图片已就绪；PNG 非动态录像。"
+    },
+    {
+      "path": "previews/1-frontend-reference-candidate-3i4neykxuuz4g-42-1/2-content-desktop.png",
+      "exportId": "f65164c7-1f74-4064-a2c3-e87f74d12723",
+      "variantId": "frontend-reference-candidate-3i4neykxuuz4g-42-1",
+      "docId": "frontend-reference-working-frontend-reference-candidate-3i4neykxuuz4g-42-1",
+      "revision": 3,
+      "pageId": "content",
+      "pageTitle": "文章",
+      "device": "desktop",
+      "width": 1440,
+      "height": 243,
+      "frame": "真实运行预览初始静态帧；active=false、reducedMotion=true，动画停用，字体与图片已就绪；PNG 非动态录像。"
+    },
+    {
+      "path": "previews/1-frontend-reference-candidate-3i4neykxuuz4g-42-1/2-content-tablet.png",
+      "exportId": "f65164c7-1f74-4064-a2c3-e87f74d12723",
+      "variantId": "frontend-reference-candidate-3i4neykxuuz4g-42-1",
+      "docId": "frontend-reference-working-frontend-reference-candidate-3i4neykxuuz4g-42-1",
+      "revision": 3,
+      "pageId": "content",
+      "pageTitle": "文章",
+      "device": "tablet",
+      "width": 768,
+      "height": 345,
+      "frame": "真实运行预览初始静态帧；active=false、reducedMotion=true，动画停用，字体与图片已就绪；PNG 非动态录像。"
+    },
+    {
+      "path": "previews/1-frontend-reference-candidate-3i4neykxuuz4g-42-1/2-content-mobile.png",
+      "exportId": "f65164c7-1f74-4064-a2c3-e87f74d12723",
+      "variantId": "frontend-reference-candidate-3i4neykxuuz4g-42-1",
+      "docId": "frontend-reference-working-frontend-reference-candidate-3i4neykxuuz4g-42-1",
+      "revision": 3,
+      "pageId": "content",
+      "pageTitle": "文章",
+      "device": "mobile",
+      "width": 375,
+      "height": 329,
+      "frame": "真实运行预览初始静态帧；active=false、reducedMotion=true，动画停用，字体与图片已就绪；PNG 非动态录像。"
+    },
+    {
+      "path": "previews/1-frontend-reference-candidate-3i4neykxuuz4g-42-1/3-admin-desktop.png",
+      "exportId": "f65164c7-1f74-4064-a2c3-e87f74d12723",
+      "variantId": "frontend-reference-candidate-3i4neykxuuz4g-42-1",
+      "docId": "frontend-reference-working-frontend-reference-candidate-3i4neykxuuz4g-42-1",
+      "revision": 3,
+      "pageId": "admin",
+      "pageTitle": "管理",
+      "device": "desktop",
+      "width": 1440,
+      "height": 1174,
+      "frame": "真实运行预览初始静态帧；active=false、reducedMotion=true，动画停用，字体与图片已就绪；PNG 非动态录像。"
+    },
+    {
+      "path": "previews/1-frontend-reference-candidate-3i4neykxuuz4g-42-1/3-admin-tablet.png",
+      "exportId": "f65164c7-1f74-4064-a2c3-e87f74d12723",
+      "variantId": "frontend-reference-candidate-3i4neykxuuz4g-42-1",
+      "docId": "frontend-reference-working-frontend-reference-candidate-3i4neykxuuz4g-42-1",
+      "revision": 3,
+      "pageId": "admin",
+      "pageTitle": "管理",
+      "device": "tablet",
+      "width": 768,
+      "height": 1174,
+      "frame": "真实运行预览初始静态帧；active=false、reducedMotion=true，动画停用，字体与图片已就绪；PNG 非动态录像。"
+    },
+    {
+      "path": "previews/1-frontend-reference-candidate-3i4neykxuuz4g-42-1/3-admin-mobile.png",
+      "exportId": "f65164c7-1f74-4064-a2c3-e87f74d12723",
+      "variantId": "frontend-reference-candidate-3i4neykxuuz4g-42-1",
+      "docId": "frontend-reference-working-frontend-reference-candidate-3i4neykxuuz4g-42-1",
+      "revision": 3,
+      "pageId": "admin",
+      "pageTitle": "管理",
+      "device": "mobile",
+      "width": 375,
+      "height": 1287,
+      "frame": "真实运行预览初始静态帧；active=false、reducedMotion=true，动画停用，字体与图片已就绪；PNG 非动态录像。"
+    },
+    {
+      "path": "previews/1-frontend-reference-candidate-3i4neykxuuz4g-42-1/4-account-desktop.png",
+      "exportId": "f65164c7-1f74-4064-a2c3-e87f74d12723",
+      "variantId": "frontend-reference-candidate-3i4neykxuuz4g-42-1",
+      "docId": "frontend-reference-working-frontend-reference-candidate-3i4neykxuuz4g-42-1",
+      "revision": 3,
+      "pageId": "account",
+      "pageTitle": "账户",
+      "device": "desktop",
+      "width": 1440,
+      "height": 384,
+      "frame": "真实运行预览初始静态帧；active=false、reducedMotion=true，动画停用，字体与图片已就绪；PNG 非动态录像。"
+    },
+    {
+      "path": "previews/1-frontend-reference-candidate-3i4neykxuuz4g-42-1/4-account-tablet.png",
+      "exportId": "f65164c7-1f74-4064-a2c3-e87f74d12723",
+      "variantId": "frontend-reference-candidate-3i4neykxuuz4g-42-1",
+      "docId": "frontend-reference-working-frontend-reference-candidate-3i4neykxuuz4g-42-1",
+      "revision": 3,
+      "pageId": "account",
+      "pageTitle": "账户",
+      "device": "tablet",
+      "width": 768,
+      "height": 384,
+      "frame": "真实运行预览初始静态帧；active=false、reducedMotion=true，动画停用，字体与图片已就绪；PNG 非动态录像。"
+    },
+    {
+      "path": "previews/1-frontend-reference-candidate-3i4neykxuuz4g-42-1/4-account-mobile.png",
+      "exportId": "f65164c7-1f74-4064-a2c3-e87f74d12723",
+      "variantId": "frontend-reference-candidate-3i4neykxuuz4g-42-1",
+      "docId": "frontend-reference-working-frontend-reference-candidate-3i4neykxuuz4g-42-1",
+      "revision": 3,
+      "pageId": "account",
+      "pageTitle": "账户",
+      "device": "mobile",
+      "width": 375,
+      "height": 368,
+      "frame": "真实运行预览初始静态帧；active=false、reducedMotion=true，动画停用，字体与图片已就绪；PNG 非动态录像。"
+    }
+  ],
+  "notices": [],
+  "sources": [
+    {
+      "id": "personal-ui-system",
+      "source": "https://github.com/0xAlchemist-cs/personal-ui-system",
+      "license": "MIT",
+      "licenseSource": "LICENSE",
+      "files": [
+        "showcase/app/src/features/studio/gallery/catalog.ts",
+        "showcase/app/src/features/studio/gallery/registry.tsx",
+        "showcase/app/src/features/studio/gallery/components/",
+        "showcase/app/src/features/members/",
+        "design-system/"
+      ]
+    },
+    {
+      "id": "react",
+      "version": "19.3.1",
+      "source": "https://github.com/facebook/react",
+      "license": "MIT",
+      "licenseSource": "https://github.com/facebook/react/blob/main/LICENSE"
+    },
+    {
+      "id": "react-dom",
+      "version": "19.3.1",
+      "source": "https://github.com/facebook/react",
+      "license": "MIT",
+      "licenseSource": "https://github.com/facebook/react/blob/main/LICENSE"
+    },
+    {
+      "id": "antd",
+      "version": "6.6.7",
+      "source": "https://github.com/ant-design/ant-design",
+      "license": "MIT",
+      "licenseSource": "https://github.com/ant-design/ant-design/blob/master/LICENSE"
+    },
+    {
+      "id": "dayjs",
+      "version": "1.11.23",
+      "source": "https://github.com/iamkun/dayjs",
+      "license": "MIT",
+      "licenseSource": "https://github.com/iamkun/dayjs/blob/dev/LICENSE",
+      "usage": "DatePicker 演示日期；版本来自应用锁文件"
+    },
+    {
+      "id": "fflate",
+      "version": "0.8.3",
+      "source": "https://github.com/101arrowz/fflate",
+      "license": "MIT",
+      "licenseSource": "https://github.com/101arrowz/fflate/blob/v0.8.3/LICENSE",
+      "usage": "ZIP 打包，不是页面依赖"
+    },
+    {
+      "id": "modern-screenshot",
+      "version": "4.7.0",
+      "source": "https://github.com/qq15725/modern-screenshot",
+      "license": "MIT",
+      "licenseSource": "https://github.com/qq15725/modern-screenshot/blob/main/LICENSE",
+      "usage": "真实 DOM 转 PNG，不是目标页面依赖"
+    }
+  ],
+  "files": [
+    "prompt.md",
+    "project.json",
+    "components.json",
+    "interactions.md",
+    "manifest.json",
+    "previews/1-frontend-reference-candidate-3i4neykxuuz4g-42-1/1-website-desktop.png",
+    "previews/1-frontend-reference-candidate-3i4neykxuuz4g-42-1/1-website-tablet.png",
+    "previews/1-frontend-reference-candidate-3i4neykxuuz4g-42-1/1-website-mobile.png",
+    "previews/1-frontend-reference-candidate-3i4neykxuuz4g-42-1/2-content-desktop.png",
+    "previews/1-frontend-reference-candidate-3i4neykxuuz4g-42-1/2-content-tablet.png",
+    "previews/1-frontend-reference-candidate-3i4neykxuuz4g-42-1/2-content-mobile.png",
+    "previews/1-frontend-reference-candidate-3i4neykxuuz4g-42-1/3-admin-desktop.png",
+    "previews/1-frontend-reference-candidate-3i4neykxuuz4g-42-1/3-admin-tablet.png",
+    "previews/1-frontend-reference-candidate-3i4neykxuuz4g-42-1/3-admin-mobile.png",
+    "previews/1-frontend-reference-candidate-3i4neykxuuz4g-42-1/4-account-desktop.png",
+    "previews/1-frontend-reference-candidate-3i4neykxuuz4g-42-1/4-account-tablet.png",
+    "previews/1-frontend-reference-candidate-3i4neykxuuz4g-42-1/4-account-mobile.png"
+  ]
+}

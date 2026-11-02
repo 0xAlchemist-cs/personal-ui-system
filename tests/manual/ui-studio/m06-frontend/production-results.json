@@ -1,0 +1,7 @@
+{
+  "checks": [
+    "Built Storybook ExportDialog real download; external CSS links loaded inside isolated capture; 1440px PNG decoded at revision3; filename matches manifest"
+  ],
+  "errors": [],
+  "passed": true
+}

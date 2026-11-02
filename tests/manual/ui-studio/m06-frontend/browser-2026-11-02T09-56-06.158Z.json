@@ -1,0 +1,25 @@
+{
+  "profile": "C:\\Users\\Lenovo\\AppData\\Local\\Temp/ui-studio-frontend-b-kmU1zy",
+  "origin": "http://127.0.0.1:40971/",
+  "options": {
+    "channel": "chrome",
+    "headless": true,
+    "locale": "zh-CN",
+    "timezoneId": "Asia/Shanghai",
+    "deviceScaleFactor": 1,
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    }
+  },
+  "started": "2026-11-02T09:56:06.158Z",
+  "checks": [
+    "M07: real form new/edit/800ms autosave/newer commit/favorite/rename/copy/delete confirmation"
+  ],
+  "errors": [],
+  "passed": false,
+  "browser": "156.0.8078.74",
+  "failure": "Error: expect(locator).toContainText(expected) failed\n\nLocator: getByRole('dialog')\nExpected substring: \"团队设计参考\"\nError: strict mode violation: getByRole('dialog') resolved to 2 elements:\n    1) <div role=\"dialog\" tabindex=\"-1\" aria-modal=\"true\" aria-labelledby=\"_r_a_\" class=\"ant-modal css-dev-only-do-not-override-eofgey ant-zoom-leave ant-zoom-leave-active ant-zoom\">…</div> aka getByRole('dialog', { name: '删除本机项目？' })\n    2) <div role=\"dialog\" tabindex=\"-1\" aria-modal=\"true\" aria-labelledby=\"_r_c_\" class=\"ant-modal css-dev-only-do-not-override-eofgey ant-zoom-appear ant-zoom-appear-prepare ant-zoom\">…</div> aka getByRole('dialog', { name: '确认导入为新项目' })\n\nCall log:\n  - Expect \"to.have.text\" with timeout 5000ms\n  - waiting for getByRole('dialog')\n\n    at captureRawStack (C:\\Users\\Lenovo\\orca\\workspaces\\personal-ui-systerm\\ui-studio-export-library\\showcase\\app\\node_modules\\playwright-core\\lib\\coreBundle.js:9681:17)\n    at callMatcherAsStep (C:\\Users\\Lenovo\\orca\\workspaces\\personal-ui-systerm\\ui-studio-export-library\\showcase\\app\\node_modules\\playwright\\lib\\matchers\\expect.js:13310:57)\n    at Object.toContainText (C:\\Users\\Lenovo\\orca\\workspaces\\personal-ui-systerm\\ui-studio-export-library\\showcase\\app\\node_modules\\playwright\\lib\\matchers\\expect.js:13300:23)\n    at C:\\Users\\Lenovo\\orca\\workspaces\\personal-ui-systerm\\ui-studio-export-library\\showcase\\app\\src\\features\\studio\\storage\\frontend-browser-check.mjs:71:42",
+  "dom": "UI STUDIO · 本机设计\n项目库\n\n设计保存在此浏览器。清除浏览器数据会移除项目；下载项目 JSON 可独立备份。GitHub 只保存程序与内置资产。\n\n项目名称\n新建项目\n导入项目 JSON\n本机项目 (1)\n按钮改名后的项目\n上次打开\n打 开\n改 名\n复 制\n删 除\n组件收藏\n\n收藏与购物车独立，移除收藏不会移除设计中的组件。\n\n首屏介绍 · default\n移除收藏\n删除本机项目？\n\n将删除“按钮改名后的项目 副本”。此操作无法撤销，请先保留 JSON 备份。\n\n保留项目\n确认删除\n确认导入为新项目\n名称\n团队设计参考\n页面\n4\n购物车组件\n6\n来源版本\n1.0\n\n确认后创建新的项目 ID，不覆盖原项目。文件不含备选导航确认记录，必要时需重新确认分组。\n\n取 消\n确认新 ID 导入",
+  "ended": "2026-11-02T09:56:12.396Z"
+}

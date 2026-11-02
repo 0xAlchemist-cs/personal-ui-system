@@ -10,6 +10,7 @@ export const SOURCES = [
   { id: 'antd', version: app.dependencies.antd, source: 'https://github.com/ant-design/ant-design', license: 'MIT', licenseSource: 'https://github.com/ant-design/ant-design/blob/master/LICENSE' },
   { id: 'dayjs', version: '1.11.23', source: 'https://github.com/iamkun/dayjs', license: 'MIT', licenseSource: 'https://github.com/iamkun/dayjs/blob/dev/LICENSE', usage: 'DatePicker 演示日期；版本来自应用锁文件' },
   { id: 'fflate', version: app.dependencies.fflate, source: 'https://github.com/101arrowz/fflate', license: 'MIT', licenseSource: `https://github.com/101arrowz/fflate/blob/v${app.dependencies.fflate}/LICENSE`, usage: 'ZIP 打包，不是页面依赖' },
+  { id: 'modern-screenshot', version: app.dependencies['modern-screenshot'], source: 'https://github.com/qq15725/modern-screenshot', license: 'MIT', licenseSource: 'https://github.com/qq15725/modern-screenshot/blob/main/LICENSE', usage: '真实 DOM 转 PNG，不是目标页面依赖' },
 ] as const;
 
 export function componentInventory(snapshot: ExportSnapshot) {
