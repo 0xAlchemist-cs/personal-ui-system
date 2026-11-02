@@ -1,0 +1,228 @@
+{
+  "kind": "personal-ui-studio-reference",
+  "exportId": "fb5fd8a4-2884-404a-b506-eab3a486a06c",
+  "filename": "ui-system-core-wiring-navigation-fb5fd8a4-2884-404a-b506-eab3a486a06c.zip",
+  "scope": "all",
+  "projectId": "core-wiring-navigation",
+  "projectSchemaVersion": "1.0",
+  "documents": [
+    {
+      "variantId": "core-wiring-navigation-candidate-13hc26uwz8gm9-42-10",
+      "edited": false,
+      "docId": "core-wiring-navigation-candidate-13hc26uwz8gm9-42-10-doc",
+      "revision": 0,
+      "presetId": "minimal-saas",
+      "pageIds": [
+        "page-1"
+      ]
+    },
+    {
+      "variantId": "core-wiring-navigation-candidate-13hc26uwz8gm9-42-12",
+      "edited": true,
+      "docId": "core-wiring-navigation-working-core-wiring-navigation-candidate-13hc26uwz8gm9-42-12",
+      "revision": 1,
+      "presetId": "minimal-saas",
+      "pageIds": [
+        "page-1"
+      ]
+    },
+    {
+      "variantId": "core-wiring-navigation-candidate-13hc26uwz8gm9-42-2",
+      "edited": false,
+      "docId": "core-wiring-navigation-candidate-13hc26uwz8gm9-42-2-doc",
+      "revision": 0,
+      "presetId": "minimal-saas",
+      "pageIds": [
+        "page-1"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "path": "previews/1-core-wiring-navigation-candidate-13hc26uwz8gm9-42-10/1-page-1-desktop.png",
+      "exportId": "fb5fd8a4-2884-404a-b506-eab3a486a06c",
+      "variantId": "core-wiring-navigation-candidate-13hc26uwz8gm9-42-10",
+      "docId": "core-wiring-navigation-candidate-13hc26uwz8gm9-42-10-doc",
+      "revision": 0,
+      "pageId": "page-1",
+      "pageTitle": "示例页面",
+      "device": "desktop",
+      "width": 1440,
+      "height": 1,
+      "frame": "TEST FIXTURE：透明像素条，仅验证 ZIP/manifest 事务，非真实 DOM 截图。"
+    },
+    {
+      "path": "previews/1-core-wiring-navigation-candidate-13hc26uwz8gm9-42-10/1-page-1-tablet.png",
+      "exportId": "fb5fd8a4-2884-404a-b506-eab3a486a06c",
+      "variantId": "core-wiring-navigation-candidate-13hc26uwz8gm9-42-10",
+      "docId": "core-wiring-navigation-candidate-13hc26uwz8gm9-42-10-doc",
+      "revision": 0,
+      "pageId": "page-1",
+      "pageTitle": "示例页面",
+      "device": "tablet",
+      "width": 768,
+      "height": 1,
+      "frame": "TEST FIXTURE：透明像素条，仅验证 ZIP/manifest 事务，非真实 DOM 截图。"
+    },
+    {
+      "path": "previews/1-core-wiring-navigation-candidate-13hc26uwz8gm9-42-10/1-page-1-mobile.png",
+      "exportId": "fb5fd8a4-2884-404a-b506-eab3a486a06c",
+      "variantId": "core-wiring-navigation-candidate-13hc26uwz8gm9-42-10",
+      "docId": "core-wiring-navigation-candidate-13hc26uwz8gm9-42-10-doc",
+      "revision": 0,
+      "pageId": "page-1",
+      "pageTitle": "示例页面",
+      "device": "mobile",
+      "width": 375,
+      "height": 1,
+      "frame": "TEST FIXTURE：透明像素条，仅验证 ZIP/manifest 事务，非真实 DOM 截图。"
+    },
+    {
+      "path": "previews/2-core-wiring-navigation-candidate-13hc26uwz8gm9-42-12/1-page-1-desktop.png",
+      "exportId": "fb5fd8a4-2884-404a-b506-eab3a486a06c",
+      "variantId": "core-wiring-navigation-candidate-13hc26uwz8gm9-42-12",
+      "docId": "core-wiring-navigation-working-core-wiring-navigation-candidate-13hc26uwz8gm9-42-12",
+      "revision": 1,
+      "pageId": "page-1",
+      "pageTitle": "示例页面",
+      "device": "desktop",
+      "width": 1440,
+      "height": 1,
+      "frame": "TEST FIXTURE：透明像素条，仅验证 ZIP/manifest 事务，非真实 DOM 截图。"
+    },
+    {
+      "path": "previews/2-core-wiring-navigation-candidate-13hc26uwz8gm9-42-12/1-page-1-tablet.png",
+      "exportId": "fb5fd8a4-2884-404a-b506-eab3a486a06c",
+      "variantId": "core-wiring-navigation-candidate-13hc26uwz8gm9-42-12",
+      "docId": "core-wiring-navigation-working-core-wiring-navigation-candidate-13hc26uwz8gm9-42-12",
+      "revision": 1,
+      "pageId": "page-1",
+      "pageTitle": "示例页面",
+      "device": "tablet",
+      "width": 768,
+      "height": 1,
+      "frame": "TEST FIXTURE：透明像素条，仅验证 ZIP/manifest 事务，非真实 DOM 截图。"
+    },
+    {
+      "path": "previews/2-core-wiring-navigation-candidate-13hc26uwz8gm9-42-12/1-page-1-mobile.png",
+      "exportId": "fb5fd8a4-2884-404a-b506-eab3a486a06c",
+      "variantId": "core-wiring-navigation-candidate-13hc26uwz8gm9-42-12",
+      "docId": "core-wiring-navigation-working-core-wiring-navigation-candidate-13hc26uwz8gm9-42-12",
+      "revision": 1,
+      "pageId": "page-1",
+      "pageTitle": "示例页面",
+      "device": "mobile",
+      "width": 375,
+      "height": 1,
+      "frame": "TEST FIXTURE：透明像素条，仅验证 ZIP/manifest 事务，非真实 DOM 截图。"
+    },
+    {
+      "path": "previews/3-core-wiring-navigation-candidate-13hc26uwz8gm9-42-2/1-page-1-desktop.png",
+      "exportId": "fb5fd8a4-2884-404a-b506-eab3a486a06c",
+      "variantId": "core-wiring-navigation-candidate-13hc26uwz8gm9-42-2",
+      "docId": "core-wiring-navigation-candidate-13hc26uwz8gm9-42-2-doc",
+      "revision": 0,
+      "pageId": "page-1",
+      "pageTitle": "示例页面",
+      "device": "desktop",
+      "width": 1440,
+      "height": 1,
+      "frame": "TEST FIXTURE：透明像素条，仅验证 ZIP/manifest 事务，非真实 DOM 截图。"
+    },
+    {
+      "path": "previews/3-core-wiring-navigation-candidate-13hc26uwz8gm9-42-2/1-page-1-tablet.png",
+      "exportId": "fb5fd8a4-2884-404a-b506-eab3a486a06c",
+      "variantId": "core-wiring-navigation-candidate-13hc26uwz8gm9-42-2",
+      "docId": "core-wiring-navigation-candidate-13hc26uwz8gm9-42-2-doc",
+      "revision": 0,
+      "pageId": "page-1",
+      "pageTitle": "示例页面",
+      "device": "tablet",
+      "width": 768,
+      "height": 1,
+      "frame": "TEST FIXTURE：透明像素条，仅验证 ZIP/manifest 事务，非真实 DOM 截图。"
+    },
+    {
+      "path": "previews/3-core-wiring-navigation-candidate-13hc26uwz8gm9-42-2/1-page-1-mobile.png",
+      "exportId": "fb5fd8a4-2884-404a-b506-eab3a486a06c",
+      "variantId": "core-wiring-navigation-candidate-13hc26uwz8gm9-42-2",
+      "docId": "core-wiring-navigation-candidate-13hc26uwz8gm9-42-2-doc",
+      "revision": 0,
+      "pageId": "page-1",
+      "pageTitle": "示例页面",
+      "device": "mobile",
+      "width": 375,
+      "height": 1,
+      "frame": "TEST FIXTURE：透明像素条，仅验证 ZIP/manifest 事务，非真实 DOM 截图。"
+    }
+  ],
+  "notices": [],
+  "sources": [
+    {
+      "id": "personal-ui-system",
+      "source": "https://github.com/0xAlchemist-cs/personal-ui-system",
+      "license": "MIT",
+      "licenseSource": "LICENSE",
+      "files": [
+        "showcase/app/src/features/studio/gallery/catalog.ts",
+        "showcase/app/src/features/studio/gallery/registry.tsx",
+        "showcase/app/src/features/studio/gallery/components/",
+        "showcase/app/src/features/members/",
+        "design-system/"
+      ]
+    },
+    {
+      "id": "react",
+      "version": "19.3.1",
+      "source": "https://github.com/facebook/react",
+      "license": "MIT",
+      "licenseSource": "https://github.com/facebook/react/blob/main/LICENSE"
+    },
+    {
+      "id": "react-dom",
+      "version": "19.3.1",
+      "source": "https://github.com/facebook/react",
+      "license": "MIT",
+      "licenseSource": "https://github.com/facebook/react/blob/main/LICENSE"
+    },
+    {
+      "id": "antd",
+      "version": "6.6.7",
+      "source": "https://github.com/ant-design/ant-design",
+      "license": "MIT",
+      "licenseSource": "https://github.com/ant-design/ant-design/blob/master/LICENSE"
+    },
+    {
+      "id": "dayjs",
+      "version": "1.11.23",
+      "source": "https://github.com/iamkun/dayjs",
+      "license": "MIT",
+      "licenseSource": "https://github.com/iamkun/dayjs/blob/dev/LICENSE",
+      "usage": "DatePicker 演示日期；版本来自应用锁文件"
+    },
+    {
+      "id": "fflate",
+      "version": "0.8.3",
+      "source": "https://github.com/101arrowz/fflate",
+      "license": "MIT",
+      "licenseSource": "https://github.com/101arrowz/fflate/blob/v0.8.3/LICENSE",
+      "usage": "ZIP 打包，不是页面依赖"
+    }
+  ],
+  "files": [
+    "prompt.md",
+    "project.json",
+    "components.json",
+    "interactions.md",
+    "manifest.json",
+    "previews/1-core-wiring-navigation-candidate-13hc26uwz8gm9-42-10/1-page-1-desktop.png",
+    "previews/1-core-wiring-navigation-candidate-13hc26uwz8gm9-42-10/1-page-1-tablet.png",
+    "previews/1-core-wiring-navigation-candidate-13hc26uwz8gm9-42-10/1-page-1-mobile.png",
+    "previews/2-core-wiring-navigation-candidate-13hc26uwz8gm9-42-12/1-page-1-desktop.png",
+    "previews/2-core-wiring-navigation-candidate-13hc26uwz8gm9-42-12/1-page-1-tablet.png",
+    "previews/2-core-wiring-navigation-candidate-13hc26uwz8gm9-42-12/1-page-1-mobile.png",
+    "previews/3-core-wiring-navigation-candidate-13hc26uwz8gm9-42-2/1-page-1-desktop.png",
+    "previews/3-core-wiring-navigation-candidate-13hc26uwz8gm9-42-2/1-page-1-tablet.png",
+    "previews/3-core-wiring-navigation-candidate-13hc26uwz8gm9-42-2/1-page-1-mobile.png"
+  ]
+}

@@ -1,5 +1,5 @@
 import { Button, Modal } from 'antd';
-import { useEffect, useState } from 'react';
+import { useCallback, useEffect, useState } from 'react';
 import type { ReactNode } from 'react';
 import type { StudioProject } from '../document/types';
 import { createProjectSaver } from './autosave';
@@ -12,6 +12,17 @@ export type ProjectSaveBoundaryProps = {
   session: ProjectSession; onChange: (project: StudioProject) => void; onLeave: () => void;
   children: (controls: { project: StudioProject; commit: (project: StudioProject, metadata?: StorageMetadata) => void }) => ReactNode;
   write?: typeof saveProject;
+  /** Host navigation seam: the same single saver, exposed for flush-before-navigate flows. */
+  onControls?: (controls: SaveBoundaryControls) => void;
+};
+
+/** Imperative view of the boundary's one saver; never a second saver instance. */
+export type SaveBoundaryControls = {
+  flush: () => Promise<void>;
+  retry: () => Promise<void>;
+  getJson: () => string | null;
+  /** true when the flush completed and onLeave fired; false shows the leave confirmation modal. */
+  leave: () => Promise<boolean>;
 };
 
 /** Keyed owner: exactly one saver per open project. Call commit only for complete edits. */
@@ -19,7 +30,7 @@ export function ProjectSaveBoundary(props: ProjectSaveBoundaryProps) {
   return <SaveSession key={props.session.project.id} {...props} />;
 }
 
-function SaveSession({ session, onChange, onLeave, children, write }: ProjectSaveBoundaryProps) {
+function SaveSession({ session, onChange, onLeave, children, write, onControls }: ProjectSaveBoundaryProps) {
   const [project, setProject] = useState(session.project);
   const [metadata, setMetadata] = useState(session.metadata);
   const [state, setState] = useState<SaveState | null>(null);
@@ -37,12 +48,16 @@ function SaveSession({ session, onChange, onLeave, children, write }: ProjectSav
     if (next.id !== project.id) throw new Error('请先离开当前项目，再打开新项目。');
     setProject(next); setMetadata(nextMetadata ?? null); saver.schedule(next, nextMetadata); onChange(next);
   };
-  const leave = async () => {
+  const leave = useCallback(async (): Promise<boolean> => {
     setLeaving(true);
-    try { await saver.flush(); onLeave(); }
-    catch { setLeaveError(true); }
+    try { await saver.flush(); onLeave(); return true; }
+    catch { setLeaveError(true); return false; }
     finally { setLeaving(false); }
-  };
+  }, [saver, onLeave]);
+  useEffect(() => {
+    if (!onControls) return;
+    onControls({ flush: () => saver.flush(), retry: () => saver.retry(), getJson: () => saver.getJson(), leave });
+  }, [saver, onChange, onLeave, onControls, leave]);
   const backup = () => {
     const url = URL.createObjectURL(new Blob([saver.getJson() ?? serializeProject(project)], { type: 'application/json' }));
     const link = document.createElement('a'); link.href = url; link.download = `project-${encodeURIComponent(project.id)}.json`; link.click();

@@ -1,0 +1,12 @@
+{
+  "baseline": "1cfe1022fc99ae0ff7c7ee1001a1485a0f7125f8",
+  "profile": "C:\\Users\\Lenovo\\AppData\\Local\\Temp/ui-studio-core-wiring-GA8Cv7",
+  "origin": "http://127.0.0.1:9209/",
+  "capture": "Explicit fixture adapter; transparent pixel strips, NOT actual page PNG",
+  "checks": [],
+  "errors": [
+    "TypeError: Cannot read properties of undefined (reading 'launchPersistentContext')\n    at file:///C:/Users/Lenovo/orca/workspaces/personal-ui-systerm/ui-studio-m00-core/tests/manual/ui-studio/core-wiring/browser-check.mjs:44:28\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)"
+  ],
+  "passed": false,
+  "finishedAt": "2026-11-02T04:48:23.681Z"
+}

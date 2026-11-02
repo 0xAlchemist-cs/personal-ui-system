@@ -1,4 +1,5 @@
 import { Button, Modal } from 'antd';
+import { FavoriteButton } from '../storage/FavoriteButton';
 import { useState } from 'react';
 import { containDialogTab } from '../../../components/dialog-focus';
 import type { Json, PresetId } from '../document/types';
@@ -32,6 +33,6 @@ export function ComponentDetail({ componentId, onClose, onAfterClose, onAdd, ini
     <div className="sg-detail-bottom"><section><h3>设计初始属性</h3><p className="sg-muted">现场操作不改这些属性；加入事件仅包含下面的初始值。</p><div className="sg-props">{entry.fields.map(field => <label key={field.key}>{field.label}{field.type === 'boolean' ? <input type="checkbox" checked={props[field.key] as boolean} onChange={e => { setProps({ ...props, [field.key]: e.target.checked }); setReset(reset + 1); }} /> : field.options ? <select value={String(props[field.key])} onChange={e => { setProps({ ...props, [field.key]: e.target.value }); setReset(reset + 1); }}>{field.options.map(value => <option key={value}>{value}</option>)}</select> : <input type={field.type === 'number' ? 'number' : 'text'} min={field.min} max={field.max} value={String(props[field.key])} onChange={e => {
       const value = field.type === 'number' ? Math.min(field.max!, Math.max(field.min!, Math.round(Number(e.target.value)))) : e.target.value;
       setProps({ ...props, [field.key]: value }); setReset(reset + 1);
-    }} />}</label>)}</div></section><section><h3>可体验的行为</h3>{definition.interactions.length ? <ul>{definition.interactions.map(item => <li key={item.id}>{item.action} → {item.expected}</li>)}</ul> : <p>静态内容展示；可修改上方设计属性。</p>}<Button type="primary" onClick={() => onAdd({ componentId, variantId, props: { ...props } })}>加入购物车</Button></section></div>
+    }} />}</label>)}</div></section><section><h3>可体验的行为</h3>{definition.interactions.length ? <ul>{definition.interactions.map(item => <li key={item.id}>{item.action} → {item.expected}</li>)}</ul> : <p>静态内容展示；可修改上方设计属性。</p>}<div className="sg-detail-actions"><Button type="primary" onClick={() => onAdd({ componentId, variantId, props: { ...props } })}>加入购物车</Button><FavoriteButton componentId={componentId} variantId={variantId} /></div></section></div>
   </Modal>;
 }

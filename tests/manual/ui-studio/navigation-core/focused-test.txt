@@ -1,0 +1,13 @@
+
+> personal-ui-showcase@0.1.0 test
+> vitest run src/features/studio/navigation/navigation.test.ts
+
+
+ RUN  v5.0.5 C:/Users/Lenovo/orca/workspaces/personal-ui-systerm/ui-studio-m00-core/showcase/app
+
+
+ Test Files  1 passed (1)
+      Tests  22 passed (22)
+   Start at  13:03:07
+   Duration  10.98s (import 97%, transform 2%)
+

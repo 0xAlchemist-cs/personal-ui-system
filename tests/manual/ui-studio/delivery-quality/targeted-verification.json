@@ -1,0 +1,54 @@
+{
+  "scope": "Targeted verification after BOM correction, authorized input restoration and report writing; not a full repository rerun",
+  "jsonFilesParsed": [
+    "fflate-upstream.json",
+    "GHSA-3g3m-2fjr-6pw4.json",
+    "GHSA-g3hv-75wg-m249.json",
+    "glob-upstream.json",
+    "locked-packages.json",
+    "modern-screenshot-upstream.json",
+    "npm-audit.json",
+    "restored-inputs.json",
+    "targeted-verification.json",
+    "vite-plugin-react-docgen-typescript-upstream.json"
+  ],
+  "files": [
+    "docs/records/ui-studio-delivery-quality.md",
+    "docs/records/ui-studio-navigation-core.md",
+    "docs/records/2026-11-02-ui-studio-integration-phase1.md",
+    "docs/records/ui-studio-core-wiring.md",
+    "tests/manual/ui-studio/navigation-core/README.md",
+    "tests/manual/ui-studio/core-wiring/README.md"
+  ],
+  "checked": 38,
+  "errors": [
+    {
+      "file": "docs/records/2026-11-02-ui-studio-integration-phase1.md",
+      "rule": "markdown-link",
+      "message": "\"../../tests/manual/ui-studio/integration-phase1/typecheck.log\": Local target does not exist or cannot be resolved (ENOENT).",
+      "line": 39,
+      "column": 27
+    },
+    {
+      "file": "docs/records/2026-11-02-ui-studio-integration-phase1.md",
+      "rule": "markdown-link",
+      "message": "\"../../tests/manual/ui-studio/integration-phase1/lint.log\": Local target does not exist or cannot be resolved (ENOENT).",
+      "line": 40,
+      "column": 26
+    },
+    {
+      "file": "docs/records/2026-11-02-ui-studio-integration-phase1.md",
+      "rule": "markdown-link",
+      "message": "\"../../tests/manual/ui-studio/integration-phase1/build.log\": Local target does not exist or cannot be resolved (ENOENT).",
+      "line": 43,
+      "column": 23
+    },
+    {
+      "file": "docs/records/2026-11-02-ui-studio-integration-phase1.md",
+      "rule": "markdown-link",
+      "message": "\"../../tests/manual/ui-studio/integration-phase1/build-storybook.log\": Local target does not exist or cannot be resolved (ENOENT).",
+      "line": 44,
+      "column": 66
+    }
+  ]
+}

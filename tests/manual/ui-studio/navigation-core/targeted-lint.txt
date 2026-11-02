@@ -1,0 +1,3 @@
+command: showcase/app/node_modules/.bin/oxlint.cmd --deny-warnings showcase/app/src/features/studio/navigation
+exit_code: 0
+stdout/stderr: empty

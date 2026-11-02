@@ -1,0 +1,23 @@
+{
+  "sourceCommit": "f3e9e39cf4f3600ef1b90a7f1400af3542d9f7af",
+  "authorizationMessage": "msg_c3b8dc8546bf",
+  "files": [
+    "docs/records/ui-studio-core-wiring.md",
+    "tests/manual/ui-studio/navigation-core/README.md",
+    "tests/manual/ui-studio/navigation-core/focused-test.txt",
+    "tests/manual/ui-studio/navigation-core/targeted-lint.txt",
+    "tests/manual/ui-studio/navigation-core/typecheck-attempt-1.txt",
+    "tests/manual/ui-studio/navigation-core/typecheck.txt",
+    "tests/manual/ui-studio/core-wiring/README.md",
+    "tests/manual/ui-studio/core-wiring/all-fixture.zip",
+    "tests/manual/ui-studio/core-wiring/all-manifest.json",
+    "tests/manual/ui-studio/core-wiring/attempt-1.json",
+    "tests/manual/ui-studio/core-wiring/attempt-2.json",
+    "tests/manual/ui-studio/core-wiring/browser-check.mjs",
+    "tests/manual/ui-studio/core-wiring/browser-results.json",
+    "tests/manual/ui-studio/core-wiring/edited-session.json",
+    "tests/manual/ui-studio/core-wiring/final-fixture.zip",
+    "tests/manual/ui-studio/core-wiring/final-manifest.json",
+    "tests/manual/ui-studio/core-wiring/targeted-checks.txt"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "baseline": "1cfe1022fc99ae0ff7c7ee1001a1485a0f7125f8",
+  "profile": "C:\\Users\\Lenovo\\AppData\\Local\\Temp/ui-studio-core-wiring-tp12aR",
+  "origin": "http://127.0.0.1:11615/",
+  "capture": "Explicit fixture adapter; transparent pixel strips, NOT actual page PNG",
+  "checks": [
+    "Confirmed alternative navigation → accepted three candidates/history → isolated working copy → one batch text/color/free geometry/mobile override/layer order; one revision/history; original candidates and source snapshots unchanged",
+    "Real IndexedDB saver → full edited session equality; overlapping edited→undo flushes persist LOWER revision by call order; sidecar preserved by single-argument scheduling; redo saved",
+    "Closed browser process, reopened same dedicated profile/origin; openProject restores exact edited project and valid alternative-navigation sidecar",
+    "Restored session → final/all frozen snapshots → prompt/inventory/device resolution exact equality → fixture ZIP readback; selected source replaced only in all, unselected candidates intact; every doc/node/revision/props/children/style/override/source and capture identity checked; later edit excluded"
+  ],
+  "errors": [],
+  "passed": true,
+  "browser": "156.0.8078.74",
+  "finishedAt": "2026-11-02T04:51:10.261Z"
+}

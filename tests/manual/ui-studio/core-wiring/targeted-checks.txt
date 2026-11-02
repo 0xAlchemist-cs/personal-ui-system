@@ -1,0 +1,14 @@
+﻿Target: tests/manual/ui-studio/core-wiring/browser-check.mjs
+2026-11-02, Windows PowerShell, Node v22.23.4
+
+node --check tests/manual/ui-studio/core-wiring/browser-check.mjs
+exit 0
+
+showcase/app/node_modules/.bin/oxlint.cmd --deny-warnings tests/manual/ui-studio/core-wiring/browser-check.mjs
+Initial exit 1: no-unused-vars for omitted doc/page fields in capture identity projection.
+Renamed destructured fields to _doc/_page; final exit 0.
+
+node tests/manual/ui-studio/core-wiring/browser-check.mjs
+Final exit 0, passed=true, 4 cross-module checks, errors=[]; see browser-results.json.
+Earlier harness-only failures retained as attempt-1.json / attempt-2.json.
+No production core edits; no TS/lint/build or mature unit suites rerun.

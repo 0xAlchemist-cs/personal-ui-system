@@ -1,0 +1,13 @@
+{
+  "baseline": "1cfe1022fc99ae0ff7c7ee1001a1485a0f7125f8",
+  "profile": "C:\\Users\\Lenovo\\AppData\\Local\\Temp/ui-studio-core-wiring-pJ1sXu",
+  "origin": "http://127.0.0.1:9224/",
+  "capture": "Explicit fixture adapter; transparent pixel strips, NOT actual page PNG",
+  "checks": [],
+  "errors": [
+    "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: \"node-1\"\nReceived: \"node-4\"\n    at captureRawStack (C:\\Users\\Lenovo\\orca\\workspaces\\personal-ui-systerm\\ui-studio-m00-core\\showcase\\app\\node_modules\\playwright-core\\lib\\coreBundle.js:9681:17)\n    at callMatcherAsStep (C:\\Users\\Lenovo\\orca\\workspaces\\personal-ui-systerm\\ui-studio-m00-core\\showcase\\app\\node_modules\\playwright\\lib\\matchers\\expect.js:13310:57)\n    at Object.toBe (C:\\Users\\Lenovo\\orca\\workspaces\\personal-ui-systerm\\ui-studio-m00-core\\showcase\\app\\node_modules\\playwright\\lib\\matchers\\expect.js:13300:23)\n    at C:\\Users\\Lenovo\\orca\\workspaces\\personal-ui-systerm\\ui-studio-m00-core\\tests\\manual\\ui-studio\\core-wiring\\browser-check.mjs:103:71"
+  ],
+  "passed": false,
+  "browser": "156.0.8078.74",
+  "finishedAt": "2026-11-02T04:48:38.784Z"
+}

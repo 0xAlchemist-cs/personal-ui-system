@@ -1,0 +1,8 @@
+
+> personal-ui-showcase@0.1.0 typecheck
+> tsc --noEmit -p tsconfig.json
+
+src/features/studio/navigation/navigation.test.ts(58,5): error TS2322: Type 'StudioProject' is not assignable to type '{ workingDoc: DesignDoc; kind: "personal-ui-studio"; schemaVersion: "1.0"; id: string; title: string; purpose: string; targetStack: { framework: string; language: string; ui: string; } | null; ... 6 more ...; sourceVariantId: string | null; }'.
+  Types of property 'workingDoc' are incompatible.
+    Type 'DesignDoc | null' is not assignable to type 'DesignDoc'.
+      Type 'null' is not assignable to type 'DesignDoc'.
