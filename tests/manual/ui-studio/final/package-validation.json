@@ -1,0 +1,55 @@
+{
+  "method": "Pillow decode/verify and manifest-project doc/page/revision comparison",
+  "packages": [
+    {
+      "file": "j1-final.zip",
+      "source": "a4f16e0e4e4078e290eb526e06dedc126f72810f",
+      "revision": 1,
+      "pageCount": 1,
+      "pngCount": 1,
+      "images": [
+        {
+          "path": "previews/1-7a2d841c-f75a-4ca4-9fac-6c78b40dcb8c-candidate-309p2e58oo10b-1-8/1-08eda28e-d050-47cc-b007-41ccb29654cb-desktop.png",
+          "width": 1440,
+          "height": 1738,
+          "decoded": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "file": "j2-final.zip",
+      "source": "1c87a27b3192315121249273b5b709358cf843ee",
+      "revision": 2,
+      "pageCount": 4,
+      "pngCount": 4,
+      "images": [
+        {
+          "path": "previews/1-final/1-suggested-website-desktop.png",
+          "width": 1440,
+          "height": 420,
+          "decoded": true
+        },
+        {
+          "path": "previews/1-final/2-suggested-content-desktop.png",
+          "width": 1440,
+          "height": 48,
+          "decoded": true
+        },
+        {
+          "path": "previews/1-final/3-suggested-admin-desktop.png",
+          "width": 1440,
+          "height": 48,
+          "decoded": true
+        },
+        {
+          "path": "previews/1-final/4-suggested-account-desktop.png",
+          "width": 1440,
+          "height": 48,
+          "decoded": true
+        }
+      ],
+      "passed": true
+    }
+  ]
+}

@@ -10,7 +10,7 @@
 
 ## 从这里开始
 
-下一轮产品方向已整理为 [UI Studio 大纲](docs/superpowers/plans/2026-11-01-ui-studio.md)：效果图库、购物车、三套方案、自由编辑与提示词导出。模块规格和执行提示词已分文件关联；当前仅有计划，桌面入口仍打开现有成员示范页。
+UI Studio 本地候选已接通效果图库、购物车、三套方案、自由编辑、项目保存与参考包导出。运行此分支后，无 hash 首页显示 36 项图库，旧成员示范保留在 `#/examples/members`；使用方式见 [应用说明](showcase/app/README.md)，证据和待授权项见 [M08 本地验收](docs/records/ui-studio-v1-review.md)。本机桌面快捷方式仍指向 main，尚未替换为此候选。
 
 1. 阅读 [AGENTS.md](AGENTS.md) 和 [前端开发规范](prompts/frontend-development.md)。
 2. 根据页面类型选择 [风格预设](design-system/styles/README.md)，读取对应的设计规则和 Token。

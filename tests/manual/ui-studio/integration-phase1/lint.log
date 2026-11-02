@@ -1,0 +1,6 @@
+
+> personal-ui-showcase@0.1.0 lint
+> oxlint --deny-warnings src .storybook e2e vite.config.ts vitest.config.ts playwright.config.ts
+
+Found 0 warnings and 0 errors.
+Finished in 73ms on 127 files with 116 rules using 16 threads.

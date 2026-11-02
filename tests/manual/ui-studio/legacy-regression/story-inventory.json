@@ -1,0 +1,112 @@
+{
+    "sourceSha":  "71394c942e882801c882116f6e7ae930ded5ca0d",
+    "historicalInventory":  "tests/manual/showcase-v1/stories-final-check.json",
+    "builtIndex":  "showcase/app/storybook-static/index.json",
+    "expectedCount":  17,
+    "matchedCount":  17,
+    "entries":  [
+                    {
+                        "id":  "layout-app-shell--compact-navigation",
+                        "exists":  true,
+                        "importPath":  "./src/components/AppShell.stories.tsx",
+                        "type":  "story"
+                    },
+                    {
+                        "id":  "layout-app-shell--wide-navigation",
+                        "exists":  true,
+                        "importPath":  "./src/components/AppShell.stories.tsx",
+                        "type":  "story"
+                    },
+                    {
+                        "id":  "layout-content-panel--information-grouping",
+                        "exists":  true,
+                        "importPath":  "./src/components/ContentPanel.stories.tsx",
+                        "type":  "story"
+                    },
+                    {
+                        "id":  "members-edit-dialog--default",
+                        "exists":  true,
+                        "importPath":  "./src/features/members/EditMemberDialog.stories.tsx",
+                        "type":  "story"
+                    },
+                    {
+                        "id":  "members-edit-dialog--invalid-fields",
+                        "exists":  true,
+                        "importPath":  "./src/features/members/EditMemberDialog.stories.tsx",
+                        "type":  "story"
+                    },
+                    {
+                        "id":  "members-edit-dialog--keyboard-focus",
+                        "exists":  true,
+                        "importPath":  "./src/features/members/EditMemberDialog.stories.tsx",
+                        "type":  "story"
+                    },
+                    {
+                        "id":  "members-filters--combined-query",
+                        "exists":  true,
+                        "importPath":  "./src/features/members/MemberFilters.stories.tsx",
+                        "type":  "story"
+                    },
+                    {
+                        "id":  "members-filters--default",
+                        "exists":  true,
+                        "importPath":  "./src/features/members/MemberFilters.stories.tsx",
+                        "type":  "story"
+                    },
+                    {
+                        "id":  "members-page--default",
+                        "exists":  true,
+                        "importPath":  "./src/features/members/MembersPage.stories.tsx",
+                        "type":  "story"
+                    },
+                    {
+                        "id":  "members-page--empty",
+                        "exists":  true,
+                        "importPath":  "./src/features/members/MembersPage.stories.tsx",
+                        "type":  "story"
+                    },
+                    {
+                        "id":  "members-page--no-results",
+                        "exists":  true,
+                        "importPath":  "./src/features/members/MembersPage.stories.tsx",
+                        "type":  "story"
+                    },
+                    {
+                        "id":  "members-page--saved",
+                        "exists":  true,
+                        "importPath":  "./src/features/members/MembersPage.stories.tsx",
+                        "type":  "story"
+                    },
+                    {
+                        "id":  "members-table--default",
+                        "exists":  true,
+                        "importPath":  "./src/features/members/MemberTable.stories.tsx",
+                        "type":  "story"
+                    },
+                    {
+                        "id":  "members-table--empty",
+                        "exists":  true,
+                        "importPath":  "./src/features/members/MemberTable.stories.tsx",
+                        "type":  "story"
+                    },
+                    {
+                        "id":  "members-table--keyboard-focus",
+                        "exists":  true,
+                        "importPath":  "./src/features/members/MemberTable.stories.tsx",
+                        "type":  "story"
+                    },
+                    {
+                        "id":  "members-table--loading",
+                        "exists":  true,
+                        "importPath":  "./src/features/members/MemberTable.stories.tsx",
+                        "type":  "story"
+                    },
+                    {
+                        "id":  "基础-主题通路--default",
+                        "exists":  true,
+                        "importPath":  "./src/ThemePreview.stories.tsx",
+                        "type":  "story"
+                    }
+                ],
+    "scope":  "Built index presence only; no Story runtime or visual acceptance."
+}

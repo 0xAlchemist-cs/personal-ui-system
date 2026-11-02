@@ -33,6 +33,14 @@
 
 目录 [integration-phase1](../../tests/manual/ui-studio/integration-phase1/)。环境：Windows 10.0.26100、Node v22.23.4、Chrome 156.0.8078.74（channel chrome，专用临时持久 profile + 独立 origin）、zh-CN / Asia/Shanghai / DPR1、1440×900、系统字体栈。
 
+### 原始日志恢复（2026-11-02，Codex）
+
+本次在固定基线 `f5eb522b6dbc9f05bc5d32eda9a4d1375cf5040e` 上修复四份附件缺失。原 ZCode 命令从 `ui-studio-integration-zcode/showcase/app` 将日志重定向到 `../../../tests/manual/ui-studio/integration-phase1/`，实际落在 **Worktree 父目录** `personal-ui-systerm/tests/manual/ui-studio/integration-phase1/`，未进入原提交。四份真实原日志已从该位置逐字节复制至本报告附件目录，保留 UTF-8、原换行和 ANSI 控制序列；[恢复来源与原会话命令/输出](../../tests/manual/ui-studio/integration-phase1/log-recovery-provenance.json)记录绝对来源、文件大小、原修改时间和会话 part ID，路径仅用于追溯，不作为运行依赖。
+
+原只读会话 `sess_1b9392fe-0e1a-4ab0-94f0-5dc4bc29ed45` 的实际输出分别为 `typecheck exit=0`、`lint exit=0`、`build exit=0`、`storybook exit=0`；文件修改时间为北京时间 19:18:27～19:19:22，与原命令时间相符。Storybook 日志列出 `StudioWorkbenchHost.stories-DjZSdGEb.js` 产物并记录成功结束；应用构建保留 >500kB chunk 警告，Storybook 保留构建警告。本次没有重新安装依赖或重新运行四项检查；以下仍为原阶段 1 历史检查结果，不是新基线或 M08 候选的重新验证。
+
+原 [browser-results.json](../../tests/manual/ui-studio/integration-phase1/browser-results.json) 的 11 组 checks、11:17:09.603Z～11:17:36.070Z 旅程及截图/ZIP 保持原样。父目录中另存的失败浏览器产物未用于替换本报告的有效浏览器证据。
+
 | 检查 | 结果 |
 | --- | --- |
 | `npm ci`（一次安装） | 0；250 packages；`git status` 确认 package/lock 未改 |

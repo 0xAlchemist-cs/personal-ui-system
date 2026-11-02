@@ -1,0 +1,175 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Users\\Lenovo\\AppData\\Roaming\\npm\\node.exe",
+      "C:\\Users\\Lenovo\\orca\\workspaces\\personal-ui-systerm\\ui-studio-m08-codex\\showcase\\app\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "--config",
+      "../../tests/manual/ui-studio/final/m08.config.ts",
+      "--project",
+      "desktop",
+      "--grep",
+      "different-project"
+    ],
+    "configFile": "C:\\Users\\Lenovo\\orca\\workspaces\\personal-ui-systerm\\ui-studio-m08-codex\\tests\\manual\\ui-studio\\final\\m08.config.ts",
+    "rootDir": "C:/Users/Lenovo/orca/workspaces/personal-ui-systerm/ui-studio-m08-codex/showcase/app/e2e",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "node": "v22.23.4",
+      "platform": "win32",
+      "osRelease": "10.0.26100",
+      "purpose": "Behavior and layout smoke tests; screenshots are diagnostic, without pixel baselines.",
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/Lenovo/orca/workspaces/personal-ui-systerm/ui-studio-m08-codex/tests/manual/ui-studio/final/artifacts-switch-final",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "node": "v22.23.4",
+          "platform": "win32",
+          "osRelease": "10.0.26100",
+          "purpose": "Behavior and layout smoke tests; screenshots are diagnostic, without pixel baselines.",
+          "actualWorkers": 1
+        },
+        "id": "desktop",
+        "name": "desktop",
+        "testDir": "C:/Users/Lenovo/orca/workspaces/personal-ui-systerm/ui-studio-m08-codex/showcase/app/e2e",
+        "testIgnore": [
+          "**/navigation.spec.ts"
+        ],
+        "testMatch": [
+          "studio.spec.ts"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/Lenovo/orca/workspaces/personal-ui-systerm/ui-studio-m08-codex/tests/manual/ui-studio/final/artifacts-switch-final",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "node": "v22.23.4",
+          "platform": "win32",
+          "osRelease": "10.0.26100",
+          "purpose": "Behavior and layout smoke tests; screenshots are diagnostic, without pixel baselines.",
+          "actualWorkers": 1
+        },
+        "id": "tablet",
+        "name": "tablet",
+        "testDir": "C:/Users/Lenovo/orca/workspaces/personal-ui-systerm/ui-studio-m08-codex/showcase/app/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "studio.spec.ts"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/Lenovo/orca/workspaces/personal-ui-systerm/ui-studio-m08-codex/tests/manual/ui-studio/final/artifacts-switch-final",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "node": "v22.23.4",
+          "platform": "win32",
+          "osRelease": "10.0.26100",
+          "purpose": "Behavior and layout smoke tests; screenshots are diagnostic, without pixel baselines.",
+          "actualWorkers": 1
+        },
+        "id": "mobile",
+        "name": "mobile",
+        "testDir": "C:/Users/Lenovo/orca/workspaces/personal-ui-systerm/ui-studio-m08-codex/showcase/app/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "studio.spec.ts"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "C:\\Users\\Lenovo\\orca\\workspaces\\personal-ui-systerm\\ui-studio-m08-codex\\tests\\manual\\ui-studio\\final\\browser-switch-final.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "none",
+    "updateSourceMethod": "patch",
+    "version": "1.62.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "studio.spec.ts",
+      "file": "studio.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "different-project hash flush failure retains session; stale sidecar reconfirms cleanly",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3075,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-02T15:18:51.050Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "64bdea7002f9c9cea9f4-16b6e3ff43df4315d614",
+          "file": "studio.spec.ts",
+          "line": 193,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-02T15:18:50.015Z",
+    "duration": 4786.773,
+    "expected": 1,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

@@ -1,0 +1,555 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Users\\Lenovo\\AppData\\Roaming\\npm\\node.exe",
+      "C:\\Users\\Lenovo\\orca\\workspaces\\personal-ui-systerm\\ui-studio-m08-codex\\showcase\\app\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "--config",
+      "../../tests/manual/ui-studio/final/m08.config.ts"
+    ],
+    "configFile": "C:\\Users\\Lenovo\\orca\\workspaces\\personal-ui-systerm\\ui-studio-m08-codex\\tests\\manual\\ui-studio\\final\\m08.config.ts",
+    "rootDir": "C:/Users/Lenovo/orca/workspaces/personal-ui-systerm/ui-studio-m08-codex/showcase/app/e2e",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "node": "v22.23.4",
+      "platform": "win32",
+      "osRelease": "10.0.26100",
+      "purpose": "Behavior and layout smoke tests; screenshots are diagnostic, without pixel baselines.",
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/Lenovo/orca/workspaces/personal-ui-systerm/ui-studio-m08-codex/tests/manual/ui-studio/final/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "node": "v22.23.4",
+          "platform": "win32",
+          "osRelease": "10.0.26100",
+          "purpose": "Behavior and layout smoke tests; screenshots are diagnostic, without pixel baselines.",
+          "actualWorkers": 1
+        },
+        "id": "desktop",
+        "name": "desktop",
+        "testDir": "C:/Users/Lenovo/orca/workspaces/personal-ui-systerm/ui-studio-m08-codex/showcase/app/e2e",
+        "testIgnore": [
+          "**/navigation.spec.ts"
+        ],
+        "testMatch": [
+          "studio.spec.ts"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/Lenovo/orca/workspaces/personal-ui-systerm/ui-studio-m08-codex/tests/manual/ui-studio/final/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "node": "v22.23.4",
+          "platform": "win32",
+          "osRelease": "10.0.26100",
+          "purpose": "Behavior and layout smoke tests; screenshots are diagnostic, without pixel baselines.",
+          "actualWorkers": 1
+        },
+        "id": "tablet",
+        "name": "tablet",
+        "testDir": "C:/Users/Lenovo/orca/workspaces/personal-ui-systerm/ui-studio-m08-codex/showcase/app/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "studio.spec.ts"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/Lenovo/orca/workspaces/personal-ui-systerm/ui-studio-m08-codex/tests/manual/ui-studio/final/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "node": "v22.23.4",
+          "platform": "win32",
+          "osRelease": "10.0.26100",
+          "purpose": "Behavior and layout smoke tests; screenshots are diagnostic, without pixel baselines.",
+          "actualWorkers": 1
+        },
+        "id": "mobile",
+        "name": "mobile",
+        "testDir": "C:/Users/Lenovo/orca/workspaces/personal-ui-systerm/ui-studio-m08-codex/showcase/app/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "studio.spec.ts"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "C:\\Users\\Lenovo\\orca\\workspaces\\personal-ui-systerm\\ui-studio-m08-codex\\tests\\manual\\ui-studio\\final\\browser-results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "none",
+    "updateSourceMethod": "patch",
+    "version": "1.62.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "studio.spec.ts",
+      "file": "studio.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "default gallery, keyboard, favorites and isolated preview theme",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1772,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-02T15:06:35.948Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "64bdea7002f9c9cea9f4-43e7494134b8fbd2d5da",
+          "file": "studio.spec.ts",
+          "line": 39,
+          "column": 1
+        },
+        {
+          "title": "J1 homepage to candidate B, route history, real save failure, reopen and export",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "timedOut",
+                  "duration": 120846,
+                  "error": {
+                    "message": "\u001b[31mTest timeout of 120000ms exceeded.\u001b[39m",
+                    "stack": "\u001b[31mTest timeout of 120000ms exceeded.\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "message": "\u001b[31mTest timeout of 120000ms exceeded.\u001b[39m"
+                    },
+                    {
+                      "location": {
+                        "file": "C:\\Users\\Lenovo\\orca\\workspaces\\personal-ui-systerm\\ui-studio-m08-codex\\showcase\\app\\e2e\\studio.spec.ts",
+                        "column": 50,
+                        "line": 84
+                      },
+                      "message": "Error: locator.selectOption: Test timeout of 120000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByLabel('页面用途', { exact: true })\u001b[22m\n\n\n  82 |   for (const id of ['SidebarNavigation', 'SearchFilters', 'StatsOverview', 'DataTable', 'PaginationBar']) await add(page, id);\n  83 |   await page.getByLabel('新页面名称', { exact: true }).fill('成员管理');\n> 84 |   await page.getByLabel('页面用途', { exact: true }).selectOption('dashboard');\n     |                                                  ^\n  85 |   await page.getByRole('button', { name: '新建页面', exact: true }).click();\n  86 |   for (const checkbox of await page.locator('.sc-matrix input').all()) await checkbox.check();\n  87 |   await page.getByRole('button', { name: '确认分组并生成' }).click();\n    at C:\\Users\\Lenovo\\orca\\workspaces\\personal-ui-systerm\\ui-studio-m08-codex\\showcase\\app\\e2e\\studio.spec.ts:84:50"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-02T15:06:38.188Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\Lenovo\\orca\\workspaces\\personal-ui-systerm\\ui-studio-m08-codex\\tests\\manual\\ui-studio\\final\\artifacts\\studio-J1-homepage-to-cand-0ce67-e-failure-reopen-and-export-desktop\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\Lenovo\\orca\\workspaces\\personal-ui-systerm\\ui-studio-m08-codex\\tests\\manual\\ui-studio\\final\\artifacts\\studio-J1-homepage-to-cand-0ce67-e-failure-reopen-and-export-desktop\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\Lenovo\\orca\\workspaces\\personal-ui-systerm\\ui-studio-m08-codex\\tests\\manual\\ui-studio\\final\\artifacts\\studio-J1-homepage-to-cand-0ce67-e-failure-reopen-and-export-desktop\\trace.zip"
+                    }
+                  ]
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "64bdea7002f9c9cea9f4-1844f9d345d5c708b5bb",
+          "file": "studio.spec.ts",
+          "line": 78,
+          "column": 1
+        },
+        {
+          "title": "J2 routed free assembly, JSON import creates a new project, final export",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6033,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-02T15:08:40.847Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "64bdea7002f9c9cea9f4-68f9a45a013ddad0a09c",
+          "file": "studio.spec.ts",
+          "line": 152,
+          "column": 1
+        },
+        {
+          "title": "default gallery, keyboard, favorites and isolated preview theme",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "tablet",
+              "projectName": "tablet",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1836,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-02T15:08:48.534Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "64bdea7002f9c9cea9f4-7b001d3095859e98bc2d",
+          "file": "studio.spec.ts",
+          "line": 39,
+          "column": 1
+        },
+        {
+          "title": "J1 homepage to candidate B, route history, real save failure, reopen and export",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "skip",
+                  "description": "Editor gestures already verified in M05; this test adds desktop host routing.",
+                  "location": {
+                    "file": "C:\\Users\\Lenovo\\orca\\workspaces\\personal-ui-systerm\\ui-studio-m08-codex\\showcase\\app\\e2e\\studio.spec.ts",
+                    "line": 79,
+                    "column": 8
+                  }
+                }
+              ],
+              "expectedStatus": "skipped",
+              "projectId": "tablet",
+              "projectName": "tablet",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "skipped",
+                  "duration": 139,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-02T15:08:50.917Z",
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "Editor gestures already verified in M05; this test adds desktop host routing.",
+                      "location": {
+                        "file": "C:\\Users\\Lenovo\\orca\\workspaces\\personal-ui-systerm\\ui-studio-m08-codex\\showcase\\app\\e2e\\studio.spec.ts",
+                        "line": 79,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "skipped"
+            }
+          ],
+          "id": "64bdea7002f9c9cea9f4-d5bcadae8cd982add136",
+          "file": "studio.spec.ts",
+          "line": 78,
+          "column": 1
+        },
+        {
+          "title": "J2 routed free assembly, JSON import creates a new project, final export",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "skip",
+                  "description": "M05 owns the already accepted viewport gesture matrix.",
+                  "location": {
+                    "file": "C:\\Users\\Lenovo\\orca\\workspaces\\personal-ui-systerm\\ui-studio-m08-codex\\showcase\\app\\e2e\\studio.spec.ts",
+                    "line": 153,
+                    "column": 8
+                  }
+                }
+              ],
+              "expectedStatus": "skipped",
+              "projectId": "tablet",
+              "projectName": "tablet",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "skipped",
+                  "duration": 139,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-02T15:08:51.067Z",
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "M05 owns the already accepted viewport gesture matrix.",
+                      "location": {
+                        "file": "C:\\Users\\Lenovo\\orca\\workspaces\\personal-ui-systerm\\ui-studio-m08-codex\\showcase\\app\\e2e\\studio.spec.ts",
+                        "line": 153,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "skipped"
+            }
+          ],
+          "id": "64bdea7002f9c9cea9f4-6a7052323edf9da8020c",
+          "file": "studio.spec.ts",
+          "line": 152,
+          "column": 1
+        },
+        {
+          "title": "default gallery, keyboard, favorites and isolated preview theme",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "mobile",
+              "projectName": "mobile",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1811,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-02T15:08:52.280Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "64bdea7002f9c9cea9f4-d912ddb132cfdf95b5c7",
+          "file": "studio.spec.ts",
+          "line": 39,
+          "column": 1
+        },
+        {
+          "title": "J1 homepage to candidate B, route history, real save failure, reopen and export",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "skip",
+                  "description": "Editor gestures already verified in M05; this test adds desktop host routing.",
+                  "location": {
+                    "file": "C:\\Users\\Lenovo\\orca\\workspaces\\personal-ui-systerm\\ui-studio-m08-codex\\showcase\\app\\e2e\\studio.spec.ts",
+                    "line": 79,
+                    "column": 8
+                  }
+                }
+              ],
+              "expectedStatus": "skipped",
+              "projectId": "mobile",
+              "projectName": "mobile",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "skipped",
+                  "duration": 133,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-02T15:08:54.555Z",
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "Editor gestures already verified in M05; this test adds desktop host routing.",
+                      "location": {
+                        "file": "C:\\Users\\Lenovo\\orca\\workspaces\\personal-ui-systerm\\ui-studio-m08-codex\\showcase\\app\\e2e\\studio.spec.ts",
+                        "line": 79,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "skipped"
+            }
+          ],
+          "id": "64bdea7002f9c9cea9f4-3965b6540e96c2da7d53",
+          "file": "studio.spec.ts",
+          "line": 78,
+          "column": 1
+        },
+        {
+          "title": "J2 routed free assembly, JSON import creates a new project, final export",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "skip",
+                  "description": "M05 owns the already accepted viewport gesture matrix.",
+                  "location": {
+                    "file": "C:\\Users\\Lenovo\\orca\\workspaces\\personal-ui-systerm\\ui-studio-m08-codex\\showcase\\app\\e2e\\studio.spec.ts",
+                    "line": 153,
+                    "column": 8
+                  }
+                }
+              ],
+              "expectedStatus": "skipped",
+              "projectId": "mobile",
+              "projectName": "mobile",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "skipped",
+                  "duration": 134,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-02T15:08:54.702Z",
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "M05 owns the already accepted viewport gesture matrix.",
+                      "location": {
+                        "file": "C:\\Users\\Lenovo\\orca\\workspaces\\personal-ui-systerm\\ui-studio-m08-codex\\showcase\\app\\e2e\\studio.spec.ts",
+                        "line": 153,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "skipped"
+            }
+          ],
+          "id": "64bdea7002f9c9cea9f4-b08e38de7b5eeeaa2427",
+          "file": "studio.spec.ts",
+          "line": 152,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-02T15:06:34.919Z",
+    "duration": 140160.41,
+    "expected": 4,
+    "skipped": 4,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

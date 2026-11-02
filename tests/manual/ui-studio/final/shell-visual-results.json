@@ -1,0 +1,31 @@
+{
+  "source": "1c87a27b3192315121249273b5b709358cf843ee",
+  "origin": "http://127.0.0.1:5198/",
+  "method": "Dedicated Chrome profile; chrome.settingsPrivate set/getDefaultZoom; no CSS zoom or pageScale emulation.",
+  "checks": [
+    "Actual browser zoom 200%; gallery, keyboard favorites navigation, add-to-cart and save controls remain operable without document overflow.",
+    "1440×900: new shell/cart/favorites controls and keyboard navigation; reduced-motion cover transition 1e-05s.",
+    "768×1024: new shell/cart/favorites controls and keyboard navigation; reduced-motion cover transition 1e-05s.",
+    "375×812: new shell/cart/favorites controls and keyboard navigation; reduced-motion cover transition 1e-05s."
+  ],
+  "browser": "156.0.8078.74",
+  "before": {
+    "width": 1440,
+    "height": 900,
+    "dpr": 1,
+    "outerWidth": 1440,
+    "documentWidth": 1440,
+    "scale": 1,
+    "bodyZoom": "1"
+  },
+  "during": {
+    "width": 720,
+    "height": 450,
+    "dpr": 2,
+    "outerWidth": 1440,
+    "documentWidth": 720,
+    "scale": 1,
+    "bodyZoom": "1"
+  },
+  "passed": true
+}

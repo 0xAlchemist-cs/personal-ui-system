@@ -1,0 +1,222 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Users\\Lenovo\\AppData\\Roaming\\npm\\node.exe",
+      "C:\\Users\\Lenovo\\orca\\workspaces\\personal-ui-systerm\\ui-studio-m08-codex\\showcase\\app\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "--config",
+      "../../tests/manual/ui-studio/final/m08.config.ts",
+      "--project",
+      "desktop",
+      "--grep",
+      "J1"
+    ],
+    "configFile": "C:\\Users\\Lenovo\\orca\\workspaces\\personal-ui-systerm\\ui-studio-m08-codex\\tests\\manual\\ui-studio\\final\\m08.config.ts",
+    "rootDir": "C:/Users/Lenovo/orca/workspaces/personal-ui-systerm/ui-studio-m08-codex/showcase/app/e2e",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "node": "v22.23.4",
+      "platform": "win32",
+      "osRelease": "10.0.26100",
+      "purpose": "Behavior and layout smoke tests; screenshots are diagnostic, without pixel baselines.",
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/Lenovo/orca/workspaces/personal-ui-systerm/ui-studio-m08-codex/tests/manual/ui-studio/final/artifacts-j1-repaired",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "node": "v22.23.4",
+          "platform": "win32",
+          "osRelease": "10.0.26100",
+          "purpose": "Behavior and layout smoke tests; screenshots are diagnostic, without pixel baselines.",
+          "actualWorkers": 1
+        },
+        "id": "desktop",
+        "name": "desktop",
+        "testDir": "C:/Users/Lenovo/orca/workspaces/personal-ui-systerm/ui-studio-m08-codex/showcase/app/e2e",
+        "testIgnore": [
+          "**/navigation.spec.ts"
+        ],
+        "testMatch": [
+          "studio.spec.ts"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/Lenovo/orca/workspaces/personal-ui-systerm/ui-studio-m08-codex/tests/manual/ui-studio/final/artifacts-j1-repaired",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "node": "v22.23.4",
+          "platform": "win32",
+          "osRelease": "10.0.26100",
+          "purpose": "Behavior and layout smoke tests; screenshots are diagnostic, without pixel baselines.",
+          "actualWorkers": 1
+        },
+        "id": "tablet",
+        "name": "tablet",
+        "testDir": "C:/Users/Lenovo/orca/workspaces/personal-ui-systerm/ui-studio-m08-codex/showcase/app/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "studio.spec.ts"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/Lenovo/orca/workspaces/personal-ui-systerm/ui-studio-m08-codex/tests/manual/ui-studio/final/artifacts-j1-repaired",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "node": "v22.23.4",
+          "platform": "win32",
+          "osRelease": "10.0.26100",
+          "purpose": "Behavior and layout smoke tests; screenshots are diagnostic, without pixel baselines.",
+          "actualWorkers": 1
+        },
+        "id": "mobile",
+        "name": "mobile",
+        "testDir": "C:/Users/Lenovo/orca/workspaces/personal-ui-systerm/ui-studio-m08-codex/showcase/app/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "studio.spec.ts"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "C:\\Users\\Lenovo\\orca\\workspaces\\personal-ui-systerm\\ui-studio-m08-codex\\tests\\manual\\ui-studio\\final\\browser-j1-repaired.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "none",
+    "updateSourceMethod": "patch",
+    "version": "1.62.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "studio.spec.ts",
+      "file": "studio.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "J1 homepage to candidate B, route history, real save failure, reopen and export",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 6529,
+                  "error": {
+                    "message": "Error: M08 injected disk failure",
+                    "stack": "Error: M08 injected disk failure\n    at IDBObjectStore.put (eval at evaluate (:311:30), <anonymous>:7:86)\n    at i.onsuccess (http://127.0.0.1:5198/assets/index-B0mHPSUc.js:367:14304)",
+                    "location": {
+                      "file": "eval at evaluate (:311:30), <anonymous>",
+                      "column": 86,
+                      "line": 7
+                    }
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "eval at evaluate (:311:30), <anonymous>",
+                        "column": 86,
+                        "line": 7
+                      },
+                      "message": "Error: M08 injected disk failure\n    at IDBObjectStore.put (eval at evaluate (:311:30), <anonymous>:7:86)\n    at i.onsuccess (http://127.0.0.1:5198/assets/index-B0mHPSUc.js:367:14304)"
+                    },
+                    {
+                      "location": {
+                        "file": "C:\\Users\\Lenovo\\orca\\workspaces\\personal-ui-systerm\\ui-studio-m08-codex\\showcase\\app\\e2e\\studio.spec.ts",
+                        "column": 58,
+                        "line": 121
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.sa-status[role=\"alert\"]')\nExpected substring: \u001b[32m\"M08 injected disk failure\"\u001b[39m\nReceived string:    \u001b[31m\"页面切换未完成：Uncaught exception in event handler.。当前项目已保留，可重试或下载 JSON。\"\u001b[39m\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('.sa-status[role=\"alert\"]')\u001b[22m\n\u001b[2m    5 × locator resolved to <p role=\"alert\" class=\"sa-status\">页面切换未完成：Uncaught exception in event handler.。当前项目…</p>\u001b[22m\n\u001b[2m      - unexpected value \"页面切换未完成：Uncaught exception in event handler.。当前项目已保留，可重试或下载 JSON。\"\u001b[22m\n\u001b[2m  - Test ended.\u001b[22m\n\n\n  119 |   const historyLength = await page.evaluate(() => history.length);\n  120 |   await page.getByRole('link', { name: '我的项目', exact: true }).click();\n> 121 |   await expect(page.locator('.sa-status[role=\"alert\"]')).toContainText('M08 injected disk failure');\n      |                                                          ^\n  122 |   expect(page.url()).toBe(editUrl);\n  123 |   expect(await page.evaluate(() => history.length)).toBe(historyLength);\n  124 |   await expect(page.getByTestId('se-redo')).toBeEnabled();\n    at C:\\Users\\Lenovo\\orca\\workspaces\\personal-ui-systerm\\ui-studio-m08-codex\\showcase\\app\\e2e\\studio.spec.ts:121:58"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-02T15:09:30.598Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\Lenovo\\orca\\workspaces\\personal-ui-systerm\\ui-studio-m08-codex\\tests\\manual\\ui-studio\\final\\artifacts-j1-repaired\\studio-J1-homepage-to-cand-0ce67-e-failure-reopen-and-export-desktop\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\Lenovo\\orca\\workspaces\\personal-ui-systerm\\ui-studio-m08-codex\\tests\\manual\\ui-studio\\final\\artifacts-j1-repaired\\studio-J1-homepage-to-cand-0ce67-e-failure-reopen-and-export-desktop\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\Lenovo\\orca\\workspaces\\personal-ui-systerm\\ui-studio-m08-codex\\tests\\manual\\ui-studio\\final\\artifacts-j1-repaired\\studio-J1-homepage-to-cand-0ce67-e-failure-reopen-and-export-desktop\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "eval at evaluate (:311:30), <anonymous>",
+                    "column": 86,
+                    "line": 7
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "64bdea7002f9c9cea9f4-1844f9d345d5c708b5bb",
+          "file": "studio.spec.ts",
+          "line": 78,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-02T15:09:29.613Z",
+    "duration": 8701.696,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

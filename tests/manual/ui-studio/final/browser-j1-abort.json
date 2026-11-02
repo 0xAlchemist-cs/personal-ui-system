@@ -1,0 +1,207 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Users\\Lenovo\\AppData\\Roaming\\npm\\node.exe",
+      "C:\\Users\\Lenovo\\orca\\workspaces\\personal-ui-systerm\\ui-studio-m08-codex\\showcase\\app\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "--config",
+      "../../tests/manual/ui-studio/final/m08.config.ts",
+      "--project",
+      "desktop",
+      "--grep",
+      "J1"
+    ],
+    "configFile": "C:\\Users\\Lenovo\\orca\\workspaces\\personal-ui-systerm\\ui-studio-m08-codex\\tests\\manual\\ui-studio\\final\\m08.config.ts",
+    "rootDir": "C:/Users/Lenovo/orca/workspaces/personal-ui-systerm/ui-studio-m08-codex/showcase/app/e2e",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "node": "v22.23.4",
+      "platform": "win32",
+      "osRelease": "10.0.26100",
+      "purpose": "Behavior and layout smoke tests; screenshots are diagnostic, without pixel baselines.",
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/Lenovo/orca/workspaces/personal-ui-systerm/ui-studio-m08-codex/tests/manual/ui-studio/final/artifacts-j1-abort",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "node": "v22.23.4",
+          "platform": "win32",
+          "osRelease": "10.0.26100",
+          "purpose": "Behavior and layout smoke tests; screenshots are diagnostic, without pixel baselines.",
+          "actualWorkers": 1
+        },
+        "id": "desktop",
+        "name": "desktop",
+        "testDir": "C:/Users/Lenovo/orca/workspaces/personal-ui-systerm/ui-studio-m08-codex/showcase/app/e2e",
+        "testIgnore": [
+          "**/navigation.spec.ts"
+        ],
+        "testMatch": [
+          "studio.spec.ts"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/Lenovo/orca/workspaces/personal-ui-systerm/ui-studio-m08-codex/tests/manual/ui-studio/final/artifacts-j1-abort",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "node": "v22.23.4",
+          "platform": "win32",
+          "osRelease": "10.0.26100",
+          "purpose": "Behavior and layout smoke tests; screenshots are diagnostic, without pixel baselines.",
+          "actualWorkers": 1
+        },
+        "id": "tablet",
+        "name": "tablet",
+        "testDir": "C:/Users/Lenovo/orca/workspaces/personal-ui-systerm/ui-studio-m08-codex/showcase/app/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "studio.spec.ts"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/Lenovo/orca/workspaces/personal-ui-systerm/ui-studio-m08-codex/tests/manual/ui-studio/final/artifacts-j1-abort",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "node": "v22.23.4",
+          "platform": "win32",
+          "osRelease": "10.0.26100",
+          "purpose": "Behavior and layout smoke tests; screenshots are diagnostic, without pixel baselines.",
+          "actualWorkers": 1
+        },
+        "id": "mobile",
+        "name": "mobile",
+        "testDir": "C:/Users/Lenovo/orca/workspaces/personal-ui-systerm/ui-studio-m08-codex/showcase/app/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "studio.spec.ts"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "C:\\Users\\Lenovo\\orca\\workspaces\\personal-ui-systerm\\ui-studio-m08-codex\\tests\\manual\\ui-studio\\final\\browser-j1-abort.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "none",
+    "updateSourceMethod": "patch",
+    "version": "1.62.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "studio.spec.ts",
+      "file": "studio.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "J1 homepage to candidate B, route history, real save failure, reopen and export",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "desktop",
+              "projectName": "desktop",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "timedOut",
+                  "duration": 120822,
+                  "error": {
+                    "message": "\u001b[31mTest timeout of 120000ms exceeded.\u001b[39m",
+                    "stack": "\u001b[31mTest timeout of 120000ms exceeded.\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "message": "\u001b[31mTest timeout of 120000ms exceeded.\u001b[39m"
+                    },
+                    {
+                      "location": {
+                        "file": "C:\\Users\\Lenovo\\orca\\workspaces\\personal-ui-systerm\\ui-studio-m08-codex\\showcase\\app\\e2e\\studio.spec.ts",
+                        "column": 86,
+                        "line": 137
+                      },
+                      "message": "Error: locator.click: Test timeout of 120000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('dialog').getByRole('button', { name: 'Close', exact: true })\u001b[22m\n\n\n  135 |   const exported = await bundle(page, 'j1-final.zip');\n  136 |   expect(exported.workingDoc).toEqual(edited.workingDoc);\n> 137 |   await page.getByRole('dialog').locator('.ant-modal-close').click();\n      |                                                                      ^\n  138 |   await page.getByRole('button', { name: '保存并返回项目库' }).click();\n  139 |   await expect(page).toHaveURL(/#\\/projects$/);\n  140 |   await page.locator('.sl-projects').getByRole('button', { name: '打开', exact: true }).click();\n    at C:\\Users\\Lenovo\\orca\\workspaces\\personal-ui-systerm\\ui-studio-m08-codex\\showcase\\app\\e2e\\studio.spec.ts:137:86"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-02T15:11:03.831Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\Lenovo\\orca\\workspaces\\personal-ui-systerm\\ui-studio-m08-codex\\tests\\manual\\ui-studio\\final\\artifacts-j1-abort\\studio-J1-homepage-to-cand-0ce67-e-failure-reopen-and-export-desktop\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\Lenovo\\orca\\workspaces\\personal-ui-systerm\\ui-studio-m08-codex\\tests\\manual\\ui-studio\\final\\artifacts-j1-abort\\studio-J1-homepage-to-cand-0ce67-e-failure-reopen-and-export-desktop\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\Lenovo\\orca\\workspaces\\personal-ui-systerm\\ui-studio-m08-codex\\tests\\manual\\ui-studio\\final\\artifacts-j1-abort\\studio-J1-homepage-to-cand-0ce67-e-failure-reopen-and-export-desktop\\trace.zip"
+                    }
+                  ]
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "64bdea7002f9c9cea9f4-1844f9d345d5c708b5bb",
+          "file": "studio.spec.ts",
+          "line": 78,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-02T15:11:02.774Z",
+    "duration": 123175.171,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

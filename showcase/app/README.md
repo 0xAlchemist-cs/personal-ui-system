@@ -1,6 +1,20 @@
-# Showcase：成员管理示范页
+# UI Studio 与成员管理示范
 
-当前交付到 [Phase 02 任务 5](../../docs/superpowers/plans/2026-10-23-showcase-v1.md)。应用首页为成员管理示范页，支持本地组合筛选、创建时间排序、分页与姓名/邮箱编辑；React 应用与 17 个 Story 共用 `ShowcaseThemeProvider`。真实页面、状态、键盘、响应式与缩放验收见 [T5 正式验收](../../tests/manual/showcase-v1/review.md)。
+运行当前分支，无 hash 首页先展示 **36 项效果图库**。打开组件详情加入购物车，确认页面归属后比较结构方案；可选择候选编辑，也可从空容器自由拼装。项目保存在当前浏览器，项目 JSON 可独立备份，参考包包含同一冻结版本的提示词、项目与 PNG。首次进入编辑才加载编辑器。
+
+| 地址 | 用途 |
+| --- | --- |
+| `/`、`#/gallery` | 图库与搜索 |
+| `#/projects` | 本机项目、新建与 JSON 导入 |
+| `#/favorites` | 独立组件收藏 |
+| `#/project/<id>/cart` | 购物车与分组 |
+| `#/project/<id>/compare` | 方案比较 |
+| `#/project/<id>/edit` | 工作稿编辑 |
+| `#/examples/members` | 原成员示范页 |
+
+同一项目切换步骤保留撤销历史；离开或换项目先完成真实保存。写入失败会留在原项目，可重试或下载 JSON；需要重新确认的旧会话会先进入分组。窄屏可浏览图库与预览，主编辑手势建议在 ≥1024px 桌面使用。候选验证见 [M08 报告](../../docs/records/ui-studio-v1-review.md)。
+
+旧成员示范仍支持组合筛选、排序、分页与姓名/邮箱编辑；原 17 个 Story 及 `ShowcaseThemeProvider` 通路保留。历史正式验收见 [T5](../../tests/manual/showcase-v1/review.md)。
 
 后续 [A2 浏览器冒烟](../../docs/records/2026-10-24-p04-a2-browser-smoke.md) 已补充三视口 11 项可重复检查和 CI，实际修复 768px 编辑按钮聚焦后仍被裁切的问题；本轮没有扩大风格成熟度或重做 T5 全部人工验收。
 
@@ -25,7 +39,7 @@
 
 Windows 可双击桌面的 **UI system** 快捷方式启动工作台。它会打开浏览器，重复点击复用已启动的页面；首次缺少依赖时自动执行安装。启动窗口最小化运行，关闭该 PowerShell 窗口可停止服务；关闭浏览器标签不会停止服务。
 
-换电脑或移动仓库后，在仓库根目录运行 `powershell.exe -NoProfile -ExecutionPolicy Bypass -File tools/create-ui-system-shortcut.ps1` 重新创建快捷方式。快捷方式仅保存在本机桌面，项目中的启动脚本使用相对位置定位应用。入口固定为 `http://127.0.0.1:5173/`，端口冲突会提示，不自动切换地址。此快捷方式启动成员管理页；Storybook 按下文命令单独启动。
+换电脑或移动仓库后，在仓库根目录运行 `powershell.exe -NoProfile -ExecutionPolicy Bypass -File tools/create-ui-system-shortcut.ps1` 重新创建快捷方式。快捷方式仅保存在本机桌面，项目中的启动脚本使用相对位置定位应用。入口固定为 `http://127.0.0.1:5173/`，端口冲突会提示，不自动切换地址。**当前已有桌面图标仍指向 main 的旧成员页**；本候选未部署到该入口，也未改图标或启动脚本。候选独立生产预览为 `http://127.0.0.1:5198/`，Storybook 按下文命令单独启动。
 
 在仓库根目录运行：
 

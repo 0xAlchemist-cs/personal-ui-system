@@ -1,0 +1,171 @@
+
+[90m┌[39m  Building storybook v10.6.3
+[90m│[39m
+[32m◇[39m  Cleaning outputDir: [36mstorybook-static[39m
+[90m│[39m
+[32m◇[39m  Loading presets
+[90m│[39m
+[32m◇[39m  Building manager..
+[90m│[39m
+[34m●[39m  Building open services..
+[90m│[39m
+[34m●[39m  Building preview..
+[90m│[39m  [43mVite[49m [36mvite v8.3.5 [32mbuilding client environment for production...[36m[39m
+transforming...
+✓ 1609 modules transformed.
+rendering chunks...
+computing gzip size...
+[90m│[39m  [43mVite[49m storybook-static/iframe.html
+[90m│[39m  19.68 kB │ gzip:   5.48 kB
+[90m│[39m  storybook-static/assets/transitions-B1-cTIOq.css
+[90m│[39m  1.10 kB │ gzip:   0.54 kB
+[90m│[39m  storybook-static/assets/ProjectSaveBoundary-KFXKcezI.css
+[90m│[39m  1.51 kB │ gzip:   0.62 kB
+[90m│[39m  storybook-static/assets/DocTree-BWp0QiFu.css
+[90m│[39m  1.77 kB │ gzip:   0.64 kB
+[90m│[39m  storybook-static/assets/members-Bm9Fc8X0.css
+[90m│[39m  2.32 kB │ gzip:   0.70 kB
+[90m│[39m  storybook-static/assets/iframe-CIJNbdjr.css
+[90m│[39m  5.64 kB │ gzip:   1.38 kB
+[90m│[39m  storybook-static/assets/gallery-CTHjSOTo.css
+[90m│[39m  9.45 kB │ gzip:   2.32 kB
+[90m│[39m  storybook-static/assets/StudioSelectionWorkbench-5kvYu1_o.css
+[90m│[39m  17.60 kB │ gzip:   3.65 kB
+[90m│[39m  storybook-static/assets/iframe-BapdJWa9.js
+[90m│[39m  0.04 kB │ gzip:   0.06 kB
+[90m│[39m  storybook-static/assets/members-DNfXmOsg.js
+[90m│[39m  0.09 kB │ gzip:   0.11 kB
+[90m│[39m  storybook-static/assets/button-BIFFnWj-.js
+[90m│[39m  0.18 kB │ gzip:   0.16 kB
+[90m│[39m  storybook-static/assets/jsx-runtime-MKhVqBIO.js
+[90m│[39m  0.43 kB │ gzip:   0.30 kB
+[90m│[39m  storybook-static/assets/dialog-focus-BUtdd-ap.js
+[90m│[39m  0.60 kB │ gzip:   0.42 kB
+[90m│[39m  storybook-static/assets/react-18-B5kvrStd.js
+[90m│[39m  0.86 kB │ gzip:   0.50 kB
+[90m│[39m  storybook-static/assets/ContentPanel-COxcv8xS.js
+[90m│[39m  0.94 kB │ gzip:   0.45 kB
+[90m│[39m  storybook-static/assets/PurePanel-Cmf1RYC4.js
+[90m│[39m  1.14 kB │ gzip:   0.69 kB
+[90m│[39m  storybook-static/assets/rolldown-runtime-sJBDdmOt.js
+[90m│[39m  1.20 kB │ gzip:   0.67 kB
+[90m│[39m  storybook-static/assets/fixtures-B4zpapde.js
+[90m│[39m  1.22 kB │ gzip:   0.72 kB
+[90m│[39m  storybook-static/assets/useClosable-D_IvOiav.js
+[90m│[39m  1.30 kB │ gzip:   0.69 kB
+[90m│[39m  storybook-static/assets/CandidateComparison.stories-By8rQ8LC.js
+[90m│[39m  1.34 kB │ gzip:   0.73 kB
+[90m│[39m  storybook-static/assets/StudioWorkbenchHost.stories-DjZSdGEb.js
+[90m│[39m  1.58 kB │ gzip:   0.89 kB
+[90m│[39m  storybook-static/assets/preload-helper-2GovK0wV.js
+[90m│[39m  1.64 kB │ gzip:   0.87 kB
+[90m│[39m  storybook-static/assets/Gallery.stories-BerO0kiC.js
+[90m│[39m  1.94 kB │ gzip:   1.03 kB
+[90m│[39m  storybook-static/assets/StoryFrame-CEnZWDCC.js
+[90m│[39m  1.98 kB │ gzip:   0.98 kB
+[90m│[39m  storybook-static/assets/Cart.stories-C1TNXOsn.js
+[90m│[39m  2.01 kB │ gzip:   1.09 kB
+[90m│[39m  storybook-static/assets/MemberFilters-DND2DGlN.js
+[90m│[39m  2.03 kB │ gzip:   0.88 kB
+[90m│[39m  storybook-static/assets/ContentPanel.stories-C7l2hkue.js
+[90m│[39m  2.05 kB │ gzip:   1.25 kB
+[90m│[39m  storybook-static/assets/AppShell.stories-BW13fiKu.js
+[90m│[39m  2.15 kB │ gzip:   1.38 kB
+[90m│[39m  storybook-static/assets/motion-CVgp51ch.js
+[90m│[39m  2.16 kB │ gzip:   1.07 kB
+[90m│[39m  storybook-static/assets/MemberTable.stories-M3MDtS7q.js
+[90m│[39m  2.84 kB │ gzip:   1.65 kB
+[90m│[39m  storybook-static/assets/ProjectLibrary.stories-Dipxb2Ki.js
+[90m│[39m  2.86 kB │ gzip:   1.50 kB
+[90m│[39m  storybook-static/assets/MemberFilters.stories-7g2ZlXhc.js
+[90m│[39m  2.95 kB │ gzip:   1.45 kB
+[90m│[39m  storybook-static/assets/zoom-DUSn20Uh.js
+[90m│[39m  2.97 kB │ gzip:   0.79 kB
+[90m│[39m  storybook-static/assets/ThemePreview.stories-Bp7DMtzD.js
+[90m│[39m  3.14 kB │ gzip:   1.46 kB
+[90m│[39m  storybook-static/assets/ExportDialog.stories-BptUHE_g.js
+[90m│[39m  3.49 kB │ gzip:   1.64 kB
+[90m│[39m  storybook-static/assets/EditMemberDialog.stories-DH8xOEO_.js
+[90m│[39m  3.95 kB │ gzip:   1.77 kB
+[90m│[39m  storybook-static/assets/StudioEditor.stories-CXdSQkVb.js
+[90m│[39m  4.12 kB │ gzip:   1.67 kB
+[90m│[39m  storybook-static/assets/zh_CN-cDFFUPvE.js
+[90m│[39m  5.11 kB │ gzip:   2.24 kB
+[90m│[39m  storybook-static/assets/DocTree.stories-BDB0UKcP.js
+[90m│[39m  5.53 kB │ gzip:   1.88 kB
+[90m│[39m  storybook-static/assets/resolve-tokens-CEFgdX_v.js
+[90m│[39m  6.94 kB │ gzip:   2.48 kB
+[90m│[39m  storybook-static/assets/MembersPage.stories-CG1AfZ6d.js
+[90m│[39m  9.49 kB │ gzip:   3.16 kB
+[90m│[39m  storybook-static/assets/context-4u7RR5b8.js
+[90m│[39m  11.32 kB │ gzip:   4.06 kB
+[90m│[39m  storybook-static/assets/working-doc-CU2SAkAb.js
+[90m│[39m  13.44 kB │ gzip:   5.35 kB
+[90m│[39m  storybook-static/assets/GalleryPage-knpbzXfl.js
+[90m│[39m  15.92 kB │ gzip:   4.30 kB
+[90m│[39m  storybook-static/assets/DocTree-DEHCNo1B.js
+[90m│[39m  16.67 kB │ gzip:   3.97 kB
+[90m│[39m  storybook-static/assets/input-CXa-tOEq.js
+[90m│[39m  17.03 kB │ gzip:   7.18 kB
+[90m│[39m  storybook-static/assets/AppShell-lZYC2_Id.js
+[90m│[39m  18.78 kB │ gzip:   7.26 kB
+[90m│[39m  storybook-static/assets/mock-members-CgA0nXhV.js
+[90m│[39m  27.28 kB │ gzip:   9.48 kB
+[90m│[39m  storybook-static/vite-inject-mocker-entry.js
+[90m│[39m  27.75 kB │ gzip:   9.66 kB
+[90m│[39m  storybook-static/assets/EditMemberDialog-CE7Ki8mt.js
+[90m│[39m  31.52 kB │ gzip:  12.37 kB
+[90m│[39m  storybook-static/assets/useModal-Di2G1LPa.js
+[90m│[39m  32.54 kB │ gzip:  11.20 kB
+[90m│[39m  storybook-static/assets/space-CbPnHh73.js
+[90m│[39m  39.07 kB │ gzip:  12.12 kB
+[90m│[39m  storybook-static/assets/member-query-D_APCbO_.js
+[90m│[39m  88.39 kB │ gzip:  30.23 kB
+[90m│[39m  storybook-static/assets/transitions-YK6Pn2aX.js
+[90m│[39m  120.50 kB │ gzip:  33.16 kB
+[90m│[39m  storybook-static/assets/ProjectSaveBoundary-DlnXVZS2.js
+[90m│[39m  132.64 kB │ gzip:  10.49 kB
+[90m│[39m  storybook-static/assets/ContextIsolator-BetXCDaR.js
+[90m│[39m  217.77 kB │ gzip:  77.63 kB
+[90m│[39m  storybook-static/assets/client-DNntq5Ov.js
+[90m│[39m  218.38 kB │ gzip:  68.12 kB
+[90m│[39m  storybook-static/assets/gallery-DyAgTzqr.js
+[90m│[39m  263.49 kB │ gzip:  85.16 kB
+[90m│[39m  storybook-static/assets/MemberTable-DRSMoxC0.js
+[90m│[39m  278.37 kB │ gzip:  87.10 kB
+[90m│[39m  storybook-static/assets/StudioSelectionWorkbench-C9TRgeZ4.js
+[90m│[39m  396.58 kB │ gzip:  35.65 kB
+[90m│[39m  storybook-static/assets/iframe-DVKgT3H2.js
+[90m│[39m  1,153.96 kB │ gzip: 329.85 kB
+
+[90m│[39m
+[33m▲[39m  [43mVite[49m [33m[plugin builtin:vite-reporter]
+[90m│[39m  (!) Some chunks are larger than 500 kB after minification. Consider:
+[90m│[39m  - Using dynamic import() to code-split the application
+[90m│[39m  - Use build.rolldownOptions.output.codeSplitting to improve chunking:
+[90m│[39m  ]8;;https://rolldown.rs/reference/OutputOptions.codeSplittinghttps://rolldown.rs/reference/OutputOptions.codeSplitting]8;;
+[90m│[39m  - Adjust chunk size limit for this warning via
+[90m│[39m  build.chunkSizeWarningLimit.[39m
+[90m│[39m  [43mVite[49m [32m✓ built in 8.12s[39m
+[90m│[39m
+[33m▲[39m  [43mVite[49m [33m[33m[PLUGIN_TIMINGS] [0mJavaScript callbacks ran for 7.2s of this 8.1s
+[90m│[39m  build (89%).
+[90m│[39m  The slowest callbacks, timed inside each callback (the wait before a
+[90m│[39m  callback starts is excluded, the time it awaits is included):
+[90m│[39m  - plugin storybook:react-docgen-plugin transform (67%, 5.4s, 1609
+[90m│[39m  calls)
+[90m│[39m  Additional callback time came from the callbacks below and from
+[90m│[39m  callbacks under 1s.
+[90m│[39m  1 callback is listed without a time. Its calls overlapped, so the time
+[90m│[39m  inside one call includes work from other calls. To find its cost,
+[90m│[39m  profile the build with `node --cpu-prof`:
+[90m│[39m  - plugin vite:css transform (12 calls)
+[90m│[39m  See ]8;;https://rolldown.rs/reference/InputOptions.checks#bundlertimingshttps://rolldown.rs/reference/InputOptions.checks#bundlertimings]8;;
+[90m│[39m  for more details.
+[90m│[39m  [39m
+[90m│[39m
+[32m◇[39m  Output directory:
+[90m│[39m  C:/Users/Lenovo/orca/workspaces/personal-ui-systerm/ui-studio-integration-zcode/showcase/app/storybook-static
+[90m│[39m
+[90m└[39m  Storybook build completed successfully
+
