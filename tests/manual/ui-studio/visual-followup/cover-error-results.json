@@ -1,0 +1,8 @@
+{
+  "product": "4a693197ce03c96e01a64e989df7fd9dd00d6f59",
+  "checks": [
+    "Pending cover reserves 72×64; failed cover retains dimensions and visible error; actual Hero stack detail and trigger focus remain available, no horizontal overflow."
+  ],
+  "errors": [],
+  "passed": true
+}

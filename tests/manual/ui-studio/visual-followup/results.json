@@ -1,0 +1,20 @@
+{
+  "product": "4a693197ce03c96e01a64e989df7fd9dd00d6f59",
+  "origin": "http://127.0.0.1:5198/",
+  "browser": "151.0.7922.34",
+  "checks": [
+    "375×812: complete first cover fits above fold, 36 entries and readable filters; no horizontal overflow.",
+    "Search, level, scene and clear operate directly; keyboard order search → level → scene → clear remains unchanged.",
+    "Cart has 3 distinct instance IDs and matching component covers at 72px; disabled/stack variant labels remain actual instance values, cover is explicitly default/Minimal SaaS reference.",
+    "Detail renders modified instance props (disabled button text); Escape restores trigger focus; copy gets a unique instance key and selected state, remove restores original three IDs."
+  ],
+  "errors": [],
+  "firstCover": {
+    "x": 16,
+    "y": 478.125,
+    "width": 343,
+    "height": 214.375
+  },
+  "passed": false,
+  "failure": "TimeoutError: locator.scrollIntoViewIfNeeded: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.sc-items li').filter({ hasText: 'Hero · stack' })\u001b[22m\n"
+}
