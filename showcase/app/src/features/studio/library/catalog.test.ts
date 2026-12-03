@@ -40,9 +40,7 @@ describe('library metadata and specific prompts', () => {
     const prompts = CATALOG.map(entry => {
       const facts = legacyPromptFacts(entry);
       expect(facts.parameters.map(p => p.name)).toEqual(entry.fields.map(f => f.key));
-      expect(facts.source.commit).toBe(['SiteHeader', 'ArticleList'].includes(entry.id)
-        ? '863aa43eb8f3bb64fabf80440014af02c69e3c09'
-        : '9e09f38bd1006a5a8b66a78986db08b40545f54c');
+      expect(facts.source.commit).toBe('7d3997447e56de3a1e495fe8efe55bbe8a65f855');
       expect(facts.source.repository).toContain('0xAlchemist-cs/personal-ui-system');
       const prompt = buildComponentPrompt(facts);
       for (const field of entry.fields) expect(prompt).toContain(field.optional ? '省略：使用默认行为' : JSON.stringify(entry.defaults[field.key]));

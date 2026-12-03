@@ -46,13 +46,13 @@ const notes: Record<string, string> = {
   Tooltip: '悬浮和键盘聚焦都能显示 description；不能只支持鼠标。',
   Skeleton: '切换加载/完成状态；通过 PreviewRuntime 的 active/reducedMotion 控制闪动。',
   Progress: '自动每 500ms 增加 5，手动增加 10，上限 100；离屏/隐藏暂停，reduce 时仅手动推进。',
-  SiteHeader: '历史来源快照只有演示栏目；当前交付的工作稿可以用现有文档页面 ID 配置两个预览目标。移动菜单可展开收起；缺失目标标为不可用。目标站点需自行绑定实际路由。',
+  SiteHeader: '固定来源包含可编辑站点导航。使用工作稿中现有的文档页面 ID 配置两个预览目标；移动菜单可展开收起，缺失目标标为不可用。目标站点需自行绑定实际路由。',
   SiteFooter: '说明按钮显示本地内容；没有远程页脚链接请求。',
   Hero: '三项手动轮播；composition 为 stack/split/media-text，后者交换媒体与文字顺序；没有自动播放。',
   FeatureGrid: '三条固定功能内容，columns 整数 1–3；手机改为单列，静态展示。',
   PricingSection: '固定示例方案；选择只产生本地反馈，不创建订单或支付。',
   FaqSection: '用 Collapse 展开/收起固定问答，保留键盘可操作性。',
-  ArticleList: '三条文章；选择显示摘要，不连接 CMS 或文章路由。历史来源快照只含示例内容；若要复用当前可编辑的标题与摘要字段，请取本次交付中的 renderer 和 catalog。',
+  ArticleList: '三条文章，标题与摘要可配置；选择显示摘要，不连接 CMS 或文章路由。保留来源 renderer 和 catalog 中的字段默认值。',
   ArticleDetail: 'body 作为普通段落文字，不是 Markdown/HTML 解析器。',
   AuthorProfile: '文字头像与简介静态展示，无外部头像资源。',
   NewsletterForm: '邮箱必填并校验格式；仅本地确认，不发送邮件。',
@@ -76,9 +76,7 @@ export function legacyPromptFacts(entry: CatalogEntry, values: Record<string, Js
   if (member) files.push(root + 'gallery/components/MemberDemos.tsx', ...['MemberFilters.tsx', 'MemberTable.tsx', 'EditMemberDialog.tsx', 'member-query.ts', 'mock-members.ts', 'types.ts'].map(f => 'showcase/app/src/features/members/' + f), 'showcase/app/src/components/dialog-focus.ts');
   if (entry.id === 'StatsOverview') files.push('showcase/app/src/features/members/mock-members.ts');
   if (entry.id === 'SiteHeader') files.push(root + 'document/DocTree.tsx', root + 'document/project.ts');
-  const commit = entry.id === 'SiteHeader' || entry.id === 'ArticleList'
-    ? '863aa43eb8f3bb64fabf80440014af02c69e3c09' // First audited snapshot with both optional field sets.
-    : '9e09f38bd1006a5a8b66a78986db08b40545f54c';
+  const commit = '7d3997447e56de3a1e495fe8efe55bbe8a65f855'; // Public release snapshot containing every path above.
   const repository = 'https://github.com/0xAlchemist-cs/personal-ui-system';
   return {
     title: `${entry.title}（${entry.id}）`, purpose: entry.purpose,

@@ -58,23 +58,28 @@ describe('copyable Prompt repair for the exact 32 reviewed entries', () => {
     const previous: { records: { id: string; demo: string; cover: string; evidence: string[]; prompt: string }[]; legacy: { id: string; prompt: string }[] } = JSON.parse(readFileSync(new URL('tests/manual/component-library/s05/collection-audit.json', root), 'utf8'));
     const records = magicuiEntries.map(entry => ({ ...previous.records.find((row: { id: string }) => row.id === entry.id), id: entry.id, source: entry.source, dependencies: entry.dependencies, parameters: entry.parameters, supportFiles: entry.supportFiles ?? [], prompt: buildComponentPrompt(entry) }));
     const legacy = CATALOG.map(entry => ({ id: entry.id, prompt: buildComponentPrompt(legacyPromptFacts(entry)) }));
+    const legacyIds = new Set(legacy.map(row => row.id));
+    const publicSnapshot = '7d3997447e56de3a1e495fe8efe55bbe8a65f855';
     const reviewed = new Set(scope.map(row => row.id));
     for (const row of [...records, ...legacy]) {
       const old = [...previous.records, ...previous.legacy].find((old: { id: string }) => old.id === row.id)!;
       if (row.id === 'SiteHeader') {
         expect(row.prompt).toContain('nav1PageId');
         expect(row.prompt).toContain('配置项目页后可在运行预览切页');
-        expect(row.prompt).toContain('863aa43eb8f3bb64fabf80440014af02c69e3c09');
+        expect(row.prompt).toContain(`/blob/${publicSnapshot}/showcase/app/src/features/studio/document/DocTree.tsx`);
       } else if (row.id === 'ArticleList') {
         expect(row.prompt).toContain('article3Summary');
-        expect(row.prompt).toContain('863aa43eb8f3bb64fabf80440014af02c69e3c09');
+        expect(row.prompt).toContain(`/blob/${publicSnapshot}/showcase/app/src/features/studio/gallery/components/SectionDemo.tsx`);
       } else if (row.id === 'magicui/grid-pattern') {
         expect(row.prompt).toBe(old.prompt.replace(
           '保留 MIT；无第三方媒体素材、账号、后台或网络请求；仅预览与 Prompt，不提供画布或购物车。',
           '保留 MIT；无第三方媒体素材、账号、后台或网络请求。展厅可将同一 SVG 底纹作为浅网格标题区加入页面，编辑标题、说明及 16–80px 网格间距；页面版本使用作用域 CSS，无需载入演示样式。',
         ));
       } else if (!reviewed.has(row.id)) {
-        expect(row.prompt, row.id).toBe(old.prompt);
+        const expected = legacyIds.has(row.id)
+          ? old.prompt.replaceAll('9e09f38bd1006a5a8b66a78986db08b40545f54c', publicSnapshot)
+          : old.prompt;
+        expect(row.prompt, row.id).toBe(expected);
       }
     }
     for (const row of records) for (const file of row.supportFiles) expect(row.prompt).toContain(file.content);
