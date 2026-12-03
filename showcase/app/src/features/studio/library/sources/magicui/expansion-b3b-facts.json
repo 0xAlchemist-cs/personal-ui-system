@@ -1,0 +1,271 @@
+[
+  {
+    "id": "magicui/flickering-grid",
+    "title": "Flickering Grid",
+    "purpose": "真实Canvas2D方格随机闪烁，按实际容器尺寸绘制。",
+    "category": "background",
+    "cover": "/library-covers/magicui-s03/flickering-grid.png",
+    "tags": [
+      "Flickering Grid",
+      "真实Canvas2D方格随机闪烁，按实际容器尺寸绘制。"
+    ],
+    "files": [
+      "apps/www/registry/magicui/flickering-grid.tsx",
+      "apps/www/registry/example/flickering-grid-demo.tsx",
+      "apps/www/lib/utils.ts"
+    ],
+    "dependencies": [
+      {
+        "name": "react 19.3.1 / react-dom 19.3.1",
+        "usage": "当前独立客户端预览，保留目标框架。"
+      },
+      {
+        "name": "clsx 2.1.1 / tailwind-merge 3.3.1",
+        "usage": "局部cn。"
+      },
+      {
+        "name": "Tailwind 4.1.13",
+        "usage": "仅子文档；本批无新增registry动画CSS，编译来源所需类。"
+      }
+    ],
+    "parameters": [
+      {
+        "name": "squareSize",
+        "meaning": "方格像素",
+        "example": "5"
+      },
+      {
+        "name": "gridGap",
+        "meaning": "间距像素",
+        "example": "7"
+      },
+      {
+        "name": "color",
+        "meaning": "方格色",
+        "example": "'#8b5cf6'"
+      },
+      {
+        "name": "maxOpacity",
+        "meaning": "最大透明度",
+        "example": "0.65"
+      },
+      {
+        "name": "flickerChance",
+        "meaning": "每秒变化概率系数",
+        "example": "0.4"
+      },
+      {
+        "name": "paused",
+        "meaning": "本地扩展，reduce停RAF",
+        "example": "true / false"
+      }
+    ],
+    "sampleUsage": "import { FlickeringGrid } from '../../vendor/magicui/flickering-grid';\nimport { useReducedMotion } from './use-reduced-motion';\nexport default function FlickeringGridDemo() {\n const reduce=useReducedMotion();\n return <section data-effect=\"flickering-grid\" className=\"relative h-[440px] w-full max-w-3xl overflow-hidden rounded-2xl border\"><FlickeringGrid paused={reduce} squareSize={5} gridGap={7} color=\"#8b5cf6\" maxOpacity={0.65} flickerChance={0.4}/><div className=\"pointer-events-none absolute inset-0 flex items-center justify-center\"><h2 className=\"rounded-xl bg-background/90 p-6 text-4xl font-semibold\">A living grid</h2></div></section>;\n}\n",
+    "constraints": [
+      "上游没有paused prop；示例paused={reduce}需先应用随文flickering-grid.patch，不能向原上游类型直接传。补paused?: boolean与默认false，将paused加入绘制effect依赖；启动条件isInView && !paused才requestAnimationFrame(animate)，cleanup取消旧帧。resize重新分配画布会清空像素，updateCanvasSize设置gridParams后必须立即drawGrid(ctx, canvas.width, canvas.height, gridParams.cols, gridParams.rows, gridParams.squares, gridParams.dpr)补真实静态帧。保留原Float32Array/随机方格算法，reduce不是空白或截图。",
+      "真实本地适配：showcase/app/src/features/studio/library/sources/magicui/flickering-grid-demo.tsx；按复制位置调整相对import。",
+      "保留MIT；先读目标锁与已有组件，不安装latest、不迁移框架。",
+      "仅预览/Prompt，不支持本工作台购物车或画布。"
+    ]
+  },
+  {
+    "id": "magicui/glyph-matrix",
+    "title": "Glyph Matrix",
+    "purpose": "真实Canvas2D字符网格随机变异并向底部淡出。",
+    "category": "background",
+    "cover": "/library-covers/magicui-s03/glyph-matrix.png",
+    "tags": [
+      "Glyph Matrix",
+      "真实Canvas2D字符网格随机变异并向底部淡出。"
+    ],
+    "files": [
+      "apps/www/registry/magicui/glyph-matrix.tsx",
+      "apps/www/registry/example/glyph-matrix-demo.tsx",
+      "apps/www/lib/utils.ts"
+    ],
+    "dependencies": [
+      {
+        "name": "react 19.3.1 / react-dom 19.3.1",
+        "usage": "当前独立客户端预览，保留目标框架。"
+      },
+      {
+        "name": "clsx 2.1.1 / tailwind-merge 3.3.1",
+        "usage": "局部cn。"
+      },
+      {
+        "name": "Tailwind 4.1.13",
+        "usage": "仅子文档；本批无新增registry动画CSS，编译来源所需类。"
+      }
+    ],
+    "parameters": [
+      {
+        "name": "glyphs",
+        "meaning": "非空字符集合",
+        "example": "'01+*<>='"
+      },
+      {
+        "name": "cellSize",
+        "meaning": "格子/字号像素",
+        "example": "18"
+      },
+      {
+        "name": "mutationRate",
+        "meaning": "每tick变异比例",
+        "example": "0.08"
+      },
+      {
+        "name": "interval",
+        "meaning": "tick毫秒",
+        "example": "100"
+      },
+      {
+        "name": "fadeBottom",
+        "meaning": "底部淡出系数",
+        "example": "0.55"
+      },
+      {
+        "name": "paused",
+        "meaning": "本地可选暂停扩展",
+        "example": "true / false"
+      }
+    ],
+    "sampleUsage": "import { GlyphMatrix } from '../../vendor/magicui/glyph-matrix';\nimport { useReducedMotion } from './use-reduced-motion';\nexport default function GlyphMatrixDemo() {\n const reduce=useReducedMotion();\n return <section data-effect=\"glyph-matrix\" className=\"relative h-[440px] w-full max-w-3xl overflow-hidden rounded-2xl bg-slate-950\"><GlyphMatrix paused={reduce} glyphs=\"01+*<>=\" cellSize={18} mutationRate={0.08} interval={100} fadeBottom={0.55} color=\"#a78bfa\"/><div className=\"pointer-events-none absolute inset-0 flex items-center justify-center\"><h2 className=\"rounded-xl bg-slate-950/85 p-6 text-4xl font-semibold text-white\">Signals in the matrix</h2></div></section>;\n}\n",
+    "constraints": [
+      "上游没有paused prop；随文glyph-matrix.patch增加paused?: boolean/默认false及effect依赖。原resize()后先draw()画真实字符，仅if (!paused) raf = requestAnimationFrame(tick)启动；ResizeObserver回调仍resize(); draw()。cleanup设置stopped、cancelAnimationFrame(raf)、ro.disconnect()，暂停状态变化先清理旧循环。示例固定颜色#a78bfa，无宿主主题依赖。",
+      "真实本地适配：showcase/app/src/features/studio/library/sources/magicui/glyph-matrix-demo.tsx；按复制位置调整相对import。",
+      "保留MIT；先读目标锁与已有组件，不安装latest、不迁移框架。",
+      "仅预览/Prompt，不支持本工作台购物车或画布。"
+    ]
+  },
+  {
+    "id": "magicui/particles",
+    "title": "Particles",
+    "purpose": "真实Canvas2D粒子运动并跟随指针磁性偏移。",
+    "category": "background",
+    "cover": "/library-covers/magicui-s03/particles.png",
+    "tags": [
+      "Particles",
+      "真实Canvas2D粒子运动并跟随指针磁性偏移。"
+    ],
+    "files": [
+      "apps/www/registry/magicui/particles.tsx",
+      "apps/www/registry/example/particles-demo.tsx",
+      "apps/www/lib/utils.ts"
+    ],
+    "dependencies": [
+      {
+        "name": "react 19.3.1 / react-dom 19.3.1",
+        "usage": "当前独立客户端预览，保留目标框架。"
+      },
+      {
+        "name": "clsx 2.1.1 / tailwind-merge 3.3.1",
+        "usage": "局部cn。"
+      },
+      {
+        "name": "Tailwind 4.1.13",
+        "usage": "仅子文档；本批无新增registry动画CSS，编译来源所需类。"
+      }
+    ],
+    "parameters": [
+      {
+        "name": "quantity",
+        "meaning": "粒子数",
+        "example": "120"
+      },
+      {
+        "name": "size",
+        "meaning": "基础半径像素",
+        "example": "1.2"
+      },
+      {
+        "name": "staticity / ease",
+        "meaning": "指针影响与缓动",
+        "example": "40 / 60"
+      },
+      {
+        "name": "vx / vy",
+        "meaning": "附加速度",
+        "example": "0.1 / -0.05"
+      },
+      {
+        "name": "color",
+        "meaning": "粒子色",
+        "example": "'#c4b5fd'"
+      },
+      {
+        "name": "paused",
+        "meaning": "本地可选暂停扩展",
+        "example": "true / false"
+      }
+    ],
+    "sampleUsage": "import { Particles } from '../../vendor/magicui/particles';\nimport { useReducedMotion } from './use-reduced-motion';\nexport default function ParticlesDemo() {\n const reduce=useReducedMotion();\n return <section data-effect=\"particles\" className=\"relative flex h-[440px] w-full max-w-3xl items-center justify-center overflow-hidden rounded-2xl bg-slate-950 text-white\"><Particles paused={reduce} className=\"absolute inset-0\" quantity={120} size={1.2} color=\"#c4b5fd\" staticity={40} ease={60} vx={0.1} vy={-0.05}/><div className=\"pointer-events-none relative text-center\"><h2 className=\"text-4xl font-semibold\">A little gravity</h2><p className=\"mt-5\">{reduce?'静态真实粒子，不创建RAF':'移动指针影响真实Canvas粒子'}</p></div></section>;\n}\n",
+    "constraints": [
+      "上游没有paused prop；随文particles.patch提供完整可编译扩展，默认false保留普通调用。MousePosition接收enabled参数，effect内if (!enabled) return且正常cleanup移除同一mousemove回调；组件调用MousePosition(!paused)。paused时不启动animateRef.current()的RAF，effect依赖paused以清理旧循环；初始化circle将targetAlpha先求出，再设alpha: paused ? targetAlpha : 0，静态帧才可见。resize初始化后只创建quantity个粒子，不重复添加。清理RAF/resize/鼠标监听，保留原磁性投影算法。",
+      "真实本地适配：showcase/app/src/features/studio/library/sources/magicui/particles-demo.tsx；按复制位置调整相对import。",
+      "保留MIT；先读目标锁与已有组件，不安装latest、不迁移框架。",
+      "仅预览/Prompt，不支持本工作台购物车或画布。"
+    ]
+  },
+  {
+    "id": "magicui/globe",
+    "title": "Globe",
+    "purpose": "真实COBE WebGL地球持续自转并支持拖动旋转。",
+    "category": "background",
+    "cover": "/library-covers/magicui-s03/globe.png",
+    "tags": [
+      "Globe",
+      "真实COBE WebGL地球持续自转并支持拖动旋转。"
+    ],
+    "files": [
+      "apps/www/registry/magicui/globe.tsx",
+      "apps/www/registry/example/globe-demo.tsx",
+      "apps/www/lib/utils.ts"
+    ],
+    "dependencies": [
+      {
+        "name": "react 19.3.1 / react-dom 19.3.1",
+        "usage": "当前独立客户端预览，保留目标框架。"
+      },
+      {
+        "name": "motion 12.23.12",
+        "usage": "实际motion/react闭包与生命周期。"
+      },
+      {
+        "name": "clsx 2.1.1 / tailwind-merge 3.3.1",
+        "usage": "局部cn。"
+      },
+      {
+        "name": "Tailwind 4.1.13",
+        "usage": "仅子文档；本批无新增registry动画CSS，编译来源所需类。"
+      },
+      {
+        "name": "cobe 0.6.4 / phenomenon 1.6.0",
+        "usage": "Actual MIT WebGL renderer closure; local bundled map data, no remote service."
+      }
+    ],
+    "parameters": [
+      {
+        "name": "config",
+        "meaning": "默认上游完整COBE配置",
+        "example": "undefined（固定GLOBE_CONFIG：mapSamples=16000，10个markers）"
+      },
+      {
+        "name": "className",
+        "meaning": "局部响应式画布宽度",
+        "example": "'top-14! bottom-auto! w-[min(80%,360px)]!'"
+      },
+      {
+        "name": "paused",
+        "meaning": "本地可选暂停扩展",
+        "example": "true / false"
+      }
+    ],
+    "sampleUsage": "import { Globe } from '../../vendor/magicui/globe';\nimport { useReducedMotion } from './use-reduced-motion';\nexport default function GlobeDemo() {\n const reduce=useReducedMotion();\n return <section data-effect=\"globe\" className=\"relative h-[440px] w-full max-w-lg overflow-hidden rounded-2xl bg-slate-950 text-center text-white\"><h2 className=\"relative z-10 pt-5 text-2xl font-semibold\">Connected places</h2><Globe paused={reduce} className=\"top-14! bottom-auto! w-[min(80%,360px)]!\"/><p className=\"absolute inset-x-0 bottom-4 text-sm\">{reduce?'真实WebGL静态帧，渲染循环已停':'真实WebGL地球 · 拖动旋转'}</p></section>;\n}\n",
+    "constraints": [
+      "上游没有paused prop；随文globe-and-renderers.patch是完整必要补丁，不是仅内部路径。精确基线为globe.tsx@37ce829、npm cobe 0.6.4与phenomenon 1.6.0，均MIT。Globe增加paused?:boolean/默认false，在createGlobe前补mapBaseBrightness:0；onRender只有!paused时自转，创建后paused调用toggle(false)，effect依赖paused，cleanup clearTimeout、destroy、WEBGL_lose_context及resize移除。两包原npm不含补丁：phenomenon保存/移除同一resize监听；COBE真实地图纹理上传完成后仅在暂停时补画一帧，避免静态黑球。保存随文精确Vite alias和两个MIT LICENSE，别只安装原包忽略补丁。默认内置地图本地提供，不需要地图API/账号；未验证任意COBE配置。",
+      "真实本地适配：showcase/app/src/features/studio/library/sources/magicui/globe-demo.tsx；按复制位置调整相对import。",
+      "保留MIT；先读目标锁与已有组件，不安装latest、不迁移框架。",
+      "仅预览/Prompt，不支持本工作台购物车或画布。"
+    ]
+  }
+]

@@ -1,0 +1,140 @@
+import { chromium, expect } from '@playwright/test';
+import { mkdir, writeFile } from 'node:fs/promises';
+import { fileURLToPath } from 'node:url';
+
+const base = process.env.STUDIO_URL ?? 'http://127.0.0.1:6012';
+const out = fileURLToPath(new URL('../../../../../../tests/manual/ui-studio/m02/', import.meta.url));
+await mkdir(out, { recursive: true });
+const browser = await chromium.launch({ channel: 'chrome', headless: true });
+const context = await browser.newContext({ viewport: { width: 1440, height: 900 }, locale: 'zh-CN', timezoneId: 'UTC', reducedMotion: 'reduce', deviceScaleFactor: 1 });
+const page = await context.newPage();
+const errors = [];
+page.on('pageerror', error => errors.push(error.message));
+const checks = [];
+const galleryUrl = `${base}/iframe.html?id=studio-gallery--gallery&viewMode=story`;
+const open = async id => {
+  await page.getByRole('button', { name: new RegExp(` ${id}$`) }).click();
+  await expect(page.locator('.sg-detail [data-preview]')).toHaveAttribute('data-preview', id);
+};
+const close = async () => {
+  await page.locator('.sg-detail .ant-modal-close').click();
+  await expect(page.getByRole('dialog')).toHaveCount(0);
+};
+try {
+  await page.goto(galleryUrl);
+  await expect(page.getByRole('heading', { name: '先体验，再选择。' })).toBeVisible();
+  await page.getByRole('searchbox', { name: '搜索组件' }).fill('DataTable 演示');
+  await page.getByRole('combobox', { name: /^类别/ }).selectOption('section');
+  await page.getByLabel('使用场景').selectOption('admin');
+  await expect(page.locator('.sg-card')).toHaveCount(1);
+  await page.getByLabel('使用场景').selectOption('blog');
+  await expect(page.getByRole('heading', { name: '没有匹配的组件' })).toBeVisible();
+  await page.getByRole('button', { name: '清除全部筛选' }).click();
+  await expect(page.locator('.sg-card')).toHaveCount(36);
+  checks.push('AND keyword/category/scene filters and empty clear action');
+
+  const switchCard = page.getByRole('button', { name: '预览开关 Switch', exact: true });
+  await switchCard.focus(); await page.keyboard.press('Enter');
+  const preview = page.locator('.sg-detail .sg-stage');
+  await expect(preview.getByRole('switch', { name: '通知' })).toBeChecked();
+  await preview.getByRole('switch', { name: '通知' }).click();
+  await expect(preview.getByText('通知已关闭', { exact: true })).toBeVisible();
+  await page.getByRole('button', { name: '加入购物车', exact: true }).click();
+  await expect(page.locator('.sg-story-event')).toContainText('"initialChecked": true');
+  await expect(page.locator('.sg-story-event')).toContainText('"componentId": "Switch"');
+  await page.getByRole('button', { name: '重新演示 / 恢复初始状态' }).click();
+  await expect(preview.getByRole('switch')).toBeChecked();
+  await page.keyboard.press('Escape');
+  await expect(switchCard).toBeFocused();
+  checks.push('keyboard detail open/Escape/focus return, reset and actual emitted design event independent of runtime');
+
+  await open('Tabs');
+  await preview.getByRole('tab', { name: '详细信息' }).click();
+  await expect(preview.getByRole('tabpanel')).toContainText('所有数据仅用于本地界面演示');
+  await close();
+  await open('Slider');
+  const slider = preview.getByRole('slider', { name: '预览缩放' });
+  await slider.focus(); await page.keyboard.press('ArrowRight');
+  await expect(slider).toHaveAttribute('aria-valuenow', '41');
+  await close();
+  await open('Progress');
+  await expect(preview.getByRole('button', { name: '启动' })).toBeDisabled();
+  await preview.getByRole('button', { name: '推进 10%' }).click();
+  await expect(preview.getByRole('progressbar')).toHaveAttribute('aria-valuenow', '45');
+  await close();
+  await open('Hero');
+  await preview.getByRole('button', { name: '下一项' }).click();
+  await expect(preview.getByRole('heading', { name: '再试交互细节' })).toBeVisible();
+  await close();
+  await open('Skeleton');
+  await preview.getByRole('button', { name: '完成加载' }).click();
+  await expect(preview.getByRole('heading', { name: '内容已加载' })).toBeVisible();
+  await close();
+  checks.push('Tabs/Slider/manual progress/reduced motion/Hero carousel/Skeleton operate');
+
+  await open('EditDialog');
+  const editTrigger = preview.getByRole('button', { name: '打开编辑弹窗' });
+  await editTrigger.click();
+  const editor = page.getByRole('dialog', { name: '编辑成员', exact: true });
+  await editor.getByLabel('姓名', { exact: true }).fill('已编辑演示成员');
+  await editor.getByRole('button', { name: '保存', exact: true }).click();
+  await expect(editor).toHaveCount(0);
+  await expect(preview).toContainText('已编辑演示成员');
+  await expect(editTrigger).toBeFocused();
+  await close();
+  await open('LoginForm');
+  await preview.getByRole('button', { name: '登录演示' }).click();
+  await expect(preview.getByText('请输入有效邮箱', { exact: true })).toBeVisible();
+  await preview.getByLabel('邮箱', { exact: true }).fill('demo@example.test');
+  await preview.getByLabel('密码', { exact: true }).fill('demo-pass');
+  await preview.getByRole('button', { name: '登录演示' }).click();
+  await expect(preview.getByRole('status')).toContainText('本地登录演示完成');
+  await close();
+  await open('DataTable');
+  await preview.getByRole('columnheader', { name: '创建时间', exact: true }).click();
+  await expect(preview.getByRole('row').nth(1)).toContainText('演示成员01');
+  await preview.getByTitle('2', { exact: true }).click();
+  await expect(preview.getByRole('row').nth(1)).toContainText('演示成员11');
+  await preview.getByLabel('姓名或邮箱', { exact: true }).fill('member30');
+  await expect(preview.getByRole('row').nth(1)).toContainText('演示成员30');
+  await close();
+  checks.push('reused member dialog saves and returns focus; form error/success; reused table sort/page/filter');
+
+  await open('Progress');
+  await page.emulateMedia({ reducedMotion: 'no-preference' });
+  await preview.getByRole('button', { name: '启动' }).click();
+  await expect.poll(() => preview.getByRole('progressbar').getAttribute('aria-valuenow')).not.toBe('35');
+  await page.getByRole('heading', { name: '设计初始属性' }).scrollIntoViewIfNeeded();
+  await preview.evaluate(element => element.style.marginBottom = '1200px');
+  await page.getByRole('heading', { name: '设计初始属性' }).scrollIntoViewIfNeeded();
+  await page.waitForTimeout(600);
+  const paused = await preview.getByRole('progressbar').getAttribute('aria-valuenow');
+  await page.waitForTimeout(700);
+  await expect(preview.getByRole('progressbar')).toHaveAttribute('aria-valuenow', paused);
+  await close(); await page.emulateMedia({ reducedMotion: 'reduce' });
+  checks.push('automatic progress advances, then pauses offscreen');
+
+  for (const width of [375, 768, 1440]) {
+    await page.setViewportSize({ width, height: width === 375 ? 812 : width === 768 ? 1024 : 900 });
+    await expect.poll(() => page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+    await page.screenshot({ path: `${out}/gallery-${width}.png`, fullPage: false });
+    await open('DataTable');
+    await expect.poll(() => page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+    await page.screenshot({ path: `${out}/detail-table-${width}.png`, fullPage: false });
+    await close();
+  }
+  checks.push('375/768/1440 gallery and table detail have no global horizontal overflow');
+  await page.goto(`${base}/iframe.html?id=studio-gallery--broken-cover&viewMode=story`);
+  await expect(page.getByText('封面暂不可用').first()).toBeVisible();
+  await open('Button');
+  await preview.getByRole('button', { name: '运行演示', exact: true }).click();
+  await expect(preview.getByRole('status')).toContainText('已执行 1 次');
+  checks.push('broken cover has an operable real preview fallback');
+  expect(errors).toEqual([]);
+  await writeFile(`${out}/browser-results.json`, JSON.stringify({ outcome: 'passed', browser: browser.version(), base, checks, errors }, null, 2));
+  console.log(JSON.stringify({ outcome: 'passed', checks }, null, 2));
+} catch (error) {
+  await page.screenshot({ path: `${out}/browser-failure.png`, fullPage: false });
+  await writeFile(`${out}/browser-failure.json`, JSON.stringify({ outcome: 'failed', checks, errors, error: String(error) }, null, 2));
+  throw error;
+} finally { await browser.close(); }

@@ -4,7 +4,9 @@
 
 ## 当前应该读什么
 
-新增的 [UI Studio 实施大纲](superpowers/plans/2026-11-01-ui-studio.md) 汇总效果图库、购物车、三套方案、自由编辑和提示词导出需求，并链接九个模块规格与九份独立提示词。本轮仅编写计划；新首页和编辑器尚未实现。
+现在从 [Phase 05 稳定交付](records/ui-studio-phase05-release.md) 找日常入口、安装方法、项目备份与验收状态。多来源组件的原计划和授权范围见[组件库阶段流程](superpowers/plans/2026-11-05-component-library.md)与[本地验收](records/component-library/final.md)。
+
+原 [UI Studio 实施大纲](superpowers/plans/2026-11-01-ui-studio.md) 保留早期九个模块规格与提示词；公开历史记录见 [M08 验收摘要](records/ui-studio-v1-review.md)。
 
 1. 看 [路线与实际进度](roadmap.md)，确认哪些能力尚未实施。
 2. 看 [计划总纲](superpowers/MASTER-PLAN.md)，了解阶段之间的前置条件和验收门槛。

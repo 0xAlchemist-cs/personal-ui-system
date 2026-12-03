@@ -1,0 +1,255 @@
+[
+  {
+    "id": "magicui/animated-circular-progress-bar",
+    "check": "circular-progress",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {
+          "initial": "25",
+          "after": "45",
+          "intervalExpected": true
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 1
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0,
+          "particleContainer": false
+        },
+        "screenshot": "animated-circular-progress-bar-no-preference.png",
+        "capturedAt": "2026-11-06T10:57:46.458Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {
+          "initial": "25",
+          "after": "35",
+          "intervalExpected": false
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0,
+          "particleContainer": false
+        },
+        "screenshot": "animated-circular-progress-bar-reduce.png",
+        "capturedAt": "2026-11-06T10:57:48.432Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      }
+    ]
+  },
+  {
+    "id": "magicui/animated-theme-toggler",
+    "check": "theme-toggle",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {
+          "dark": true,
+          "storageUnchanged": true,
+          "duration": 400
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0,
+          "particleContainer": false
+        },
+        "screenshot": "animated-theme-toggler-no-preference.png",
+        "capturedAt": "2026-11-06T10:57:49.719Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {
+          "dark": true,
+          "storageUnchanged": true,
+          "duration": 0
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0,
+          "particleContainer": false
+        },
+        "screenshot": "animated-theme-toggler-reduce.png",
+        "capturedAt": "2026-11-06T10:57:50.507Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      }
+    ]
+  },
+  {
+    "id": "magicui/avatar-circles",
+    "check": "avatars",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {
+          "popup": "http://127.0.0.1:5193/b1b/effect-preview.html?id=magicui%2Favatar-circles#people",
+          "decodedImages": 3
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0,
+          "particleContainer": false
+        },
+        "screenshot": "avatar-circles-no-preference.png",
+        "capturedAt": "2026-11-06T10:57:51.315Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {
+          "decodedImages": 3
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0,
+          "particleContainer": false
+        },
+        "screenshot": "avatar-circles-reduce.png",
+        "capturedAt": "2026-11-06T10:57:51.950Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      }
+    ]
+  },
+  {
+    "id": "magicui/backlight",
+    "check": "backlight-video",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {
+          "before": {
+            "time": 0.046034,
+            "paused": false,
+            "width": 640,
+            "frames": 5
+          },
+          "after": {
+            "time": 0.467907,
+            "paused": false,
+            "frames": 16
+          }
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0,
+          "particleContainer": false
+        },
+        "screenshot": "backlight-no-preference.png",
+        "capturedAt": "2026-11-06T10:57:53.056Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {
+          "before": {
+            "time": 0,
+            "paused": true,
+            "width": 640,
+            "frames": 0
+          },
+          "after": {
+            "time": 0,
+            "paused": true,
+            "frames": 0
+          }
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0,
+          "particleContainer": false
+        },
+        "screenshot": "backlight-reduce.png",
+        "capturedAt": "2026-11-06T10:57:54.660Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      }
+    ]
+  }
+]

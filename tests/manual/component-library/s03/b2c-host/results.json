@@ -1,0 +1,102 @@
+{
+  "results": [
+    {
+      "id": "magicui/hero-video-dialog",
+      "ready": true,
+      "promptCopied": true,
+      "cover": {
+        "width": 960,
+        "height": 600
+      },
+      "iframeContained": true,
+      "childDetached": true,
+      "focusRestored": true
+    },
+    {
+      "id": "magicui/dock",
+      "ready": true,
+      "promptCopied": true,
+      "cover": {
+        "width": 960,
+        "height": 600
+      },
+      "iframeContained": true,
+      "childDetached": true,
+      "focusRestored": true
+    },
+    {
+      "id": "magicui/animated-beam",
+      "ready": true,
+      "promptCopied": true,
+      "cover": {
+        "width": 960,
+        "height": 600
+      },
+      "iframeContained": true,
+      "childDetached": true,
+      "focusRestored": true
+    },
+    {
+      "id": "magicui/highlighter",
+      "ready": true,
+      "promptCopied": true,
+      "cover": {
+        "width": 960,
+        "height": 600
+      },
+      "iframeContained": true,
+      "childDetached": true,
+      "focusRestored": true
+    },
+    {
+      "id": "magicui/terminal",
+      "ready": true,
+      "promptCopied": true,
+      "cover": {
+        "width": 960,
+        "height": 600
+      },
+      "iframeContained": true,
+      "childDetached": true,
+      "focusRestored": true
+    },
+    {
+      "id": "magicui/sparkles-text",
+      "ready": true,
+      "promptCopied": true,
+      "cover": {
+        "width": 960,
+        "height": 600
+      },
+      "iframeContained": true,
+      "childDetached": true,
+      "focusRestored": true
+    },
+    {
+      "id": "magicui/text-animate",
+      "ready": true,
+      "promptCopied": true,
+      "cover": {
+        "width": 960,
+        "height": 600
+      },
+      "iframeContained": true,
+      "childDetached": true,
+      "focusRestored": true
+    },
+    {
+      "id": "magicui/text-reveal",
+      "ready": true,
+      "promptCopied": true,
+      "cover": {
+        "width": 960,
+        "height": 600
+      },
+      "iframeContained": true,
+      "childDetached": true,
+      "focusRestored": true
+    }
+  ],
+  "expectedErrors": [],
+  "unexpectedErrors": []
+}

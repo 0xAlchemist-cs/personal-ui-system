@@ -1,0 +1,126 @@
+{
+  "results": [
+    {
+      "id": "magicui/word-rotate",
+      "ready": true,
+      "promptCopied": true,
+      "cover": {
+        "width": 960,
+        "height": 600
+      },
+      "iframeContained": true,
+      "childDetached": true,
+      "focusRestored": true
+    },
+    {
+      "id": "magicui/number-ticker",
+      "ready": true,
+      "promptCopied": true,
+      "cover": {
+        "width": 960,
+        "height": 600
+      },
+      "iframeContained": true,
+      "childDetached": true,
+      "focusRestored": true
+    },
+    {
+      "id": "magicui/blur-fade",
+      "ready": true,
+      "promptCopied": true,
+      "cover": {
+        "width": 960,
+        "height": 600
+      },
+      "iframeContained": true,
+      "childDetached": true,
+      "focusRestored": true
+    },
+    {
+      "id": "magicui/shiny-button",
+      "ready": true,
+      "promptCopied": true,
+      "cover": {
+        "width": 960,
+        "height": 600
+      },
+      "iframeContained": true,
+      "childDetached": true,
+      "focusRestored": true
+    },
+    {
+      "id": "magicui/typing-animation",
+      "ready": true,
+      "promptCopied": true,
+      "cover": {
+        "width": 960,
+        "height": 600
+      },
+      "iframeContained": true,
+      "childDetached": true,
+      "focusRestored": true
+    },
+    {
+      "id": "magicui/hyper-text",
+      "ready": true,
+      "promptCopied": true,
+      "cover": {
+        "width": 960,
+        "height": 600
+      },
+      "iframeContained": true,
+      "childDetached": true,
+      "focusRestored": true
+    },
+    {
+      "id": "magicui/line-shadow-text",
+      "ready": true,
+      "promptCopied": true,
+      "cover": {
+        "width": 960,
+        "height": 600
+      },
+      "iframeContained": true,
+      "childDetached": true,
+      "focusRestored": true
+    },
+    {
+      "id": "magicui/text-3d-flip",
+      "ready": true,
+      "promptCopied": true,
+      "cover": {
+        "width": 960,
+        "height": 600
+      },
+      "iframeContained": true,
+      "childDetached": true,
+      "focusRestored": true
+    },
+    {
+      "id": "magicui/spinning-text",
+      "ready": true,
+      "promptCopied": true,
+      "cover": {
+        "width": 960,
+        "height": 600
+      },
+      "iframeContained": true,
+      "childDetached": true,
+      "focusRestored": true
+    },
+    {
+      "id": "magicui/comic-text",
+      "ready": true,
+      "promptCopied": true,
+      "cover": {
+        "width": 960,
+        "height": 600
+      },
+      "iframeContained": true,
+      "childDetached": true,
+      "focusRestored": true
+    }
+  ],
+  "expectedErrors": [],
+  "unexpectedErrors": []
+}

@@ -1,0 +1,126 @@
+{
+  "results": [
+    {
+      "id": "magicui/scroll-progress",
+      "ready": true,
+      "promptCopied": true,
+      "cover": {
+        "width": 960,
+        "height": 600
+      },
+      "iframeContained": true,
+      "childDetached": true,
+      "focusRestored": true
+    },
+    {
+      "id": "magicui/dot-pattern",
+      "ready": true,
+      "promptCopied": true,
+      "cover": {
+        "width": 960,
+        "height": 600
+      },
+      "iframeContained": true,
+      "childDetached": true,
+      "focusRestored": true
+    },
+    {
+      "id": "magicui/border-beam",
+      "ready": true,
+      "promptCopied": true,
+      "cover": {
+        "width": 960,
+        "height": 600
+      },
+      "iframeContained": true,
+      "childDetached": true,
+      "focusRestored": true
+    },
+    {
+      "id": "magicui/light-rays",
+      "ready": true,
+      "promptCopied": true,
+      "cover": {
+        "width": 960,
+        "height": 600
+      },
+      "iframeContained": true,
+      "childDetached": true,
+      "focusRestored": true
+    },
+    {
+      "id": "magicui/warp-background",
+      "ready": true,
+      "promptCopied": true,
+      "cover": {
+        "width": 960,
+        "height": 600
+      },
+      "iframeContained": true,
+      "childDetached": true,
+      "focusRestored": true
+    },
+    {
+      "id": "magicui/pointer",
+      "ready": true,
+      "promptCopied": true,
+      "cover": {
+        "width": 960,
+        "height": 600
+      },
+      "iframeContained": true,
+      "childDetached": true,
+      "focusRestored": true
+    },
+    {
+      "id": "magicui/lens",
+      "ready": true,
+      "promptCopied": true,
+      "cover": {
+        "width": 960,
+        "height": 600
+      },
+      "iframeContained": true,
+      "childDetached": true,
+      "focusRestored": true
+    },
+    {
+      "id": "magicui/smooth-cursor",
+      "ready": true,
+      "promptCopied": true,
+      "cover": {
+        "width": 960,
+        "height": 600
+      },
+      "iframeContained": true,
+      "childDetached": true,
+      "focusRestored": true
+    },
+    {
+      "id": "magicui/animated-list",
+      "ready": true,
+      "promptCopied": true,
+      "cover": {
+        "width": 960,
+        "height": 600
+      },
+      "iframeContained": true,
+      "childDetached": true,
+      "focusRestored": true
+    },
+    {
+      "id": "magicui/animated-grid-pattern",
+      "ready": true,
+      "promptCopied": true,
+      "cover": {
+        "width": 960,
+        "height": 600
+      },
+      "iframeContained": true,
+      "childDetached": true,
+      "focusRestored": true
+    }
+  ],
+  "expectedErrors": [],
+  "unexpectedErrors": []
+}

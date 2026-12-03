@@ -1,0 +1,1097 @@
+{
+  "kind": "personal-ui-studio",
+  "schemaVersion": "1.0",
+  "id": "5b455639-ce77-4163-8170-e5e59dcd6968",
+  "title": "灯塔团队知识库",
+  "purpose": "供新成员查找上手、周会与工程决策指南；两页实施参考",
+  "targetStack": null,
+  "presetId": "minimal-saas",
+  "cart": [
+    {
+      "componentId": "SiteHeader",
+      "variantId": "default",
+      "props": {
+        "title": "界面笔记"
+      },
+      "id": "8b4e44b2-92c2-4e78-8078-0d3db2babbab"
+    },
+    {
+      "componentId": "Hero",
+      "variantId": "default",
+      "props": {
+        "title": "把界面想法变成可用的起点",
+        "description": "浏览真实组件，先体验，再选择。",
+        "composition": "split"
+      },
+      "id": "28c4f80b-567b-41a2-b5da-bad6bd08c1d7"
+    },
+    {
+      "componentId": "ArticleList",
+      "variantId": "default",
+      "props": {
+        "title": "最近的界面笔记"
+      },
+      "id": "48bc75b6-cb16-4c61-98af-7ecdba97ec81"
+    }
+  ],
+  "pagePlan": {
+    "pages": [
+      {
+        "id": "250bd1b4-1ee8-464f-9b7a-522b25bc4fea",
+        "title": "从这里开始协作",
+        "kind": "marketing"
+      },
+      {
+        "id": "82e2e8b3-9e4c-4d27-b427-8383a06e1dec",
+        "title": "协作手册",
+        "kind": "listing"
+      }
+    ],
+    "assignments": {
+      "250bd1b4-1ee8-464f-9b7a-522b25bc4fea": [
+        "8b4e44b2-92c2-4e78-8078-0d3db2babbab",
+        "28c4f80b-567b-41a2-b5da-bad6bd08c1d7"
+      ],
+      "82e2e8b3-9e4c-4d27-b427-8383a06e1dec": [
+        "8b4e44b2-92c2-4e78-8078-0d3db2babbab",
+        "48bc75b6-cb16-4c61-98af-7ecdba97ec81"
+      ]
+    }
+  },
+  "planConfirmed": true,
+  "candidates": [
+    {
+      "id": "42b73680-7688-4387-92cd-c1a7898627dd-candidate-35350d23bpc39-1-9",
+      "seed": 1,
+      "inputKey": "{\"alternatives\":{},\"cart\":[{\"componentId\":\"Hero\",\"id\":\"28c4f80b-567b-41a2-b5da-bad6bd08c1d7\",\"props\":{\"composition\":\"split\",\"description\":\"浏览真实组件，先体验，再选择。\",\"title\":\"把界面想法变成可用的起点\"},\"variantId\":\"default\"},{\"componentId\":\"ArticleList\",\"id\":\"48bc75b6-cb16-4c61-98af-7ecdba97ec81\",\"props\":{\"title\":\"最近的界面笔记\"},\"variantId\":\"default\"},{\"componentId\":\"SiteHeader\",\"id\":\"8b4e44b2-92c2-4e78-8078-0d3db2babbab\",\"props\":{\"title\":\"界面笔记\"},\"variantId\":\"default\"}],\"pagePlan\":{\"assignments\":{\"250bd1b4-1ee8-464f-9b7a-522b25bc4fea\":[\"28c4f80b-567b-41a2-b5da-bad6bd08c1d7\",\"8b4e44b2-92c2-4e78-8078-0d3db2babbab\"],\"82e2e8b3-9e4c-4d27-b427-8383a06e1dec\":[\"48bc75b6-cb16-4c61-98af-7ecdba97ec81\",\"8b4e44b2-92c2-4e78-8078-0d3db2babbab\"]},\"pages\":[{\"id\":\"250bd1b4-1ee8-464f-9b7a-522b25bc4fea\",\"kind\":\"marketing\",\"title\":\"从这里开始协作\"},{\"id\":\"82e2e8b3-9e4c-4d27-b427-8383a06e1dec\",\"kind\":\"listing\",\"title\":\"协作手册\"}]},\"presetId\":\"minimal-saas\"}",
+      "signature": "[{\"kind\":\"marketing\",\"root\":{\"children\":[{\"children\":[{\"children\":[{\"children\":[],\"component\":\"SiteHeader\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{\"mobile\":{\"widthMode\":\"fill\"},\"tablet\":{\"widthMode\":\"fill\"}},\"props\":{},\"style\":{\"gap\":24,\"width\":240,\"widthMode\":\"fixed\"}},{\"children\":[{\"children\":[],\"component\":\"Hero\",\"overrides\":{},\"props\":{\"composition\":\"split\"},\"style\":{\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{},\"props\":{},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}}],\"component\":\"layout.row\",\"overrides\":{},\"props\":{},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{\"mobile\":{\"padding\":16}},\"props\":{},\"style\":{\"gap\":24,\"padding\":24,\"widthMode\":\"fill\"}}},{\"kind\":\"listing\",\"root\":{\"children\":[{\"children\":[{\"children\":[{\"children\":[],\"component\":\"SiteHeader\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{\"mobile\":{\"widthMode\":\"fill\"},\"tablet\":{\"widthMode\":\"fill\"}},\"props\":{},\"style\":{\"gap\":24,\"width\":240,\"widthMode\":\"fixed\"}},{\"children\":[{\"children\":[],\"component\":\"ArticleList\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{},\"props\":{},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}}],\"component\":\"layout.row\",\"overrides\":{},\"props\":{},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{\"mobile\":{\"padding\":16}},\"props\":{},\"style\":{\"gap\":24,\"padding\":24,\"widthMode\":\"fill\"}}}]",
+      "explanation": [
+        "从这里开始协作：导航侧置，首屏文字在前。\n协作手册：导航侧置。",
+        "所有启用条目保留原文案与演示数据；手机主区优先，分栏降为单列。"
+      ],
+      "doc": {
+        "id": "42b73680-7688-4387-92cd-c1a7898627dd-candidate-35350d23bpc39-1-9-doc",
+        "revision": 0,
+        "presetId": "minimal-saas",
+        "sourceCart": [
+          {
+            "componentId": "Hero",
+            "variantId": "default",
+            "props": {
+              "title": "把界面想法变成可用的起点",
+              "description": "浏览真实组件，先体验，再选择。",
+              "composition": "split"
+            },
+            "id": "28c4f80b-567b-41a2-b5da-bad6bd08c1d7"
+          },
+          {
+            "componentId": "ArticleList",
+            "variantId": "default",
+            "props": {
+              "title": "最近的界面笔记"
+            },
+            "id": "48bc75b6-cb16-4c61-98af-7ecdba97ec81"
+          },
+          {
+            "componentId": "SiteHeader",
+            "variantId": "default",
+            "props": {
+              "title": "界面笔记"
+            },
+            "id": "8b4e44b2-92c2-4e78-8078-0d3db2babbab"
+          }
+        ],
+        "pages": [
+          {
+            "id": "250bd1b4-1ee8-464f-9b7a-522b25bc4fea",
+            "title": "从这里开始协作",
+            "kind": "marketing",
+            "rootNodeId": "node-5"
+          },
+          {
+            "id": "82e2e8b3-9e4c-4d27-b427-8383a06e1dec",
+            "title": "协作手册",
+            "kind": "listing",
+            "rootNodeId": "node-11"
+          }
+        ],
+        "nodes": {
+          "node-0": {
+            "id": "node-0",
+            "componentId": "SiteHeader",
+            "sourceCartId": "8b4e44b2-92c2-4e78-8078-0d3db2babbab",
+            "props": {
+              "title": "界面笔记"
+            },
+            "children": [],
+            "style": {
+              "widthMode": "fill"
+            },
+            "overrides": {}
+          },
+          "node-1": {
+            "id": "node-1",
+            "componentId": "Hero",
+            "sourceCartId": "28c4f80b-567b-41a2-b5da-bad6bd08c1d7",
+            "props": {
+              "title": "把界面想法变成可用的起点",
+              "description": "浏览真实组件，先体验，再选择。",
+              "composition": "split"
+            },
+            "children": [],
+            "style": {
+              "widthMode": "fill"
+            },
+            "overrides": {}
+          },
+          "node-2": {
+            "id": "node-2",
+            "componentId": "layout.column",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-1"
+            ],
+            "style": {
+              "widthMode": "fill",
+              "gap": 24
+            },
+            "overrides": {}
+          },
+          "node-3": {
+            "id": "node-3",
+            "componentId": "layout.column",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-0"
+            ],
+            "style": {
+              "widthMode": "fixed",
+              "width": 240,
+              "gap": 24
+            },
+            "overrides": {
+              "tablet": {
+                "widthMode": "fill"
+              },
+              "mobile": {
+                "widthMode": "fill"
+              }
+            }
+          },
+          "node-4": {
+            "id": "node-4",
+            "componentId": "layout.row",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-3",
+              "node-2"
+            ],
+            "style": {
+              "widthMode": "fill",
+              "gap": 24
+            },
+            "overrides": {}
+          },
+          "node-5": {
+            "id": "node-5",
+            "componentId": "layout.column",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-4"
+            ],
+            "style": {
+              "widthMode": "fill",
+              "gap": 24,
+              "padding": 24
+            },
+            "overrides": {
+              "mobile": {
+                "padding": 16
+              }
+            }
+          },
+          "node-6": {
+            "id": "node-6",
+            "componentId": "SiteHeader",
+            "sourceCartId": "8b4e44b2-92c2-4e78-8078-0d3db2babbab",
+            "props": {
+              "title": "界面笔记"
+            },
+            "children": [],
+            "style": {
+              "widthMode": "fill"
+            },
+            "overrides": {}
+          },
+          "node-7": {
+            "id": "node-7",
+            "componentId": "ArticleList",
+            "sourceCartId": "48bc75b6-cb16-4c61-98af-7ecdba97ec81",
+            "props": {
+              "title": "最近的界面笔记"
+            },
+            "children": [],
+            "style": {
+              "widthMode": "fill"
+            },
+            "overrides": {}
+          },
+          "node-8": {
+            "id": "node-8",
+            "componentId": "layout.column",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-7"
+            ],
+            "style": {
+              "widthMode": "fill",
+              "gap": 24
+            },
+            "overrides": {}
+          },
+          "node-9": {
+            "id": "node-9",
+            "componentId": "layout.column",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-6"
+            ],
+            "style": {
+              "widthMode": "fixed",
+              "width": 240,
+              "gap": 24
+            },
+            "overrides": {
+              "tablet": {
+                "widthMode": "fill"
+              },
+              "mobile": {
+                "widthMode": "fill"
+              }
+            }
+          },
+          "node-10": {
+            "id": "node-10",
+            "componentId": "layout.row",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-9",
+              "node-8"
+            ],
+            "style": {
+              "widthMode": "fill",
+              "gap": 24
+            },
+            "overrides": {}
+          },
+          "node-11": {
+            "id": "node-11",
+            "componentId": "layout.column",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-10"
+            ],
+            "style": {
+              "widthMode": "fill",
+              "gap": 24,
+              "padding": 24
+            },
+            "overrides": {
+              "mobile": {
+                "padding": 16
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "42b73680-7688-4387-92cd-c1a7898627dd-candidate-35350d23bpc39-1-1",
+      "seed": 1,
+      "inputKey": "{\"alternatives\":{},\"cart\":[{\"componentId\":\"Hero\",\"id\":\"28c4f80b-567b-41a2-b5da-bad6bd08c1d7\",\"props\":{\"composition\":\"split\",\"description\":\"浏览真实组件，先体验，再选择。\",\"title\":\"把界面想法变成可用的起点\"},\"variantId\":\"default\"},{\"componentId\":\"ArticleList\",\"id\":\"48bc75b6-cb16-4c61-98af-7ecdba97ec81\",\"props\":{\"title\":\"最近的界面笔记\"},\"variantId\":\"default\"},{\"componentId\":\"SiteHeader\",\"id\":\"8b4e44b2-92c2-4e78-8078-0d3db2babbab\",\"props\":{\"title\":\"界面笔记\"},\"variantId\":\"default\"}],\"pagePlan\":{\"assignments\":{\"250bd1b4-1ee8-464f-9b7a-522b25bc4fea\":[\"28c4f80b-567b-41a2-b5da-bad6bd08c1d7\",\"8b4e44b2-92c2-4e78-8078-0d3db2babbab\"],\"82e2e8b3-9e4c-4d27-b427-8383a06e1dec\":[\"48bc75b6-cb16-4c61-98af-7ecdba97ec81\",\"8b4e44b2-92c2-4e78-8078-0d3db2babbab\"]},\"pages\":[{\"id\":\"250bd1b4-1ee8-464f-9b7a-522b25bc4fea\",\"kind\":\"marketing\",\"title\":\"从这里开始协作\"},{\"id\":\"82e2e8b3-9e4c-4d27-b427-8383a06e1dec\",\"kind\":\"listing\",\"title\":\"协作手册\"}]},\"presetId\":\"minimal-saas\"}",
+      "signature": "[{\"kind\":\"marketing\",\"root\":{\"children\":[{\"children\":[{\"children\":[],\"component\":\"SiteHeader\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}},{\"children\":[{\"children\":[],\"component\":\"Hero\",\"overrides\":{},\"props\":{\"composition\":\"stack\"},\"style\":{\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{},\"props\":{},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{},\"props\":{},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{\"mobile\":{\"padding\":16}},\"props\":{},\"style\":{\"gap\":24,\"padding\":24,\"widthMode\":\"fill\"}}},{\"kind\":\"listing\",\"root\":{\"children\":[{\"children\":[{\"children\":[{\"children\":[],\"component\":\"SiteHeader\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{\"mobile\":{\"widthMode\":\"fill\"},\"tablet\":{\"widthMode\":\"fill\"}},\"props\":{},\"style\":{\"gap\":24,\"width\":240,\"widthMode\":\"fixed\"}},{\"children\":[{\"children\":[],\"component\":\"ArticleList\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{},\"props\":{},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}}],\"component\":\"layout.row\",\"overrides\":{},\"props\":{},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{\"mobile\":{\"padding\":16}},\"props\":{},\"style\":{\"gap\":24,\"padding\":24,\"widthMode\":\"fill\"}}}]",
+      "explanation": [
+        "从这里开始协作：导航置顶，首屏上下排列。\n协作手册：导航侧置。",
+        "所有启用条目保留原文案与演示数据；手机主区优先，分栏降为单列。"
+      ],
+      "doc": {
+        "id": "42b73680-7688-4387-92cd-c1a7898627dd-candidate-35350d23bpc39-1-1-doc",
+        "revision": 0,
+        "presetId": "minimal-saas",
+        "sourceCart": [
+          {
+            "componentId": "Hero",
+            "variantId": "default",
+            "props": {
+              "title": "把界面想法变成可用的起点",
+              "description": "浏览真实组件，先体验，再选择。",
+              "composition": "split"
+            },
+            "id": "28c4f80b-567b-41a2-b5da-bad6bd08c1d7"
+          },
+          {
+            "componentId": "ArticleList",
+            "variantId": "default",
+            "props": {
+              "title": "最近的界面笔记"
+            },
+            "id": "48bc75b6-cb16-4c61-98af-7ecdba97ec81"
+          },
+          {
+            "componentId": "SiteHeader",
+            "variantId": "default",
+            "props": {
+              "title": "界面笔记"
+            },
+            "id": "8b4e44b2-92c2-4e78-8078-0d3db2babbab"
+          }
+        ],
+        "pages": [
+          {
+            "id": "250bd1b4-1ee8-464f-9b7a-522b25bc4fea",
+            "title": "从这里开始协作",
+            "kind": "marketing",
+            "rootNodeId": "node-4"
+          },
+          {
+            "id": "82e2e8b3-9e4c-4d27-b427-8383a06e1dec",
+            "title": "协作手册",
+            "kind": "listing",
+            "rootNodeId": "node-10"
+          }
+        ],
+        "nodes": {
+          "node-0": {
+            "id": "node-0",
+            "componentId": "SiteHeader",
+            "sourceCartId": "8b4e44b2-92c2-4e78-8078-0d3db2babbab",
+            "props": {
+              "title": "界面笔记"
+            },
+            "children": [],
+            "style": {
+              "widthMode": "fill"
+            },
+            "overrides": {}
+          },
+          "node-1": {
+            "id": "node-1",
+            "componentId": "Hero",
+            "sourceCartId": "28c4f80b-567b-41a2-b5da-bad6bd08c1d7",
+            "props": {
+              "title": "把界面想法变成可用的起点",
+              "description": "浏览真实组件，先体验，再选择。",
+              "composition": "stack"
+            },
+            "children": [],
+            "style": {
+              "widthMode": "fill"
+            },
+            "overrides": {}
+          },
+          "node-2": {
+            "id": "node-2",
+            "componentId": "layout.column",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-1"
+            ],
+            "style": {
+              "widthMode": "fill",
+              "gap": 24
+            },
+            "overrides": {}
+          },
+          "node-3": {
+            "id": "node-3",
+            "componentId": "layout.column",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-0",
+              "node-2"
+            ],
+            "style": {
+              "widthMode": "fill",
+              "gap": 24
+            },
+            "overrides": {}
+          },
+          "node-4": {
+            "id": "node-4",
+            "componentId": "layout.column",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-3"
+            ],
+            "style": {
+              "widthMode": "fill",
+              "gap": 24,
+              "padding": 24
+            },
+            "overrides": {
+              "mobile": {
+                "padding": 16
+              }
+            }
+          },
+          "node-5": {
+            "id": "node-5",
+            "componentId": "SiteHeader",
+            "sourceCartId": "8b4e44b2-92c2-4e78-8078-0d3db2babbab",
+            "props": {
+              "title": "界面笔记"
+            },
+            "children": [],
+            "style": {
+              "widthMode": "fill"
+            },
+            "overrides": {}
+          },
+          "node-6": {
+            "id": "node-6",
+            "componentId": "ArticleList",
+            "sourceCartId": "48bc75b6-cb16-4c61-98af-7ecdba97ec81",
+            "props": {
+              "title": "最近的界面笔记"
+            },
+            "children": [],
+            "style": {
+              "widthMode": "fill"
+            },
+            "overrides": {}
+          },
+          "node-7": {
+            "id": "node-7",
+            "componentId": "layout.column",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-6"
+            ],
+            "style": {
+              "widthMode": "fill",
+              "gap": 24
+            },
+            "overrides": {}
+          },
+          "node-8": {
+            "id": "node-8",
+            "componentId": "layout.column",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-5"
+            ],
+            "style": {
+              "widthMode": "fixed",
+              "width": 240,
+              "gap": 24
+            },
+            "overrides": {
+              "tablet": {
+                "widthMode": "fill"
+              },
+              "mobile": {
+                "widthMode": "fill"
+              }
+            }
+          },
+          "node-9": {
+            "id": "node-9",
+            "componentId": "layout.row",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-8",
+              "node-7"
+            ],
+            "style": {
+              "widthMode": "fill",
+              "gap": 24
+            },
+            "overrides": {}
+          },
+          "node-10": {
+            "id": "node-10",
+            "componentId": "layout.column",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-9"
+            ],
+            "style": {
+              "widthMode": "fill",
+              "gap": 24,
+              "padding": 24
+            },
+            "overrides": {
+              "mobile": {
+                "padding": 16
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "42b73680-7688-4387-92cd-c1a7898627dd-candidate-35350d23bpc39-1-10",
+      "seed": 1,
+      "inputKey": "{\"alternatives\":{},\"cart\":[{\"componentId\":\"Hero\",\"id\":\"28c4f80b-567b-41a2-b5da-bad6bd08c1d7\",\"props\":{\"composition\":\"split\",\"description\":\"浏览真实组件，先体验，再选择。\",\"title\":\"把界面想法变成可用的起点\"},\"variantId\":\"default\"},{\"componentId\":\"ArticleList\",\"id\":\"48bc75b6-cb16-4c61-98af-7ecdba97ec81\",\"props\":{\"title\":\"最近的界面笔记\"},\"variantId\":\"default\"},{\"componentId\":\"SiteHeader\",\"id\":\"8b4e44b2-92c2-4e78-8078-0d3db2babbab\",\"props\":{\"title\":\"界面笔记\"},\"variantId\":\"default\"}],\"pagePlan\":{\"assignments\":{\"250bd1b4-1ee8-464f-9b7a-522b25bc4fea\":[\"28c4f80b-567b-41a2-b5da-bad6bd08c1d7\",\"8b4e44b2-92c2-4e78-8078-0d3db2babbab\"],\"82e2e8b3-9e4c-4d27-b427-8383a06e1dec\":[\"48bc75b6-cb16-4c61-98af-7ecdba97ec81\",\"8b4e44b2-92c2-4e78-8078-0d3db2babbab\"]},\"pages\":[{\"id\":\"250bd1b4-1ee8-464f-9b7a-522b25bc4fea\",\"kind\":\"marketing\",\"title\":\"从这里开始协作\"},{\"id\":\"82e2e8b3-9e4c-4d27-b427-8383a06e1dec\",\"kind\":\"listing\",\"title\":\"协作手册\"}]},\"presetId\":\"minimal-saas\"}",
+      "signature": "[{\"kind\":\"marketing\",\"root\":{\"children\":[{\"children\":[{\"children\":[{\"children\":[],\"component\":\"SiteHeader\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{\"mobile\":{\"widthMode\":\"fill\"},\"tablet\":{\"widthMode\":\"fill\"}},\"props\":{},\"style\":{\"gap\":24,\"width\":240,\"widthMode\":\"fixed\"}},{\"children\":[{\"children\":[],\"component\":\"Hero\",\"overrides\":{},\"props\":{\"composition\":\"media-text\"},\"style\":{\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{},\"props\":{},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}}],\"component\":\"layout.row\",\"overrides\":{},\"props\":{},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{\"mobile\":{\"padding\":16}},\"props\":{},\"style\":{\"gap\":24,\"padding\":24,\"widthMode\":\"fill\"}}},{\"kind\":\"listing\",\"root\":{\"children\":[{\"children\":[{\"children\":[],\"component\":\"SiteHeader\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}},{\"children\":[{\"children\":[],\"component\":\"ArticleList\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{},\"props\":{},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{},\"props\":{},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{\"mobile\":{\"padding\":16}},\"props\":{},\"style\":{\"gap\":24,\"padding\":24,\"widthMode\":\"fill\"}}}]",
+      "explanation": [
+        "从这里开始协作：导航侧置，首屏媒体在前。\n协作手册：导航置顶。",
+        "所有启用条目保留原文案与演示数据；手机主区优先，分栏降为单列。"
+      ],
+      "doc": {
+        "id": "42b73680-7688-4387-92cd-c1a7898627dd-candidate-35350d23bpc39-1-10-doc",
+        "revision": 0,
+        "presetId": "minimal-saas",
+        "sourceCart": [
+          {
+            "componentId": "Hero",
+            "variantId": "default",
+            "props": {
+              "title": "把界面想法变成可用的起点",
+              "description": "浏览真实组件，先体验，再选择。",
+              "composition": "split"
+            },
+            "id": "28c4f80b-567b-41a2-b5da-bad6bd08c1d7"
+          },
+          {
+            "componentId": "ArticleList",
+            "variantId": "default",
+            "props": {
+              "title": "最近的界面笔记"
+            },
+            "id": "48bc75b6-cb16-4c61-98af-7ecdba97ec81"
+          },
+          {
+            "componentId": "SiteHeader",
+            "variantId": "default",
+            "props": {
+              "title": "界面笔记"
+            },
+            "id": "8b4e44b2-92c2-4e78-8078-0d3db2babbab"
+          }
+        ],
+        "pages": [
+          {
+            "id": "250bd1b4-1ee8-464f-9b7a-522b25bc4fea",
+            "title": "从这里开始协作",
+            "kind": "marketing",
+            "rootNodeId": "node-5"
+          },
+          {
+            "id": "82e2e8b3-9e4c-4d27-b427-8383a06e1dec",
+            "title": "协作手册",
+            "kind": "listing",
+            "rootNodeId": "node-10"
+          }
+        ],
+        "nodes": {
+          "node-0": {
+            "id": "node-0",
+            "componentId": "SiteHeader",
+            "sourceCartId": "8b4e44b2-92c2-4e78-8078-0d3db2babbab",
+            "props": {
+              "title": "界面笔记"
+            },
+            "children": [],
+            "style": {
+              "widthMode": "fill"
+            },
+            "overrides": {}
+          },
+          "node-1": {
+            "id": "node-1",
+            "componentId": "Hero",
+            "sourceCartId": "28c4f80b-567b-41a2-b5da-bad6bd08c1d7",
+            "props": {
+              "title": "把界面想法变成可用的起点",
+              "description": "浏览真实组件，先体验，再选择。",
+              "composition": "media-text"
+            },
+            "children": [],
+            "style": {
+              "widthMode": "fill"
+            },
+            "overrides": {}
+          },
+          "node-2": {
+            "id": "node-2",
+            "componentId": "layout.column",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-1"
+            ],
+            "style": {
+              "widthMode": "fill",
+              "gap": 24
+            },
+            "overrides": {}
+          },
+          "node-3": {
+            "id": "node-3",
+            "componentId": "layout.column",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-0"
+            ],
+            "style": {
+              "widthMode": "fixed",
+              "width": 240,
+              "gap": 24
+            },
+            "overrides": {
+              "tablet": {
+                "widthMode": "fill"
+              },
+              "mobile": {
+                "widthMode": "fill"
+              }
+            }
+          },
+          "node-4": {
+            "id": "node-4",
+            "componentId": "layout.row",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-3",
+              "node-2"
+            ],
+            "style": {
+              "widthMode": "fill",
+              "gap": 24
+            },
+            "overrides": {}
+          },
+          "node-5": {
+            "id": "node-5",
+            "componentId": "layout.column",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-4"
+            ],
+            "style": {
+              "widthMode": "fill",
+              "gap": 24,
+              "padding": 24
+            },
+            "overrides": {
+              "mobile": {
+                "padding": 16
+              }
+            }
+          },
+          "node-6": {
+            "id": "node-6",
+            "componentId": "SiteHeader",
+            "sourceCartId": "8b4e44b2-92c2-4e78-8078-0d3db2babbab",
+            "props": {
+              "title": "界面笔记"
+            },
+            "children": [],
+            "style": {
+              "widthMode": "fill"
+            },
+            "overrides": {}
+          },
+          "node-7": {
+            "id": "node-7",
+            "componentId": "ArticleList",
+            "sourceCartId": "48bc75b6-cb16-4c61-98af-7ecdba97ec81",
+            "props": {
+              "title": "最近的界面笔记"
+            },
+            "children": [],
+            "style": {
+              "widthMode": "fill"
+            },
+            "overrides": {}
+          },
+          "node-8": {
+            "id": "node-8",
+            "componentId": "layout.column",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-7"
+            ],
+            "style": {
+              "widthMode": "fill",
+              "gap": 24
+            },
+            "overrides": {}
+          },
+          "node-9": {
+            "id": "node-9",
+            "componentId": "layout.column",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-6",
+              "node-8"
+            ],
+            "style": {
+              "widthMode": "fill",
+              "gap": 24
+            },
+            "overrides": {}
+          },
+          "node-10": {
+            "id": "node-10",
+            "componentId": "layout.column",
+            "sourceCartId": null,
+            "props": {},
+            "children": [
+              "node-9"
+            ],
+            "style": {
+              "widthMode": "fill",
+              "gap": 24,
+              "padding": 24
+            },
+            "overrides": {
+              "mobile": {
+                "padding": 16
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "generationHistory": [
+    {
+      "inputKey": "{\"alternatives\":{},\"cart\":[{\"componentId\":\"Hero\",\"id\":\"28c4f80b-567b-41a2-b5da-bad6bd08c1d7\",\"props\":{\"composition\":\"split\",\"description\":\"浏览真实组件，先体验，再选择。\",\"title\":\"把界面想法变成可用的起点\"},\"variantId\":\"default\"},{\"componentId\":\"ArticleList\",\"id\":\"48bc75b6-cb16-4c61-98af-7ecdba97ec81\",\"props\":{\"title\":\"最近的界面笔记\"},\"variantId\":\"default\"},{\"componentId\":\"SiteHeader\",\"id\":\"8b4e44b2-92c2-4e78-8078-0d3db2babbab\",\"props\":{\"title\":\"界面笔记\"},\"variantId\":\"default\"}],\"pagePlan\":{\"assignments\":{\"250bd1b4-1ee8-464f-9b7a-522b25bc4fea\":[\"28c4f80b-567b-41a2-b5da-bad6bd08c1d7\",\"8b4e44b2-92c2-4e78-8078-0d3db2babbab\"],\"82e2e8b3-9e4c-4d27-b427-8383a06e1dec\":[\"48bc75b6-cb16-4c61-98af-7ecdba97ec81\",\"8b4e44b2-92c2-4e78-8078-0d3db2babbab\"]},\"pages\":[{\"id\":\"250bd1b4-1ee8-464f-9b7a-522b25bc4fea\",\"kind\":\"marketing\",\"title\":\"从这里开始协作\"},{\"id\":\"82e2e8b3-9e4c-4d27-b427-8383a06e1dec\",\"kind\":\"listing\",\"title\":\"协作手册\"}]},\"presetId\":\"minimal-saas\"}",
+      "signatures": [
+        "[{\"kind\":\"marketing\",\"root\":{\"children\":[{\"children\":[{\"children\":[{\"children\":[],\"component\":\"SiteHeader\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{\"mobile\":{\"widthMode\":\"fill\"},\"tablet\":{\"widthMode\":\"fill\"}},\"props\":{},\"style\":{\"gap\":24,\"width\":240,\"widthMode\":\"fixed\"}},{\"children\":[{\"children\":[],\"component\":\"Hero\",\"overrides\":{},\"props\":{\"composition\":\"split\"},\"style\":{\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{},\"props\":{},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}}],\"component\":\"layout.row\",\"overrides\":{},\"props\":{},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{\"mobile\":{\"padding\":16}},\"props\":{},\"style\":{\"gap\":24,\"padding\":24,\"widthMode\":\"fill\"}}},{\"kind\":\"listing\",\"root\":{\"children\":[{\"children\":[{\"children\":[{\"children\":[],\"component\":\"SiteHeader\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{\"mobile\":{\"widthMode\":\"fill\"},\"tablet\":{\"widthMode\":\"fill\"}},\"props\":{},\"style\":{\"gap\":24,\"width\":240,\"widthMode\":\"fixed\"}},{\"children\":[{\"children\":[],\"component\":\"ArticleList\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{},\"props\":{},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}}],\"component\":\"layout.row\",\"overrides\":{},\"props\":{},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{\"mobile\":{\"padding\":16}},\"props\":{},\"style\":{\"gap\":24,\"padding\":24,\"widthMode\":\"fill\"}}}]",
+        "[{\"kind\":\"marketing\",\"root\":{\"children\":[{\"children\":[{\"children\":[],\"component\":\"SiteHeader\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}},{\"children\":[{\"children\":[],\"component\":\"Hero\",\"overrides\":{},\"props\":{\"composition\":\"stack\"},\"style\":{\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{},\"props\":{},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{},\"props\":{},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{\"mobile\":{\"padding\":16}},\"props\":{},\"style\":{\"gap\":24,\"padding\":24,\"widthMode\":\"fill\"}}},{\"kind\":\"listing\",\"root\":{\"children\":[{\"children\":[{\"children\":[{\"children\":[],\"component\":\"SiteHeader\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{\"mobile\":{\"widthMode\":\"fill\"},\"tablet\":{\"widthMode\":\"fill\"}},\"props\":{},\"style\":{\"gap\":24,\"width\":240,\"widthMode\":\"fixed\"}},{\"children\":[{\"children\":[],\"component\":\"ArticleList\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{},\"props\":{},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}}],\"component\":\"layout.row\",\"overrides\":{},\"props\":{},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{\"mobile\":{\"padding\":16}},\"props\":{},\"style\":{\"gap\":24,\"padding\":24,\"widthMode\":\"fill\"}}}]",
+        "[{\"kind\":\"marketing\",\"root\":{\"children\":[{\"children\":[{\"children\":[{\"children\":[],\"component\":\"SiteHeader\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{\"mobile\":{\"widthMode\":\"fill\"},\"tablet\":{\"widthMode\":\"fill\"}},\"props\":{},\"style\":{\"gap\":24,\"width\":240,\"widthMode\":\"fixed\"}},{\"children\":[{\"children\":[],\"component\":\"Hero\",\"overrides\":{},\"props\":{\"composition\":\"media-text\"},\"style\":{\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{},\"props\":{},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}}],\"component\":\"layout.row\",\"overrides\":{},\"props\":{},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{\"mobile\":{\"padding\":16}},\"props\":{},\"style\":{\"gap\":24,\"padding\":24,\"widthMode\":\"fill\"}}},{\"kind\":\"listing\",\"root\":{\"children\":[{\"children\":[{\"children\":[],\"component\":\"SiteHeader\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}},{\"children\":[{\"children\":[],\"component\":\"ArticleList\",\"overrides\":{},\"props\":{},\"style\":{\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{},\"props\":{},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{},\"props\":{},\"style\":{\"gap\":24,\"widthMode\":\"fill\"}}],\"component\":\"layout.column\",\"overrides\":{\"mobile\":{\"padding\":16}},\"props\":{},\"style\":{\"gap\":24,\"padding\":24,\"widthMode\":\"fill\"}}}]"
+      ]
+    }
+  ],
+  "workingDoc": {
+    "id": "42b73680-7688-4387-92cd-c1a7898627dd-working-42b73680-7688-4387-92cd-c1a7898627dd-candidate-35350d23bpc39-1-9",
+    "revision": 35,
+    "presetId": "minimal-saas",
+    "sourceCart": [
+      {
+        "componentId": "Hero",
+        "variantId": "default",
+        "props": {
+          "title": "把界面想法变成可用的起点",
+          "description": "浏览真实组件，先体验，再选择。",
+          "composition": "split"
+        },
+        "id": "28c4f80b-567b-41a2-b5da-bad6bd08c1d7"
+      },
+      {
+        "componentId": "ArticleList",
+        "variantId": "default",
+        "props": {
+          "title": "最近的界面笔记"
+        },
+        "id": "48bc75b6-cb16-4c61-98af-7ecdba97ec81"
+      },
+      {
+        "componentId": "SiteHeader",
+        "variantId": "default",
+        "props": {
+          "title": "界面笔记"
+        },
+        "id": "8b4e44b2-92c2-4e78-8078-0d3db2babbab"
+      },
+      {
+        "id": "8825c1d4-86ab-4c06-ba3a-b4c9990fbf7b",
+        "componentId": "magicui/grid-pattern",
+        "variantId": "default",
+        "props": {
+          "title": "让内容先被看见",
+          "description": "给页面一个清晰的起点，让细节留在背景里。",
+          "spacing": 32
+        }
+      },
+      {
+        "id": "82766934-67c5-487d-b6b3-9e83688918e4",
+        "componentId": "magicui/grid-pattern",
+        "variantId": "default",
+        "props": {
+          "title": "让内容先被看见",
+          "description": "给页面一个清晰的起点，让细节留在背景里。",
+          "spacing": 32
+        }
+      }
+    ],
+    "pages": [
+      {
+        "id": "250bd1b4-1ee8-464f-9b7a-522b25bc4fea",
+        "title": "从这里开始协作",
+        "kind": "marketing",
+        "rootNodeId": "node-5"
+      },
+      {
+        "id": "82e2e8b3-9e4c-4d27-b427-8383a06e1dec",
+        "title": "协作手册",
+        "kind": "listing",
+        "rootNodeId": "node-11"
+      }
+    ],
+    "nodes": {
+      "node-0": {
+        "id": "node-0",
+        "componentId": "SiteHeader",
+        "sourceCartId": "8b4e44b2-92c2-4e78-8078-0d3db2babbab",
+        "props": {
+          "title": "灯塔团队知识库",
+          "nav1Label": "首页",
+          "nav1PageId": "250bd1b4-1ee8-464f-9b7a-522b25bc4fea",
+          "nav2Label": "协作手册",
+          "nav2PageId": "82e2e8b3-9e4c-4d27-b427-8383a06e1dec"
+        },
+        "children": [],
+        "style": {
+          "widthMode": "fill"
+        },
+        "overrides": {}
+      },
+      "node-2": {
+        "id": "node-2",
+        "componentId": "layout.column",
+        "sourceCartId": null,
+        "props": {},
+        "children": [
+          "8825c1d4-86ab-4c06-ba3a-b4c9990fbf7b-node",
+          "48bc75b6-cb16-4c61-98af-7ecdba97ec81-node"
+        ],
+        "style": {
+          "widthMode": "fill",
+          "gap": 24
+        },
+        "overrides": {}
+      },
+      "node-3": {
+        "id": "node-3",
+        "componentId": "layout.column",
+        "sourceCartId": null,
+        "props": {},
+        "children": [
+          "node-0"
+        ],
+        "style": {
+          "widthMode": "fixed",
+          "width": 240,
+          "gap": 24
+        },
+        "overrides": {
+          "tablet": {
+            "widthMode": "fill"
+          },
+          "mobile": {
+            "widthMode": "fill"
+          }
+        }
+      },
+      "node-4": {
+        "id": "node-4",
+        "componentId": "layout.row",
+        "sourceCartId": null,
+        "props": {},
+        "children": [
+          "node-3",
+          "node-2"
+        ],
+        "style": {
+          "widthMode": "fill",
+          "gap": 24
+        },
+        "overrides": {}
+      },
+      "node-5": {
+        "id": "node-5",
+        "componentId": "layout.column",
+        "sourceCartId": null,
+        "props": {},
+        "children": [
+          "node-4"
+        ],
+        "style": {
+          "widthMode": "fill",
+          "gap": 24,
+          "padding": 24
+        },
+        "overrides": {
+          "mobile": {
+            "padding": 16
+          }
+        }
+      },
+      "node-6": {
+        "id": "node-6",
+        "componentId": "SiteHeader",
+        "sourceCartId": "8b4e44b2-92c2-4e78-8078-0d3db2babbab",
+        "props": {
+          "title": "灯塔团队知识库",
+          "nav1Label": "首页",
+          "nav1PageId": "250bd1b4-1ee8-464f-9b7a-522b25bc4fea",
+          "nav2Label": "协作手册",
+          "nav2PageId": "82e2e8b3-9e4c-4d27-b427-8383a06e1dec"
+        },
+        "children": [],
+        "style": {
+          "widthMode": "fill"
+        },
+        "overrides": {}
+      },
+      "node-7": {
+        "id": "node-7",
+        "componentId": "ArticleList",
+        "sourceCartId": "48bc75b6-cb16-4c61-98af-7ecdba97ec81",
+        "props": {
+          "title": "从三篇短文开始",
+          "article1Title": "新成员的第一周",
+          "article1Summary": "先申请协作空间权限，读本周目标，再约导师确认第一项任务。",
+          "article2Title": "周会如何收敛成行动",
+          "article2Summary": "每条决定只记一个负责人、一个截止日期；会后把它补到项目看板。",
+          "article3Title": "怎样记录一次技术决策",
+          "article3Summary": "用一页写清背景、备选、决定和复查日期；把原始讨论链接留在末尾。"
+        },
+        "children": [],
+        "style": {
+          "widthMode": "fill"
+        },
+        "overrides": {}
+      },
+      "node-8": {
+        "id": "node-8",
+        "componentId": "layout.column",
+        "sourceCartId": null,
+        "props": {},
+        "children": [
+          "82766934-67c5-487d-b6b3-9e83688918e4-node",
+          "node-7"
+        ],
+        "style": {
+          "widthMode": "fill",
+          "gap": 24
+        },
+        "overrides": {}
+      },
+      "node-9": {
+        "id": "node-9",
+        "componentId": "layout.column",
+        "sourceCartId": null,
+        "props": {},
+        "children": [
+          "node-6"
+        ],
+        "style": {
+          "widthMode": "fixed",
+          "width": 240,
+          "gap": 24
+        },
+        "overrides": {
+          "tablet": {
+            "widthMode": "fill"
+          },
+          "mobile": {
+            "widthMode": "fill"
+          }
+        }
+      },
+      "node-10": {
+        "id": "node-10",
+        "componentId": "layout.row",
+        "sourceCartId": null,
+        "props": {},
+        "children": [
+          "node-9",
+          "node-8"
+        ],
+        "style": {
+          "widthMode": "fill",
+          "gap": 24
+        },
+        "overrides": {}
+      },
+      "node-11": {
+        "id": "node-11",
+        "componentId": "layout.column",
+        "sourceCartId": null,
+        "props": {},
+        "children": [
+          "node-10"
+        ],
+        "style": {
+          "widthMode": "fill",
+          "gap": 24,
+          "padding": 24
+        },
+        "overrides": {
+          "mobile": {
+            "padding": 16
+          }
+        }
+      },
+      "8825c1d4-86ab-4c06-ba3a-b4c9990fbf7b-node": {
+        "id": "8825c1d4-86ab-4c06-ba3a-b4c9990fbf7b-node",
+        "componentId": "magicui/grid-pattern",
+        "sourceCartId": "8825c1d4-86ab-4c06-ba3a-b4c9990fbf7b",
+        "props": {
+          "title": "把做过的事，变成团队的经验",
+          "description": "欢迎加入灯塔团队。先完成下面三步，再到「协作手册」了解新人上手、周会与工程决策。",
+          "spacing": 32
+        },
+        "children": [],
+        "style": {},
+        "overrides": {}
+      },
+      "48bc75b6-cb16-4c61-98af-7ecdba97ec81-node": {
+        "id": "48bc75b6-cb16-4c61-98af-7ecdba97ec81-node",
+        "componentId": "ArticleList",
+        "sourceCartId": "48bc75b6-cb16-4c61-98af-7ecdba97ec81",
+        "props": {
+          "title": "第一次到这里？",
+          "article1Title": "第 1 步 · 申请访问",
+          "article1Summary": "向项目负责人申请协作空间和代码仓库的权限。不要共用别人的账号。",
+          "article2Title": "第 2 步 · 对齐本周目标",
+          "article2Summary": "看项目看板上的本周优先项，确认你的任务、配合人和交付时间。",
+          "article3Title": "第 3 步 · 留下一条可复用记录",
+          "article3Summary": "把第一次遇到的问题与解决办法记下来，下一位同事就不用再问一遍。"
+        },
+        "children": [],
+        "style": {},
+        "overrides": {}
+      },
+      "82766934-67c5-487d-b6b3-9e83688918e4-node": {
+        "id": "82766934-67c5-487d-b6b3-9e83688918e4-node",
+        "componentId": "magicui/grid-pattern",
+        "sourceCartId": "82766934-67c5-487d-b6b3-9e83688918e4",
+        "props": {
+          "title": "把协作说清楚",
+          "description": "给新同事，也给忙碌的老同事。一篇解决一个真正会遇到的问题。",
+          "spacing": 40
+        },
+        "children": [],
+        "style": {},
+        "overrides": {}
+      }
+    }
+  },
+  "sourceVariantId": "42b73680-7688-4387-92cd-c1a7898627dd-candidate-35350d23bpc39-1-9"
+}

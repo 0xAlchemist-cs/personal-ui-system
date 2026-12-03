@@ -1,5 +1,7 @@
 import { expect, expectFocusTrapped, expectHorizontallyContained, test } from './fixtures';
 
+test.use({ entryPath: '/#/examples/members' });
+
 test('narrow navigation traps focus and restores its trigger; the table supports local keyboard scrolling', async ({ page }) => {
   const trigger = page.getByRole('button', { name: '打开工作台导航', exact: true });
   await expectHorizontallyContained(trigger);

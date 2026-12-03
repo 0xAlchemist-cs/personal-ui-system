@@ -1,0 +1,67 @@
+[
+  {
+    "id": "magicui/text-reveal",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {
+          "before": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "after": [
+            "1",
+            "1",
+            "0.944444",
+            "0",
+            "0"
+          ],
+          "scrollY": 700
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "text-reveal-no-preference.png",
+        "capturedAt": "2026-11-06T12:02:55.481Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 600
+        },
+        "errors": [],
+        "externalRequests": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {},
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "text-reveal-reduce.png",
+        "capturedAt": "2026-11-06T12:02:56.333Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 600
+        },
+        "errors": [],
+        "externalRequests": []
+      }
+    ]
+  }
+]

@@ -1,0 +1,572 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "StudioProject 1.0",
+  "description": "Static shape; parseProject additionally checks registry props/variants, IDs, references, tree ownership and effective dimensions.",
+  "type": "object",
+  "properties": {
+    "kind": {
+      "const": "personal-ui-studio"
+    },
+    "schemaVersion": {
+      "const": "1.0"
+    },
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "title": {
+      "type": "string"
+    },
+    "purpose": {
+      "type": "string"
+    },
+    "targetStack": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "framework": {
+              "type": "string",
+              "minLength": 1
+            },
+            "language": {
+              "type": "string",
+              "minLength": 1
+            },
+            "ui": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "framework",
+            "language",
+            "ui"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "presetId": {
+      "$ref": "#/$defs/preset"
+    },
+    "cart": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/cartItem"
+      }
+    },
+    "pagePlan": {
+      "type": "object",
+      "properties": {
+        "pages": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/page"
+          }
+        },
+        "assignments": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      },
+      "required": [
+        "pages",
+        "assignments"
+      ],
+      "additionalProperties": false
+    },
+    "planConfirmed": {
+      "type": "boolean"
+    },
+    "candidates": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/candidate"
+      }
+    },
+    "generationHistory": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "inputKey": {
+            "type": "string",
+            "minLength": 1
+          },
+          "signatures": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "required": [
+          "inputKey",
+          "signatures"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "workingDoc": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "$ref": "#/$defs/doc"
+        }
+      ]
+    },
+    "sourceVariantId": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "string",
+          "minLength": 1
+        }
+      ]
+    }
+  },
+  "required": [
+    "kind",
+    "schemaVersion",
+    "id",
+    "title",
+    "purpose",
+    "targetStack",
+    "presetId",
+    "cart",
+    "pagePlan",
+    "planConfirmed",
+    "candidates",
+    "generationHistory",
+    "workingDoc",
+    "sourceVariantId"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "json": {
+      "oneOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "boolean"
+        },
+        {
+          "type": "number"
+        },
+        {
+          "type": "string"
+        },
+        {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/json"
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/json"
+          }
+        }
+      ]
+    },
+    "props": {
+      "type": "object",
+      "additionalProperties": {
+        "$ref": "#/$defs/json"
+      }
+    },
+    "preset": {
+      "enum": [
+        "minimal-saas",
+        "developer-editorial",
+        "enterprise-data"
+      ]
+    },
+    "pageKind": {
+      "enum": [
+        "marketing",
+        "article",
+        "listing",
+        "detail",
+        "account",
+        "dashboard"
+      ]
+    },
+    "paint": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "token"
+            },
+            "name": {
+              "enum": [
+                "color.canvas",
+                "color.surface",
+                "color.elevated",
+                "color.text",
+                "color.muted",
+                "color.border",
+                "color.controlBorder",
+                "color.accent",
+                "color.accentHover",
+                "color.onAccent",
+                "color.accentSubtle",
+                "color.focus",
+                "color.success",
+                "color.successBackground",
+                "color.warning",
+                "color.warningBackground",
+                "color.error",
+                "color.errorBackground"
+              ]
+            }
+          },
+          "required": [
+            "kind",
+            "name"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "hex"
+            },
+            "value": {
+              "type": "string",
+              "pattern": "^#[0-9a-fA-F]{6}$"
+            }
+          },
+          "required": [
+            "kind",
+            "value"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "style": {
+      "type": "object",
+      "properties": {
+        "widthMode": {
+          "enum": [
+            "auto",
+            "fill",
+            "fixed"
+          ]
+        },
+        "heightMode": {
+          "enum": [
+            "auto",
+            "fixed"
+          ]
+        },
+        "fontFamily": {
+          "enum": [
+            "ui",
+            "heading",
+            "mono"
+          ]
+        },
+        "fontWeight": {
+          "enum": [
+            400,
+            500,
+            600,
+            700
+          ]
+        },
+        "position": {
+          "enum": [
+            "flow",
+            "free"
+          ]
+        },
+        "color": {
+          "$ref": "#/$defs/paint"
+        },
+        "background": {
+          "$ref": "#/$defs/paint"
+        },
+        "x": {
+          "type": "number"
+        },
+        "y": {
+          "type": "number"
+        },
+        "gap": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 96
+        },
+        "padding": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 96
+        },
+        "radius": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 48
+        },
+        "fontSize": {
+          "type": "number",
+          "minimum": 12,
+          "maximum": 96
+        },
+        "width": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "height": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    },
+    "cartItem": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "componentId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "variantId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "props": {
+          "$ref": "#/$defs/props"
+        }
+      },
+      "required": [
+        "id",
+        "componentId",
+        "variantId",
+        "props"
+      ],
+      "additionalProperties": false
+    },
+    "node": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "componentId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sourceCartId": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "props": {
+          "$ref": "#/$defs/props"
+        },
+        "children": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "style": {
+          "$ref": "#/$defs/style"
+        },
+        "overrides": {
+          "type": "object",
+          "properties": {
+            "desktop": {
+              "$ref": "#/$defs/style"
+            },
+            "tablet": {
+              "$ref": "#/$defs/style"
+            },
+            "mobile": {
+              "$ref": "#/$defs/style"
+            }
+          },
+          "required": [],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "id",
+        "componentId",
+        "sourceCartId",
+        "props",
+        "children",
+        "style",
+        "overrides"
+      ],
+      "additionalProperties": false
+    },
+    "page": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "title": {
+          "type": "string"
+        },
+        "kind": {
+          "$ref": "#/$defs/pageKind"
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "kind"
+      ],
+      "additionalProperties": false
+    },
+    "designPage": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "title": {
+          "type": "string"
+        },
+        "kind": {
+          "$ref": "#/$defs/pageKind"
+        },
+        "rootNodeId": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "kind",
+        "rootNodeId"
+      ],
+      "additionalProperties": false
+    },
+    "doc": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "presetId": {
+          "$ref": "#/$defs/preset"
+        },
+        "sourceCart": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/cartItem"
+          }
+        },
+        "pages": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/designPage"
+          }
+        },
+        "nodes": {
+          "type": "object",
+          "propertyNames": {
+            "type": "string",
+            "minLength": 1
+          },
+          "additionalProperties": {
+            "$ref": "#/$defs/node"
+          }
+        }
+      },
+      "required": [
+        "id",
+        "revision",
+        "presetId",
+        "sourceCart",
+        "pages",
+        "nodes"
+      ],
+      "additionalProperties": false
+    },
+    "candidate": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "inputKey": {
+          "type": "string",
+          "minLength": 1
+        },
+        "seed": {
+          "type": "integer"
+        },
+        "signature": {
+          "type": "string",
+          "minLength": 1
+        },
+        "explanation": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "doc": {
+          "$ref": "#/$defs/doc"
+        }
+      },
+      "required": [
+        "id",
+        "inputKey",
+        "seed",
+        "signature",
+        "explanation",
+        "doc"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

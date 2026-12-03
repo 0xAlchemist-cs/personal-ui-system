@@ -1,0 +1,57 @@
+[
+  {
+    "id": "magicui/word-rotate",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {
+          "before": "设计",
+          "after": "构建"
+        },
+        "runningBefore": {
+          "raf": 1,
+          "intervals": 1
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "word-rotate-no-preference.png",
+        "capturedAt": "2026-11-06T11:33:32.614Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {
+          "before": "设计",
+          "after": "设计"
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "word-rotate-reduce.png",
+        "capturedAt": "2026-11-06T11:33:35.055Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      }
+    ]
+  }
+]

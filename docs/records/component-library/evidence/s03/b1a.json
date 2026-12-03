@@ -1,0 +1,6 @@
+{
+  "id": "B1a",
+  "parentGroup": "css-or-react",
+  "reason": "16项已读取的 React/CSS 闭包，不新增运行包或第三方素材；其余B1条目保留在batches.json并随后实施",
+  "slugs": ["grid-pattern", "hexagon-pattern", "striped-pattern", "interactive-grid-pattern", "noise-texture", "neon-gradient-card", "meteors", "ripple", "shimmer-button", "pulsating-button", "ripple-button", "animated-gradient-text", "animated-shiny-text", "shine-border", "rainbow-button", "kinetic-text"]
+}

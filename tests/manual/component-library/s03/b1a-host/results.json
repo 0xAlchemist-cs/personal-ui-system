@@ -1,0 +1,197 @@
+{
+  "results": [
+    {
+      "id": "magicui/grid-pattern",
+      "ready": true,
+      "promptCopied": true,
+      "cover": {
+        "width": 960,
+        "height": 600
+      },
+      "childDetached": true,
+      "focusRestored": true,
+      "filtersPreserved": true
+    },
+    {
+      "id": "magicui/hexagon-pattern",
+      "ready": true,
+      "promptCopied": true,
+      "cover": {
+        "width": 960,
+        "height": 600
+      },
+      "childDetached": true,
+      "focusRestored": true,
+      "filtersPreserved": true
+    },
+    {
+      "id": "magicui/striped-pattern",
+      "ready": true,
+      "promptCopied": true,
+      "cover": {
+        "width": 960,
+        "height": 600
+      },
+      "childDetached": true,
+      "focusRestored": true,
+      "filtersPreserved": true
+    },
+    {
+      "id": "magicui/interactive-grid-pattern",
+      "ready": true,
+      "promptCopied": true,
+      "cover": {
+        "width": 960,
+        "height": 600
+      },
+      "childDetached": true,
+      "focusRestored": true,
+      "filtersPreserved": true
+    },
+    {
+      "id": "magicui/noise-texture",
+      "ready": true,
+      "promptCopied": true,
+      "cover": {
+        "width": 960,
+        "height": 600
+      },
+      "childDetached": true,
+      "focusRestored": true,
+      "filtersPreserved": true
+    },
+    {
+      "id": "magicui/neon-gradient-card",
+      "ready": true,
+      "promptCopied": true,
+      "cover": {
+        "width": 960,
+        "height": 600
+      },
+      "childDetached": true,
+      "focusRestored": true,
+      "filtersPreserved": true
+    },
+    {
+      "id": "magicui/meteors",
+      "ready": true,
+      "promptCopied": true,
+      "cover": {
+        "width": 960,
+        "height": 600
+      },
+      "childDetached": true,
+      "focusRestored": true,
+      "filtersPreserved": true
+    },
+    {
+      "id": "magicui/ripple",
+      "ready": true,
+      "promptCopied": true,
+      "cover": {
+        "width": 960,
+        "height": 600
+      },
+      "childDetached": true,
+      "focusRestored": true,
+      "filtersPreserved": true
+    },
+    {
+      "id": "magicui/shimmer-button",
+      "ready": true,
+      "promptCopied": true,
+      "cover": {
+        "width": 960,
+        "height": 600
+      },
+      "childDetached": true,
+      "focusRestored": true,
+      "filtersPreserved": true
+    },
+    {
+      "id": "magicui/pulsating-button",
+      "ready": true,
+      "promptCopied": true,
+      "cover": {
+        "width": 960,
+        "height": 600
+      },
+      "childDetached": true,
+      "focusRestored": true,
+      "filtersPreserved": true
+    },
+    {
+      "id": "magicui/ripple-button",
+      "ready": true,
+      "promptCopied": true,
+      "cover": {
+        "width": 960,
+        "height": 600
+      },
+      "childDetached": true,
+      "focusRestored": true,
+      "filtersPreserved": true
+    },
+    {
+      "id": "magicui/animated-gradient-text",
+      "ready": true,
+      "promptCopied": true,
+      "cover": {
+        "width": 960,
+        "height": 600
+      },
+      "childDetached": true,
+      "focusRestored": true,
+      "filtersPreserved": true
+    },
+    {
+      "id": "magicui/animated-shiny-text",
+      "ready": true,
+      "promptCopied": true,
+      "cover": {
+        "width": 960,
+        "height": 600
+      },
+      "childDetached": true,
+      "focusRestored": true,
+      "filtersPreserved": true
+    },
+    {
+      "id": "magicui/shine-border",
+      "ready": true,
+      "promptCopied": true,
+      "cover": {
+        "width": 960,
+        "height": 600
+      },
+      "childDetached": true,
+      "focusRestored": true,
+      "filtersPreserved": true
+    },
+    {
+      "id": "magicui/rainbow-button",
+      "ready": true,
+      "promptCopied": true,
+      "cover": {
+        "width": 960,
+        "height": 600
+      },
+      "childDetached": true,
+      "focusRestored": true,
+      "filtersPreserved": true
+    },
+    {
+      "id": "magicui/kinetic-text",
+      "ready": true,
+      "promptCopied": true,
+      "cover": {
+        "width": 960,
+        "height": 600
+      },
+      "childDetached": true,
+      "focusRestored": true,
+      "filtersPreserved": true
+    }
+  ],
+  "errors": []
+}

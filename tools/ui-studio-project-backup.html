@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UI Studio · 本机项目备份</title>
+<style>
+  body { max-width: 44rem; margin: 4rem auto; padding: 0 1rem; font: 1rem/1.65 system-ui, sans-serif; }
+  button, input { font: inherit; margin-block: .4rem; } button { padding: .35rem .8rem; }
+</style>
+<h1>备份本机项目库</h1>
+<p>先在 UI Studio 保存未完成的修改。在平时使用的浏览器和 5193 地址打开此页，可把项目、配置和收藏下载为一份 JSON。文件只在浏览器内处理，请保存在仓库之外。</p>
+<button id="backup">下载完整备份</button>
+<h2>恢复到空项目库</h2>
+<p>在空白浏览器配置中先打开工作台，再回到此页。恢复保留原项目 ID；如果目标已有项目或偏好，恢复会拒绝，不会覆盖。</p>
+<label>备份文件 <input id="file" type="file" accept=".json,application/json"></label><br>
+<button id="restore">恢复到空项目库</button>
+<p id="status" role="status"></p>
+<script type="module">
+  const database = 'personal-ui-studio-ui-studio-v1';
+  const format = 'personal-ui-studio-local-backup/1';
+  const status = document.getElementById('status');
+  const backup = document.getElementById('backup');
+  const restore = document.getElementById('restore');
+  const file = document.getElementById('file');
+  const stores = ['projects', 'preferences'];
+
+  function openExisting() {
+    return new Promise((resolve, reject) => {
+      const request = indexedDB.open(database);
+      request.onupgradeneeded = () => request.transaction.abort();
+      request.onsuccess = () => resolve(request.result);
+      request.onerror = () => reject(new Error('此浏览器没有已初始化的项目库。请从同一地址打开 UI Studio 后重试。'));
+    });
+  }
+
+  async function transact(mode, run) {
+    const db = await openExisting();
+    try {
+      return await new Promise((resolve, reject) => {
+        const tx = db.transaction(stores, mode);
+        let result;
+        tx.oncomplete = () => resolve(result());
+        tx.onabort = () => reject(tx.error ?? new Error('目标项目库不为空。没有覆盖任何数据。'));
+        result = run(tx.objectStore('projects'), tx.objectStore('preferences'), tx);
+      });
+    } finally { db.close(); }
+  }
+
+  async function handle(action) {
+    backup.disabled = restore.disabled = true;
+    status.textContent = '';
+    try { await action(); }
+    catch (error) { status.textContent = error.message; }
+    finally { backup.disabled = restore.disabled = false; }
+  }
+
+  backup.onclick = () => handle(async () => {
+    const data = await transact('readonly', (projects, preferences) => {
+      const records = projects.getAll();
+      const keys = preferences.getAllKeys();
+      const values = preferences.getAll();
+      return () => ({ format, database, projects: records.result, preferences: keys.result.map((key, i) => [key, values.result[i]]) });
+    });
+    const text = JSON.stringify(data, null, 2);
+    const url = URL.createObjectURL(new Blob([text], { type: 'application/json' }));
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = 'ui-studio-project-backup-' + new Date().toISOString().replace(/[:.]/g, '-') + '.json';
+    link.click();
+    setTimeout(() => URL.revokeObjectURL(url), 30_000);
+    status.textContent = `已生成 ${data.projects.length} 个项目的备份。请确认浏览器下载完成。`;
+  });
+
+  restore.onclick = () => handle(async () => {
+    if (!file.files[0]) throw new Error('请先选择备份 JSON。');
+    const data = JSON.parse(await file.files[0].text());
+    if (data?.format !== format || data.database !== database || !Array.isArray(data.projects) || !Array.isArray(data.preferences) ||
+        !data.projects.every(item => item && typeof item.id === 'string' && item.id.length > 0) ||
+        !data.preferences.every(item => Array.isArray(item) && item.length === 2 && typeof item[0] === 'string')) {
+      throw new Error('该文件不是此工作台生成的完整项目库备份。');
+    }
+    await transact('readwrite', (projects, preferences, tx) => {
+      const projectCount = projects.count();
+      const preferenceCount = preferences.count();
+      preferenceCount.onsuccess = () => {
+        if (projectCount.result || preferenceCount.result) { tx.abort(); return; }
+        for (const record of data.projects) projects.add(record);
+        for (const [key, value] of data.preferences) preferences.add(value, key);
+      };
+      return () => undefined;
+    });
+    status.textContent = `已恢复 ${data.projects.length} 个项目。刷新工作台即可使用。`;
+  });
+</script>
+</html>

@@ -1,0 +1,152 @@
+[
+  {
+    "id": "magicui/flickering-grid",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {
+          "context": "2d",
+          "before": {
+            "width": 766,
+            "height": 438,
+            "active": 59025,
+            "centroidX": 388.62479938452447
+          },
+          "after": {
+            "active": 59100,
+            "changedChannels": 40050,
+            "centroidX": 387.32510571394806
+          }
+        },
+        "runningBefore": {
+          "raf": 1,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "flickering-grid-no-preference.png",
+        "capturedAt": "2026-11-07T01:24:14.283Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {
+          "context": "2d",
+          "before": {
+            "width": 766,
+            "height": 438,
+            "active": 58950,
+            "centroidX": 380.8900068318738
+          },
+          "after": {
+            "active": 58950,
+            "changedChannels": 0,
+            "centroidX": 380.8900068318738
+          }
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "flickering-grid-reduce.png",
+        "capturedAt": "2026-11-07T01:24:16.130Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      }
+    ]
+  },
+  {
+    "id": "magicui/glyph-matrix",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {
+          "context": "2d",
+          "before": {
+            "width": 768,
+            "height": 440,
+            "active": 15929,
+            "centroidX": 373.5951647608036
+          },
+          "after": {
+            "active": 15767,
+            "changedChannels": 34154,
+            "centroidX": 377.4798369588815
+          }
+        },
+        "runningBefore": {
+          "raf": 1,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "glyph-matrix-no-preference.png",
+        "capturedAt": "2026-11-07T01:24:17.993Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {
+          "context": "2d",
+          "before": {
+            "width": 768,
+            "height": 440,
+            "active": 15953,
+            "centroidX": 379.1930797201645
+          },
+          "after": {
+            "active": 15953,
+            "changedChannels": 0,
+            "centroidX": 379.1930797201645
+          }
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "glyph-matrix-reduce.png",
+        "capturedAt": "2026-11-07T01:24:19.840Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      }
+    ]
+  }
+]

@@ -3,6 +3,8 @@ import {
   expectNoDocumentOverflow, goToPage, memberRows, selectStatus, test,
 } from './fixtures';
 
+test.use({ entryPath: '/#/examples/members' });
+
 const names = (numbers: number[]) => numbers.map((number) => `演示成员${String(number).padStart(2, '0')}`);
 
 test('filter, paginate and sort the fixed member set; clearing preserves sort', async ({ page, browser }, testInfo) => {

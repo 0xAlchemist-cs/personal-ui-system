@@ -1,0 +1,57 @@
+[
+  {
+    "id": "magicui/dia-text-reveal",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {
+          "before": "linear-gradient(90deg, rgb(169, 124, 248) -34%, rgb(243, 140, 184) -17%, rgb(253, 204, 146) 0%, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0) 100%)",
+          "after": "linear-gradient(90deg, rgb(38, 37, 34), rgb(38, 37, 34))"
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "dia-text-reveal-no-preference.png",
+        "capturedAt": "2026-11-06T12:00:30.777Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {
+          "before": "linear-gradient(90deg, rgb(38, 37, 34), rgb(38, 37, 34))",
+          "after": "linear-gradient(90deg, rgb(38, 37, 34), rgb(38, 37, 34))"
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "dia-text-reveal-reduce.png",
+        "capturedAt": "2026-11-06T12:00:34.000Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      }
+    ]
+  }
+]

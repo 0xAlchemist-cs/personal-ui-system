@@ -1,0 +1,189 @@
+[
+  {
+    "id": "magicui/safari",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {
+          "decodedWidth": 640,
+          "before": "rgb(229, 229, 229)",
+          "after": "rgb(64, 64, 64)",
+          "staticSvg": true
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "safari-no-preference.png",
+        "capturedAt": "2026-11-06T12:12:41.995Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {
+          "decodedWidth": 640,
+          "before": "rgb(229, 229, 229)",
+          "after": "rgb(64, 64, 64)",
+          "staticSvg": true
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "safari-reduce.png",
+        "capturedAt": "2026-11-06T12:12:43.009Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      }
+    ]
+  },
+  {
+    "id": "magicui/iphone",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {
+          "decodedWidth": 640,
+          "before": "rgb(229, 229, 229)",
+          "after": "rgb(64, 64, 64)",
+          "staticSvg": true
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "iphone-no-preference.png",
+        "capturedAt": "2026-11-06T12:12:43.972Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {
+          "decodedWidth": 640,
+          "before": "rgb(229, 229, 229)",
+          "after": "rgb(64, 64, 64)",
+          "staticSvg": true
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "iphone-reduce.png",
+        "capturedAt": "2026-11-06T12:12:44.946Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      }
+    ]
+  },
+  {
+    "id": "magicui/video-text",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {
+          "start": {
+            "paused": false,
+            "time": 0.066036,
+            "width": 640,
+            "frames": 6
+          },
+          "manualPlayPause": true,
+          "mask": "url(\"data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20width%3D'100%25'%20height%3D'100%25'%3E%3Ctext%20x%3D'50%25'%20y%3D'50%25'%20font-size%3D'9vw'%20font-weight%3D'bold'%20text-anchor%3D'middle'%20dominant-baseline%3D'middle'%20font-family%3D'sans-serif'%3ESTUDIO%3C%2Ftext%3E%3C%2Fsvg%3E\")",
+          "frames": 25
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "video-text-no-preference.png",
+        "capturedAt": "2026-11-06T12:12:46.680Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {
+          "start": {
+            "paused": true,
+            "time": 0,
+            "width": 640,
+            "frames": 4
+          },
+          "manualPlayPause": true,
+          "mask": "url(\"data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20width%3D'100%25'%20height%3D'100%25'%3E%3Ctext%20x%3D'50%25'%20y%3D'50%25'%20font-size%3D'9vw'%20font-weight%3D'bold'%20text-anchor%3D'middle'%20dominant-baseline%3D'middle'%20font-family%3D'sans-serif'%3ESTUDIO%3C%2Ftext%3E%3C%2Fsvg%3E\")",
+          "frames": 13
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "video-text-reduce.png",
+        "capturedAt": "2026-11-06T12:12:47.981Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      }
+    ]
+  }
+]

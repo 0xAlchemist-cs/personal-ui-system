@@ -1,0 +1,828 @@
+[
+  {
+    "id": "magicui/grid-pattern",
+    "check": "svg-pattern",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {},
+        "screenshot": "grid-pattern-no-preference.png",
+        "capturedAt": "2026-11-06T06:19:34.332Z",
+        "viewport": {
+          "width": 960,
+          "height": 776
+        },
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {
+          "reduce": "animation-name:none; static content / direct interaction remains"
+        },
+        "screenshot": "grid-pattern-reduce.png",
+        "capturedAt": "2026-11-06T06:19:35.394Z",
+        "viewport": {
+          "width": 960,
+          "height": 776
+        },
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": []
+      }
+    ],
+    "upstream": "37ce829f18dd7d0a7219531a4249b664419933ea",
+    "assets": "No third-party media; source SVG/CSS and local text only"
+  },
+  {
+    "id": "magicui/hexagon-pattern",
+    "check": "hexagon",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {},
+        "screenshot": "hexagon-pattern-no-preference.png",
+        "capturedAt": "2026-11-06T06:19:36.456Z",
+        "viewport": {
+          "width": 960,
+          "height": 776
+        },
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {
+          "reduce": "animation-name:none; static content / direct interaction remains"
+        },
+        "screenshot": "hexagon-pattern-reduce.png",
+        "capturedAt": "2026-11-06T06:19:37.523Z",
+        "viewport": {
+          "width": 960,
+          "height": 776
+        },
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": []
+      }
+    ],
+    "upstream": "37ce829f18dd7d0a7219531a4249b664419933ea",
+    "assets": "No third-party media; source SVG/CSS and local text only"
+  },
+  {
+    "id": "magicui/striped-pattern",
+    "check": "stripe",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {},
+        "screenshot": "striped-pattern-no-preference.png",
+        "capturedAt": "2026-11-06T06:19:38.580Z",
+        "viewport": {
+          "width": 960,
+          "height": 776
+        },
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {
+          "reduce": "animation-name:none; static content / direct interaction remains"
+        },
+        "screenshot": "striped-pattern-reduce.png",
+        "capturedAt": "2026-11-06T06:19:39.645Z",
+        "viewport": {
+          "width": 960,
+          "height": 776
+        },
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": []
+      }
+    ],
+    "upstream": "37ce829f18dd7d0a7219531a4249b664419933ea",
+    "assets": "No third-party media; source SVG/CSS and local text only"
+  },
+  {
+    "id": "magicui/interactive-grid-pattern",
+    "check": "grid-hover",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {
+          "hover": "stroke-gray-400/30 transition-all duration-100 ease-in-out not-[&:hover]:duration-1000 fill-gray-300/30"
+        },
+        "screenshot": "interactive-grid-pattern-no-preference.png",
+        "capturedAt": "2026-11-06T06:19:40.948Z",
+        "viewport": {
+          "width": 960,
+          "height": 776
+        },
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {
+          "hover": "stroke-gray-400/30 transition-all duration-100 ease-in-out not-[&:hover]:duration-1000 fill-gray-300/30",
+          "reduce": "animation-name:none; static content / direct interaction remains"
+        },
+        "screenshot": "interactive-grid-pattern-reduce.png",
+        "capturedAt": "2026-11-06T06:19:42.129Z",
+        "viewport": {
+          "width": 960,
+          "height": 776
+        },
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": []
+      }
+    ],
+    "upstream": "37ce829f18dd7d0a7219531a4249b664419933ea",
+    "assets": "No third-party media; source SVG/CSS and local text only"
+  },
+  {
+    "id": "magicui/noise-texture",
+    "check": "noise",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {},
+        "screenshot": "noise-texture-no-preference.png",
+        "capturedAt": "2026-11-06T06:19:43.274Z",
+        "viewport": {
+          "width": 960,
+          "height": 776
+        },
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {
+          "reduce": "animation-name:none; static content / direct interaction remains"
+        },
+        "screenshot": "noise-texture-reduce.png",
+        "capturedAt": "2026-11-06T06:19:44.418Z",
+        "viewport": {
+          "width": 960,
+          "height": 776
+        },
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": []
+      }
+    ],
+    "upstream": "37ce829f18dd7d0a7219531a4249b664419933ea",
+    "assets": "No third-party media; source SVG/CSS and local text only"
+  },
+  {
+    "id": "magicui/neon-gradient-card",
+    "check": "neon-animation",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {
+          "animation": {
+            "before": [
+              {
+                "index": 2,
+                "pseudo": "::before",
+                "animation": "background-position-spin",
+                "value": "none|50% 1.49581%|none|1|none|none"
+              },
+              {
+                "index": 2,
+                "pseudo": "::after",
+                "animation": "background-position-spin",
+                "value": "none|50% 1.49581%|none|0.8|none|none"
+              }
+            ],
+            "after": [
+              {
+                "index": 2,
+                "pseudo": "::before",
+                "animation": "background-position-spin",
+                "value": "none|50% 24.4975%|none|1|none|none"
+              },
+              {
+                "index": 2,
+                "pseudo": "::after",
+                "animation": "background-position-spin",
+                "value": "none|50% 24.4975%|none|0.8|none|none"
+              }
+            ]
+          }
+        },
+        "screenshot": "neon-gradient-card-no-preference.png",
+        "capturedAt": "2026-11-06T06:19:45.548Z",
+        "viewport": {
+          "width": 960,
+          "height": 776
+        },
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {
+          "reduce": "animation-name:none; static content / direct interaction remains"
+        },
+        "screenshot": "neon-gradient-card-reduce.png",
+        "capturedAt": "2026-11-06T06:19:46.636Z",
+        "viewport": {
+          "width": 960,
+          "height": 776
+        },
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": []
+      }
+    ],
+    "upstream": "37ce829f18dd7d0a7219531a4249b664419933ea",
+    "assets": "No third-party media; source SVG/CSS and local text only"
+  },
+  {
+    "id": "magicui/meteors",
+    "check": "meteor-animation",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {
+          "animation": {
+            "before": [
+              {
+                "index": 1,
+                "pseudo": null,
+                "animation": "meteor",
+                "value": "none|0% 0%|rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.063) 0px 0px 0px 1px|1|-215deg|none"
+              },
+              {
+                "index": 3,
+                "pseudo": null,
+                "animation": "meteor",
+                "value": "none|0% 0%|rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.063) 0px 0px 0px 1px|1|-215deg|none"
+              },
+              {
+                "index": 5,
+                "pseudo": null,
+                "animation": "meteor",
+                "value": "none|0% 0%|rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.063) 0px 0px 0px 1px|1|-215deg|none"
+              },
+              {
+                "index": 7,
+                "pseudo": null,
+                "animation": "meteor",
+                "value": "matrix(-0.819152, 0.573576, -0.573576, -0.819152, 1.90761, -1.33572)|0% 0%|rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.063) 0px 0px 0px 1px|1|-215deg|none"
+              },
+              {
+                "index": 9,
+                "pseudo": null,
+                "animation": "meteor",
+                "value": "none|0% 0%|rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.063) 0px 0px 0px 1px|1|-215deg|none"
+              },
+              {
+                "index": 11,
+                "pseudo": null,
+                "animation": "meteor",
+                "value": "none|0% 0%|rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.063) 0px 0px 0px 1px|1|-215deg|none"
+              },
+              {
+                "index": 13,
+                "pseudo": null,
+                "animation": "meteor",
+                "value": "none|0% 0%|rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.063) 0px 0px 0px 1px|1|-215deg|none"
+              },
+              {
+                "index": 15,
+                "pseudo": null,
+                "animation": "meteor",
+                "value": "none|0% 0%|rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.063) 0px 0px 0px 1px|1|-215deg|none"
+              },
+              {
+                "index": 17,
+                "pseudo": null,
+                "animation": "meteor",
+                "value": "none|0% 0%|rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.063) 0px 0px 0px 1px|1|-215deg|none"
+              },
+              {
+                "index": 19,
+                "pseudo": null,
+                "animation": "meteor",
+                "value": "none|0% 0%|rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.063) 0px 0px 0px 1px|1|-215deg|none"
+              },
+              {
+                "index": 21,
+                "pseudo": null,
+                "animation": "meteor",
+                "value": "none|0% 0%|rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.063) 0px 0px 0px 1px|1|-215deg|none"
+              },
+              {
+                "index": 23,
+                "pseudo": null,
+                "animation": "meteor",
+                "value": "none|0% 0%|rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.063) 0px 0px 0px 1px|1|-215deg|none"
+              },
+              {
+                "index": 25,
+                "pseudo": null,
+                "animation": "meteor",
+                "value": "none|0% 0%|rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.063) 0px 0px 0px 1px|1|-215deg|none"
+              },
+              {
+                "index": 27,
+                "pseudo": null,
+                "animation": "meteor",
+                "value": "none|0% 0%|rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.063) 0px 0px 0px 1px|1|-215deg|none"
+              },
+              {
+                "index": 29,
+                "pseudo": null,
+                "animation": "meteor",
+                "value": "none|0% 0%|rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.063) 0px 0px 0px 1px|1|-215deg|none"
+              },
+              {
+                "index": 31,
+                "pseudo": null,
+                "animation": "meteor",
+                "value": "none|0% 0%|rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.063) 0px 0px 0px 1px|1|-215deg|none"
+              },
+              {
+                "index": 33,
+                "pseudo": null,
+                "animation": "meteor",
+                "value": "none|0% 0%|rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.063) 0px 0px 0px 1px|1|-215deg|none"
+              },
+              {
+                "index": 35,
+                "pseudo": null,
+                "animation": "meteor",
+                "value": "none|0% 0%|rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.063) 0px 0px 0px 1px|1|-215deg|none"
+              }
+            ],
+            "after": [
+              {
+                "index": 1,
+                "pseudo": null,
+                "animation": "meteor",
+                "value": "matrix(-0.819152, 0.573576, -0.573576, -0.819152, 143.518, -100.492)|0% 0%|rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.063) 0px 0px 0px 1px|1|-215deg|none"
+              },
+              {
+                "index": 3,
+                "pseudo": null,
+                "animation": "meteor",
+                "value": "matrix(-0.819152, 0.573576, -0.573576, -0.819152, 41.8032, -29.2709)|0% 0%|rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.063) 0px 0px 0px 1px|1|-215deg|none"
+              },
+              {
+                "index": 5,
+                "pseudo": null,
+                "animation": "meteor",
+                "value": "matrix(-0.819152, 0.573576, -0.573576, -0.819152, 81.7534, -57.2443)|0% 0%|rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.063) 0px 0px 0px 1px|1|-215deg|none"
+              },
+              {
+                "index": 7,
+                "pseudo": null,
+                "animation": "meteor",
+                "value": "matrix(-0.819152, 0.573576, -0.573576, -0.819152, 97.4813, -68.2572)|0% 0%|rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.063) 0px 0px 0px 1px|1|-215deg|none"
+              },
+              {
+                "index": 9,
+                "pseudo": null,
+                "animation": "meteor",
+                "value": "matrix(-0.819152, 0.573576, -0.573576, -0.819152, 78.3669, -54.8731)|0% 0%|rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.063) 0px 0px 0px 1px|1|-215deg|none"
+              },
+              {
+                "index": 11,
+                "pseudo": null,
+                "animation": "meteor",
+                "value": "matrix(-0.819152, 0.573576, -0.573576, -0.819152, 29.5364, -20.6816)|0% 0%|rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.063) 0px 0px 0px 1px|1|-215deg|none"
+              },
+              {
+                "index": 13,
+                "pseudo": null,
+                "animation": "meteor",
+                "value": "matrix(-0.819152, 0.573576, -0.573576, -0.819152, 105.879, -74.1376)|0% 0%|rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.063) 0px 0px 0px 1px|1|-215deg|none"
+              },
+              {
+                "index": 15,
+                "pseudo": null,
+                "animation": "meteor",
+                "value": "matrix(-0.819152, 0.573576, -0.573576, -0.819152, 80.9841, -56.7057)|0% 0%|rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.063) 0px 0px 0px 1px|1|-215deg|none"
+              },
+              {
+                "index": 17,
+                "pseudo": null,
+                "animation": "meteor",
+                "value": "matrix(-0.819152, 0.573576, -0.573576, -0.819152, 66.7992, -46.7733)|0% 0%|rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.063) 0px 0px 0px 1px|1|-215deg|none"
+              },
+              {
+                "index": 19,
+                "pseudo": null,
+                "animation": "meteor",
+                "value": "matrix(-0.819152, 0.573576, -0.573576, -0.819152, 66.9195, -46.8576)|0% 0%|rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.063) 0px 0px 0px 1px|1|-215deg|none"
+              },
+              {
+                "index": 21,
+                "pseudo": null,
+                "animation": "meteor",
+                "value": "matrix(-0.819152, 0.573576, -0.573576, -0.819152, 53.815, -37.6817)|0% 0%|rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.063) 0px 0px 0px 1px|1|-215deg|none"
+              },
+              {
+                "index": 23,
+                "pseudo": null,
+                "animation": "meteor",
+                "value": "matrix(-0.819152, 0.573576, -0.573576, -0.819152, 183.72, -128.642)|0% 0%|rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.063) 0px 0px 0px 1px|1|-215deg|none"
+              },
+              {
+                "index": 25,
+                "pseudo": null,
+                "animation": "meteor",
+                "value": "matrix(-0.819152, 0.573576, -0.573576, -0.819152, 41.0626, -28.7524)|0% 0%|rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.063) 0px 0px 0px 1px|1|-215deg|none"
+              },
+              {
+                "index": 27,
+                "pseudo": null,
+                "animation": "meteor",
+                "value": "matrix(-0.819152, 0.573576, -0.573576, -0.819152, 50.8677, -35.6179)|0% 0%|rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.063) 0px 0px 0px 1px|1|-215deg|none"
+              },
+              {
+                "index": 29,
+                "pseudo": null,
+                "animation": "meteor",
+                "value": "matrix(-0.819152, 0.573576, -0.573576, -0.819152, 117.585, -82.3338)|0% 0%|rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.063) 0px 0px 0px 1px|1|-215deg|none"
+              },
+              {
+                "index": 31,
+                "pseudo": null,
+                "animation": "meteor",
+                "value": "matrix(-0.819152, 0.573576, -0.573576, -0.819152, 31.1062, -21.7808)|0% 0%|rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.063) 0px 0px 0px 1px|1|-215deg|none"
+              },
+              {
+                "index": 33,
+                "pseudo": null,
+                "animation": "meteor",
+                "value": "matrix(-0.819152, 0.573576, -0.573576, -0.819152, 128.76, -90.1589)|0% 0%|rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.063) 0px 0px 0px 1px|1|-215deg|none"
+              },
+              {
+                "index": 35,
+                "pseudo": null,
+                "animation": "meteor",
+                "value": "matrix(-0.819152, 0.573576, -0.573576, -0.819152, 52.5081, -36.7665)|0% 0%|rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.063) 0px 0px 0px 1px|1|-215deg|none"
+              }
+            ]
+          }
+        },
+        "screenshot": "meteors-no-preference.png",
+        "capturedAt": "2026-11-06T06:19:47.700Z",
+        "viewport": {
+          "width": 960,
+          "height": 776
+        },
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {
+          "reduce": "animation-name:none; static content / direct interaction remains"
+        },
+        "screenshot": "meteors-reduce.png",
+        "capturedAt": "2026-11-06T06:19:48.727Z",
+        "viewport": {
+          "width": 960,
+          "height": 776
+        },
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": []
+      }
+    ],
+    "upstream": "37ce829f18dd7d0a7219531a4249b664419933ea",
+    "assets": "No third-party media; source SVG/CSS and local text only"
+  },
+  {
+    "id": "magicui/ripple",
+    "check": "ripple-animation",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {
+          "animation": {
+            "before": [
+              {
+                "index": 2,
+                "pseudo": null,
+                "animation": "ripple",
+                "value": "matrix(0.996702, 0, 0, 0.996702, -75, -75)|0% 0%|rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 20px 25px -5px, rgba(0, 0, 0, 0.1) 0px 8px 10px -6px|0.24|none|none"
+              },
+              {
+                "index": 3,
+                "pseudo": null,
+                "animation": "ripple",
+                "value": "matrix(1, 0, 0, 1, -110, -110)|0% 0%|rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 20px 25px -5px, rgba(0, 0, 0, 0.1) 0px 8px 10px -6px|0.21|none|none"
+              },
+              {
+                "index": 4,
+                "pseudo": null,
+                "animation": "ripple",
+                "value": "matrix(1, 0, 0, 1, -145, -145)|0% 0%|rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 20px 25px -5px, rgba(0, 0, 0, 0.1) 0px 8px 10px -6px|0.18|none|none"
+              },
+              {
+                "index": 5,
+                "pseudo": null,
+                "animation": "ripple",
+                "value": "matrix(1, 0, 0, 1, -180, -180)|0% 0%|rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 20px 25px -5px, rgba(0, 0, 0, 0.1) 0px 8px 10px -6px|0.15|none|none"
+              },
+              {
+                "index": 6,
+                "pseudo": null,
+                "animation": "ripple",
+                "value": "matrix(1, 0, 0, 1, -215, -215)|0% 0%|rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 20px 25px -5px, rgba(0, 0, 0, 0.1) 0px 8px 10px -6px|0.12|none|none"
+              },
+              {
+                "index": 7,
+                "pseudo": null,
+                "animation": "ripple",
+                "value": "matrix(1, 0, 0, 1, -250, -250)|0% 0%|rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 20px 25px -5px, rgba(0, 0, 0, 0.1) 0px 8px 10px -6px|0.09|none|none"
+              }
+            ],
+            "after": [
+              {
+                "index": 2,
+                "pseudo": null,
+                "animation": "ripple",
+                "value": "matrix(0.916647, 0, 0, 0.916647, -75, -75)|0% 0%|rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 20px 25px -5px, rgba(0, 0, 0, 0.1) 0px 8px 10px -6px|0.24|none|none"
+              },
+              {
+                "index": 3,
+                "pseudo": null,
+                "animation": "ripple",
+                "value": "matrix(0.92255, 0, 0, 0.92255, -110, -110)|0% 0%|rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 20px 25px -5px, rgba(0, 0, 0, 0.1) 0px 8px 10px -6px|0.21|none|none"
+              },
+              {
+                "index": 4,
+                "pseudo": null,
+                "animation": "ripple",
+                "value": "matrix(0.929895, 0, 0, 0.929895, -145, -145)|0% 0%|rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 20px 25px -5px, rgba(0, 0, 0, 0.1) 0px 8px 10px -6px|0.18|none|none"
+              },
+              {
+                "index": 5,
+                "pseudo": null,
+                "animation": "ripple",
+                "value": "matrix(0.938968, 0, 0, 0.938968, -180, -180)|0% 0%|rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 20px 25px -5px, rgba(0, 0, 0, 0.1) 0px 8px 10px -6px|0.15|none|none"
+              },
+              {
+                "index": 6,
+                "pseudo": null,
+                "animation": "ripple",
+                "value": "matrix(0.950002, 0, 0, 0.950002, -215, -215)|0% 0%|rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 20px 25px -5px, rgba(0, 0, 0, 0.1) 0px 8px 10px -6px|0.12|none|none"
+              },
+              {
+                "index": 7,
+                "pseudo": null,
+                "animation": "ripple",
+                "value": "matrix(0.962884, 0, 0, 0.962884, -250, -250)|0% 0%|rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 20px 25px -5px, rgba(0, 0, 0, 0.1) 0px 8px 10px -6px|0.09|none|none"
+              }
+            ]
+          }
+        },
+        "screenshot": "ripple-no-preference.png",
+        "capturedAt": "2026-11-06T06:19:49.829Z",
+        "viewport": {
+          "width": 960,
+          "height": 776
+        },
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {
+          "reduce": "animation-name:none; static content / direct interaction remains"
+        },
+        "screenshot": "ripple-reduce.png",
+        "capturedAt": "2026-11-06T06:19:50.883Z",
+        "viewport": {
+          "width": 960,
+          "height": 776
+        },
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": []
+      }
+    ],
+    "upstream": "37ce829f18dd7d0a7219531a4249b664419933ea",
+    "assets": "No third-party media; source SVG/CSS and local text only"
+  },
+  {
+    "id": "magicui/shimmer-button",
+    "check": "button-shimmer",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {
+          "animation": {
+            "before": [
+              {
+                "index": 3,
+                "pseudo": null,
+                "animation": "shimmer-slide",
+                "value": "matrix(1, 0, 0, 1, 0.279323, 0)|0% 0%|none|1|none|none"
+              },
+              {
+                "index": 4,
+                "pseudo": null,
+                "animation": "spin-around",
+                "value": "matrix(0.979327, 0.202283, -0.202283, 0.979327, 0, 0)|0% 0%|none|1|none|0px"
+              }
+            ],
+            "after": [
+              {
+                "index": 3,
+                "pseudo": null,
+                "animation": "shimmer-slide",
+                "value": "matrix(1, 0, 0, 1, 7.39629, 0)|0% 0%|none|1|none|none"
+              },
+              {
+                "index": 4,
+                "pseudo": null,
+                "animation": "spin-around",
+                "value": "matrix(0.525075, 0.851056, -0.851056, 0.525075, 0, 0)|0% 0%|none|1|none|0px"
+              }
+            ]
+          }
+        },
+        "screenshot": "shimmer-button-no-preference.png",
+        "capturedAt": "2026-11-06T06:19:51.979Z",
+        "viewport": {
+          "width": 960,
+          "height": 776
+        },
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {
+          "reduce": "animation-name:none; static content / direct interaction remains"
+        },
+        "screenshot": "shimmer-button-reduce.png",
+        "capturedAt": "2026-11-06T06:19:53.095Z",
+        "viewport": {
+          "width": 960,
+          "height": 776
+        },
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": []
+      }
+    ],
+    "upstream": "37ce829f18dd7d0a7219531a4249b664419933ea",
+    "assets": "No third-party media; source SVG/CSS and local text only"
+  },
+  {
+    "id": "magicui/pulsating-button",
+    "check": "button-pulse",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {
+          "animation": {
+            "before": [
+              {
+                "index": 3,
+                "pseudo": null,
+                "animation": "pulse",
+                "value": "none|0% 0%|rgb(139, 92, 246) 0px 0px 0px 1.68887px|1|none|none"
+              }
+            ],
+            "after": [
+              {
+                "index": 3,
+                "pseudo": null,
+                "animation": "pulse",
+                "value": "none|0% 0%|rgb(139, 92, 246) 0px 0px 0px 7.28115px|1|none|none"
+              }
+            ]
+          }
+        },
+        "screenshot": "pulsating-button-no-preference.png",
+        "capturedAt": "2026-11-06T06:19:54.178Z",
+        "viewport": {
+          "width": 960,
+          "height": 776
+        },
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {
+          "reduce": "animation-name:none; static content / direct interaction remains"
+        },
+        "screenshot": "pulsating-button-reduce.png",
+        "capturedAt": "2026-11-06T06:19:55.275Z",
+        "viewport": {
+          "width": 960,
+          "height": 776
+        },
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": []
+      }
+    ],
+    "upstream": "37ce829f18dd7d0a7219531a4249b664419933ea",
+    "assets": "No third-party media; source SVG/CSS and local text only"
+  }
+]

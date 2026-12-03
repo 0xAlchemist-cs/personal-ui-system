@@ -1,0 +1,130 @@
+import { test, expect, type Page } from '@playwright/test';
+import { mkdir } from 'node:fs/promises';
+import path from 'node:path';
+import { CATALOG, gridPatternBlock } from '../src/features/studio/gallery/catalog';
+
+const out = path.resolve(import.meta.dirname, '../../../tests/manual/component-library/exhibit-selection', process.env.EXHIBIT_RUN || 'run-01');
+async function choose(page: Page, id: string) {
+  await page.getByRole('searchbox').fill(id);
+  const button = page.getByRole('button', { name: `选择${CATALOG.find(entry => entry.id === id)!.title}默认款`, exact: true });
+  await button.focus(); await button.press('Space');
+}
+async function generate(page: Page) {
+  await page.getByRole('button', { name: '建议分组', exact: true }).click();
+  await page.getByRole('button', { name: '确认分组并生成', exact: true }).click();
+  await page.getByRole('button', { name: '生成方案', exact: true }).click();
+  await expect(page.locator('.sc-candidate').first()).toBeVisible();
+  const count = await page.locator('.sc-candidate').count();
+  expect(count).toBeGreaterThan(0); expect(count).toBeLessThanOrEqual(3);
+  if (count < 3) await expect(page.locator('.sc-compare-status')).toContainText('无法提供三套');
+}
+
+for (const width of [1440, 375]) test(`browse and select at ${width}`, async ({ page, baseURL }) => {
+  await mkdir(out, { recursive: true });
+  await page.setViewportSize({ width, height: 900 });
+  await page.goto(baseURL!);
+  await page.getByRole('button', { name: '查看已选（0）', exact: true }).click();
+  const empty = page.getByRole('dialog');
+  await expect(empty).toContainText('还没选组件');
+  await expect(empty.getByRole('button', { name: '进入排版工作台', exact: true })).toBeDisabled();
+  await page.keyboard.press('Escape');
+  await expect(empty).toHaveCount(0);
+  await expect(page.getByRole('button', { name: '查看已选（0）', exact: true })).toBeFocused();
+  await page.getByRole('button', { name: /^可排版组件/ }).click();
+  await expect(page.locator('.sg-card')).toHaveCount(CATALOG.length + 1);
+  await choose(page, 'StatsOverview'); await choose(page, 'DataTable');
+  await expect(page).not.toHaveURL(/\/cart$/);
+  await page.getByRole('button', { name: '查看已选（2）', exact: true }).click();
+  await expect(page.getByRole('dialog')).toBeVisible();
+  await page.getByRole('dialog').evaluate(async element => { await Promise.all(element.getAnimations({ subtree: true }).filter(animation => animation.effect?.getTiming().iterations !== Infinity).map(animation => animation.finished)); });
+  const dialog = page.getByRole('dialog');
+  await dialog.locator('li[data-component-id="DataTable"]').getByRole('button').click();
+  await expect(dialog.getByRole('listitem')).toHaveCount(1);
+  await dialog.getByRole('button', { name: '继续浏览', exact: true }).click();
+  await expect(page.locator('.sg-coss-sheet')).toBeHidden();
+  await expect(page.getByRole('searchbox')).toHaveValue('DataTable');
+  await choose(page, 'DataTable');
+  await page.screenshot({ path: path.join(out, `selected-${width}.png`) });
+  await page.getByRole('button', { name: '查看已选（2）', exact: true }).click();
+  await expect(page.getByRole('dialog')).toBeVisible();
+  await page.getByRole('dialog').evaluate(async element => { await Promise.all(element.getAnimations({ subtree: true }).filter(animation => animation.effect?.getTiming().iterations !== Infinity).map(animation => animation.finished)); });
+  await page.screenshot({ path: path.join(out, `selected-list-${width}.png`) });
+  await page.getByRole('dialog').getByRole('button', { name: '进入排版工作台', exact: true }).press('Enter');
+  await expect(page).toHaveURL(/\/cart$/);
+  const project = JSON.parse((await page.getByTestId('studio-project').textContent())!);
+  expect(project.cart.map((item: { componentId: string }) => item.componentId)).toEqual(['StatsOverview', 'DataTable']);
+  await generate(page);
+  await page.screenshot({ path: path.join(out, `generated-${width}.png`) });
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+});
+
+test('mobile defaults remain configurable; active-project removal and next-step focus are keyboard usable', async ({ page, baseURL }) => {
+  await mkdir(out, { recursive: true });
+  await page.setViewportSize({ width: 375, height: 900 });
+  await page.goto(baseURL!);
+  await page.screenshot({ path: path.join(out, 'home-375.png') });
+  await page.getByRole('button', { name: /^动效/ }).click();
+  await expect(page.locator('.sg-effect-card')).toHaveCount(77);
+  await expect(page.locator('.sg-effect-card').filter({ has: page.getByRole('button', { name: new RegExp(gridPatternBlock.id + '$') }) }).locator('.sg-quick-select')).toHaveCount(1);
+  await expect(page.locator('.sg-effect-card .sg-quick-select')).toHaveCount(1);
+  await page.getByRole('button', { name: /^可排版组件/ }).click();
+  await choose(page, 'Button');
+  await page.getByRole('button', { name: / Button$/ }).click();
+  await page.getByRole('dialog').getByLabel('按钮文字', { exact: true }).fill('快速选择后的配置');
+  await page.getByRole('dialog').getByRole('button', { name: '加入购物车', exact: true }).click();
+  await expect(page).toHaveURL(/\/cart$/);
+  let project = JSON.parse((await page.getByTestId('studio-project').textContent())!);
+  expect(project.cart).toHaveLength(1); expect(project.cart[0].props.label).toBe('快速选择后的配置');
+  await page.getByRole('button', { name: '01 浏览图库', exact: true }).click();
+  await page.getByRole('searchbox').fill('Button');
+  await page.getByRole('button', { name: '取消选择操作按钮默认款', exact: true }).press('Space');
+  await page.getByRole('button', { name: '查看已选（0）', exact: true }).click();
+  await expect(page.getByRole('dialog').getByRole('button', { name: '进入排版工作台', exact: true })).toBeDisabled();
+  await page.keyboard.press('Escape');
+  await expect(page.locator('.sg-coss-sheet')).toBeHidden();
+  await choose(page, 'Hero'); await choose(page, 'FeatureGrid');
+  await page.getByRole('button', { name: '查看已选（2）', exact: true }).click();
+  const dialog = page.getByRole('dialog');
+  await expect(dialog).toBeVisible();
+  await dialog.evaluate(async element => { await Promise.all(element.getAnimations({ subtree: true }).filter(animation => animation.effect?.getTiming().iterations !== Infinity).map(animation => animation.finished)); });
+  await page.screenshot({ path: path.join(out, 'live-selected-375.png') });
+  await dialog.locator('li[data-component-id="FeatureGrid"]').getByRole('button').press('Enter');
+  for (let i = 0; i < 5; i++) { await page.keyboard.press('Tab'); expect(await dialog.evaluate(el => el.contains(document.activeElement))).toBe(true); }
+  await dialog.getByRole('button', { name: '进入排版工作台', exact: true }).press('Enter');
+  project = JSON.parse((await page.getByTestId('studio-project').textContent())!);
+  expect(project.cart.map((item: { componentId: string }) => item.componentId)).toEqual(['Hero']);
+  await expect(page.locator(`#cart-${project.cart[0].id}`)).toBeFocused();
+});
+
+test('existing detail configuration and editor history survive the new selection path', async ({ page, baseURL }) => {
+  await page.goto(baseURL!);
+  await page.getByRole('searchbox').fill('Button');
+  await page.getByRole('button', { name: / Button$/ }).click();
+  const detail = page.getByRole('dialog');
+  await detail.getByLabel('变体', { exact: true }).selectOption('disabled');
+  await detail.getByLabel('按钮文字', { exact: true }).fill('保留单项配置');
+  await detail.getByRole('button', { name: '加入购物车', exact: true }).click();
+  await expect(page).toHaveURL(/\/cart$/);
+  await expect(page.getByTestId('studio-project')).toContainText('保留单项配置');
+  await page.getByRole('button', { name: '01 浏览图库', exact: true }).click();
+  await choose(page, 'StatsOverview'); await choose(page, 'DataTable');
+  await page.getByRole('searchbox').fill('Button');
+  await page.getByRole('button', { name: '查看已选（3）', exact: true }).click();
+  await page.getByRole('dialog').locator('li[data-component-id="Button"]').getByRole('button').click();
+  await page.getByRole('dialog').getByRole('button', { name: '进入排版工作台', exact: true }).click();
+  await generate(page);
+  await page.getByRole('button', { name: '选这套，开始编辑', exact: true }).first().click();
+  await page.locator('.se-tree-select').filter({ hasText: 'StatsOverview' }).click();
+  const title = page.locator('.se-right').getByLabel('标题', { exact: true });
+  await title.fill('多选后历史保留'); await title.press('Tab');
+  await page.getByRole('button', { name: '01 浏览图库', exact: true }).click();
+  await choose(page, 'Hero');
+  await page.getByRole('button', { name: '查看已选（3）', exact: true }).click();
+  await page.getByRole('dialog').getByRole('button', { name: /移除.*Hero|移除.*首屏/ }).click();
+  await page.getByRole('dialog').getByRole('button', { name: '继续浏览', exact: true }).click();
+  await page.getByRole('button', { name: '04 编辑工作稿', exact: true }).click();
+  await expect(title).toHaveValue('多选后历史保留');
+  await page.getByTestId('se-undo').click(); await expect(title).toHaveValue('演示成员概览');
+  await page.getByTestId('se-redo').click(); await expect(title).toHaveValue('多选后历史保留');
+  await page.screenshot({ path: path.join(out, 'history-retained.png') });
+});

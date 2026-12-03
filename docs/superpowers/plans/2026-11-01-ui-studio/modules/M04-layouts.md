@@ -19,7 +19,9 @@
 
 ## 输入与输出接口
 
-实现 generateCandidates(project, seed): Candidate[]。inputKey 由风格、按稳定顺序归一化的 cart/props 和确认后的 pagePlan 序列化得到；signature 为忽略实例 ID 和纯颜色差异的结构表达。
+实现 generateCandidates(project, seed, options?: { alternatives?: Record<string,string[]> }): Candidate[]，兼容无冲突旧两参；消费 M03 确认事件中的真实备选导航，缺失且存在冲突时重新确认。inputKey 复用 cart/transitions.ts 的 groupingInput，递归排序对象键、按 id 排序 cart 与归属集合，保留页面和 props 数组顺序，并包含备选语义；signature 为忽略实例 ID 和纯颜色差异的结构表达。接受显示后由 acceptCandidateBatch 追加历史；空批次保留旧候选和工作稿。
+
+主辅 row 使用共享契约的 mainRatio/mainIndex（桌面真实2:1/3:1，平板手机单列主区优先）；Hero 兼容值 stack=stacked、split=text-media，并扩展 media-text，旧默认与变体不变。工作稿最小交接函数在 document/working-doc.ts 实现，编辑器能力仍归 M05。前端消费细节见 [接口记录](../../../../records/ui-studio-m04-interface.md)。
 
 ## 实施步骤
 

@@ -1,0 +1,1266 @@
+[
+  {
+    "id": "Button",
+    "title": "操作按钮",
+    "purpose": "触发一个明确操作，显示本地执行反馈。",
+    "level": "primitive",
+    "scenes": [
+      "website",
+      "blog",
+      "admin",
+      "webapp"
+    ],
+    "roles": [
+      "main"
+    ],
+    "page": "detail",
+    "fields": [
+      {
+        "key": "label",
+        "label": "按钮文字",
+        "type": "string"
+      },
+      {
+        "key": "disabled",
+        "label": "禁用",
+        "type": "boolean"
+      }
+    ],
+    "defaults": {
+      "label": "运行演示",
+      "disabled": false
+    },
+    "layoutFields": [],
+    "interactions": [
+      {
+        "id": "demo",
+        "action": "点击按钮",
+        "expected": "显示已执行次数"
+      }
+    ]
+  },
+  {
+    "id": "IconButton",
+    "title": "图标按钮",
+    "purpose": "紧凑空间内的收藏操作，保留可访问名称。",
+    "level": "primitive",
+    "scenes": [
+      "website",
+      "blog",
+      "admin",
+      "webapp"
+    ],
+    "roles": [
+      "main"
+    ],
+    "page": "detail",
+    "fields": [
+      {
+        "key": "label",
+        "label": "可访问名称",
+        "type": "string"
+      }
+    ],
+    "defaults": {
+      "label": "收藏条目"
+    },
+    "layoutFields": [],
+    "interactions": [
+      {
+        "id": "demo",
+        "action": "点击星标",
+        "expected": "切换收藏状态和 pressed"
+      }
+    ]
+  },
+  {
+    "id": "TextInput",
+    "title": "单行输入",
+    "purpose": "录入简短文本，输入只保留在当前预览。",
+    "level": "primitive",
+    "scenes": [
+      "website",
+      "blog",
+      "admin",
+      "webapp"
+    ],
+    "roles": [
+      "main"
+    ],
+    "page": "detail",
+    "fields": [
+      {
+        "key": "label",
+        "label": "标签",
+        "type": "string"
+      },
+      {
+        "key": "initialValue",
+        "label": "初始文本",
+        "type": "string"
+      }
+    ],
+    "defaults": {
+      "label": "项目名称",
+      "initialValue": "个人工作台"
+    },
+    "layoutFields": [],
+    "interactions": [
+      {
+        "id": "demo",
+        "action": "输入文字",
+        "expected": "字段与回显同步变化"
+      }
+    ]
+  },
+  {
+    "id": "TextArea",
+    "title": "多行输入",
+    "purpose": "录入说明或较长内容。",
+    "level": "primitive",
+    "scenes": [
+      "website",
+      "blog",
+      "admin",
+      "webapp"
+    ],
+    "roles": [
+      "main"
+    ],
+    "page": "detail",
+    "fields": [
+      {
+        "key": "label",
+        "label": "标签",
+        "type": "string"
+      },
+      {
+        "key": "initialValue",
+        "label": "初始文本",
+        "type": "string"
+      }
+    ],
+    "defaults": {
+      "label": "项目说明",
+      "initialValue": "整理可复用的界面组件。"
+    },
+    "layoutFields": [],
+    "interactions": [
+      {
+        "id": "demo",
+        "action": "输入多行文本",
+        "expected": "回显当前文本"
+      }
+    ]
+  },
+  {
+    "id": "Select",
+    "title": "下拉选择",
+    "purpose": "在固定选项中选择内容分类。",
+    "level": "primitive",
+    "scenes": [
+      "website",
+      "blog",
+      "admin",
+      "webapp"
+    ],
+    "roles": [
+      "main"
+    ],
+    "page": "detail",
+    "fields": [
+      {
+        "key": "label",
+        "label": "标签",
+        "type": "string"
+      },
+      {
+        "key": "initialValue",
+        "label": "初始分类",
+        "type": "string",
+        "options": [
+          "设计",
+          "工程",
+          "内容"
+        ]
+      }
+    ],
+    "defaults": {
+      "label": "分类",
+      "initialValue": "设计"
+    },
+    "layoutFields": [],
+    "interactions": [
+      {
+        "id": "demo",
+        "action": "选择分类",
+        "expected": "显示当前选择"
+      }
+    ]
+  },
+  {
+    "id": "Checkbox",
+    "title": "复选框",
+    "purpose": "确认一个独立偏好。",
+    "level": "primitive",
+    "scenes": [
+      "website",
+      "blog",
+      "admin",
+      "webapp"
+    ],
+    "roles": [
+      "main"
+    ],
+    "page": "detail",
+    "fields": [
+      {
+        "key": "label",
+        "label": "标签",
+        "type": "string"
+      },
+      {
+        "key": "initialChecked",
+        "label": "初始勾选",
+        "type": "boolean"
+      }
+    ],
+    "defaults": {
+      "label": "接收更新摘要",
+      "initialChecked": true
+    },
+    "layoutFields": [],
+    "interactions": [
+      {
+        "id": "demo",
+        "action": "勾选或取消",
+        "expected": "勾选状态变化"
+      }
+    ]
+  },
+  {
+    "id": "RadioGroup",
+    "title": "单选组",
+    "purpose": "在互斥的阅读密度中选择一项。",
+    "level": "primitive",
+    "scenes": [
+      "website",
+      "blog",
+      "admin",
+      "webapp"
+    ],
+    "roles": [
+      "main"
+    ],
+    "page": "detail",
+    "fields": [
+      {
+        "key": "label",
+        "label": "标签",
+        "type": "string"
+      },
+      {
+        "key": "initialValue",
+        "label": "初始密度",
+        "type": "string",
+        "options": [
+          "舒适",
+          "紧凑"
+        ]
+      }
+    ],
+    "defaults": {
+      "label": "阅读密度",
+      "initialValue": "舒适"
+    },
+    "layoutFields": [],
+    "interactions": [
+      {
+        "id": "demo",
+        "action": "方向键切换选项",
+        "expected": "仅选中一项"
+      }
+    ]
+  },
+  {
+    "id": "Switch",
+    "title": "开关",
+    "purpose": "立即启用或关闭通知偏好。",
+    "level": "primitive",
+    "scenes": [
+      "website",
+      "blog",
+      "admin",
+      "webapp"
+    ],
+    "roles": [
+      "main"
+    ],
+    "page": "detail",
+    "fields": [
+      {
+        "key": "label",
+        "label": "标签",
+        "type": "string"
+      },
+      {
+        "key": "initialChecked",
+        "label": "初始开启",
+        "type": "boolean"
+      }
+    ],
+    "defaults": {
+      "label": "通知",
+      "initialChecked": true
+    },
+    "layoutFields": [],
+    "interactions": [
+      {
+        "id": "demo",
+        "action": "切换开关",
+        "expected": "开启/关闭文字同步变化"
+      }
+    ]
+  },
+  {
+    "id": "Slider",
+    "title": "滑块",
+    "purpose": "用键盘或拖动调整百分比。",
+    "level": "primitive",
+    "scenes": [
+      "website",
+      "blog",
+      "admin",
+      "webapp"
+    ],
+    "roles": [
+      "main"
+    ],
+    "page": "detail",
+    "fields": [
+      {
+        "key": "label",
+        "label": "标签",
+        "type": "string"
+      },
+      {
+        "key": "initialValue",
+        "label": "初始数值",
+        "type": "number",
+        "min": 0,
+        "max": 100
+      }
+    ],
+    "defaults": {
+      "label": "预览缩放",
+      "initialValue": 40
+    },
+    "layoutFields": [],
+    "interactions": [
+      {
+        "id": "demo",
+        "action": "拖动或按方向键",
+        "expected": "数值与滑块位置同步变化"
+      }
+    ]
+  },
+  {
+    "id": "DatePicker",
+    "title": "日期选择",
+    "purpose": "选择一个日历日期。",
+    "level": "primitive",
+    "scenes": [
+      "website",
+      "blog",
+      "admin",
+      "webapp"
+    ],
+    "roles": [
+      "main"
+    ],
+    "page": "detail",
+    "fields": [
+      {
+        "key": "label",
+        "label": "标签",
+        "type": "string"
+      }
+    ],
+    "defaults": {
+      "label": "计划日期"
+    },
+    "layoutFields": [],
+    "interactions": [
+      {
+        "id": "demo",
+        "action": "打开日历并选择日期",
+        "expected": "显示所选日期"
+      }
+    ]
+  },
+  {
+    "id": "Tabs",
+    "title": "标签页",
+    "purpose": "在相关内容之间切换。",
+    "level": "primitive",
+    "scenes": [
+      "website",
+      "blog",
+      "admin",
+      "webapp"
+    ],
+    "roles": [
+      "main"
+    ],
+    "page": "detail",
+    "fields": [
+      {
+        "key": "label",
+        "label": "概览标题",
+        "type": "string"
+      },
+      {
+        "key": "initialTab",
+        "label": "初始页",
+        "type": "string",
+        "options": [
+          "overview",
+          "details"
+        ]
+      }
+    ],
+    "defaults": {
+      "label": "项目概览",
+      "initialTab": "overview"
+    },
+    "layoutFields": [],
+    "interactions": [
+      {
+        "id": "demo",
+        "action": "切换到详细信息",
+        "expected": "页签与面板同步变化"
+      }
+    ]
+  },
+  {
+    "id": "Tag",
+    "title": "状态标签",
+    "purpose": "以文字说明一个状态，不仅依赖颜色。",
+    "level": "primitive",
+    "scenes": [
+      "website",
+      "blog",
+      "admin",
+      "webapp"
+    ],
+    "roles": [
+      "main"
+    ],
+    "page": "detail",
+    "fields": [
+      {
+        "key": "label",
+        "label": "标签文字",
+        "type": "string"
+      }
+    ],
+    "defaults": {
+      "label": "待审核"
+    },
+    "layoutFields": [],
+    "interactions": []
+  },
+  {
+    "id": "Avatar",
+    "title": "文字头像",
+    "purpose": "使用本地文字标识作者，无外部图片依赖。",
+    "level": "primitive",
+    "scenes": [
+      "website",
+      "blog",
+      "admin",
+      "webapp"
+    ],
+    "roles": [
+      "main"
+    ],
+    "page": "detail",
+    "fields": [
+      {
+        "key": "label",
+        "label": "显示名称",
+        "type": "string"
+      }
+    ],
+    "defaults": {
+      "label": "林"
+    },
+    "layoutFields": [],
+    "interactions": []
+  },
+  {
+    "id": "Tooltip",
+    "title": "辅助提示",
+    "purpose": "通过悬浮或键盘聚焦解释操作。",
+    "level": "primitive",
+    "scenes": [
+      "website",
+      "blog",
+      "admin",
+      "webapp"
+    ],
+    "roles": [
+      "main"
+    ],
+    "page": "detail",
+    "fields": [
+      {
+        "key": "label",
+        "label": "触发文字",
+        "type": "string"
+      },
+      {
+        "key": "description",
+        "label": "提示内容",
+        "type": "string"
+      }
+    ],
+    "defaults": {
+      "label": "查看说明",
+      "description": "此操作只影响本地演示。"
+    },
+    "layoutFields": [],
+    "interactions": [
+      {
+        "id": "demo",
+        "action": "聚焦或悬浮",
+        "expected": "出现提示内容"
+      }
+    ]
+  },
+  {
+    "id": "Skeleton",
+    "title": "加载骨架",
+    "purpose": "展示载入占位与完成后的内容。",
+    "level": "primitive",
+    "scenes": [
+      "website",
+      "blog",
+      "admin",
+      "webapp"
+    ],
+    "roles": [
+      "main"
+    ],
+    "page": "detail",
+    "fields": [
+      {
+        "key": "initialLoading",
+        "label": "初始加载",
+        "type": "boolean"
+      }
+    ],
+    "defaults": {
+      "initialLoading": true
+    },
+    "layoutFields": [],
+    "interactions": [
+      {
+        "id": "demo",
+        "action": "点击完成加载",
+        "expected": "占位切换为已加载内容；减少动态时不闪动"
+      }
+    ]
+  },
+  {
+    "id": "Progress",
+    "title": "进度指示",
+    "purpose": "演示可暂停、可手动推进的本地任务。",
+    "level": "primitive",
+    "scenes": [
+      "website",
+      "blog",
+      "admin",
+      "webapp"
+    ],
+    "roles": [
+      "main"
+    ],
+    "page": "detail",
+    "fields": [
+      {
+        "key": "initialValue",
+        "label": "初始进度",
+        "type": "number",
+        "min": 0,
+        "max": 100
+      }
+    ],
+    "defaults": {
+      "initialValue": 35
+    },
+    "layoutFields": [],
+    "interactions": [
+      {
+        "id": "demo",
+        "action": "启动或推进",
+        "expected": "进度增加至100%；离屏暂停，减少动态时仅手动推进"
+      }
+    ]
+  },
+  {
+    "id": "SiteHeader",
+    "title": "站点页头",
+    "purpose": "品牌、主导航与移动导航入口。",
+    "scenes": [
+      "website",
+      "blog"
+    ],
+    "roles": [
+      "header",
+      "navigation"
+    ],
+    "page": "marketing",
+    "fields": [
+      {
+        "key": "title",
+        "label": "站点名称",
+        "type": "string"
+      }
+    ],
+    "defaults": {
+      "title": "界面笔记"
+    },
+    "layoutFields": [],
+    "level": "section",
+    "interactions": [
+      {
+        "id": "demo",
+        "action": "选择导航或展开菜单",
+        "expected": "选中内容与当前导航同步"
+      }
+    ]
+  },
+  {
+    "id": "SiteFooter",
+    "title": "站点页脚",
+    "purpose": "提供清楚的站点说明与本地内容入口。",
+    "scenes": [
+      "website",
+      "blog"
+    ],
+    "roles": [
+      "footer"
+    ],
+    "page": "marketing",
+    "fields": [
+      {
+        "key": "title",
+        "label": "站点名称",
+        "type": "string"
+      }
+    ],
+    "defaults": {
+      "title": "界面笔记"
+    },
+    "layoutFields": [],
+    "level": "section",
+    "interactions": [
+      {
+        "id": "demo",
+        "action": "选择说明",
+        "expected": "显示对应站点说明"
+      }
+    ]
+  },
+  {
+    "id": "Hero",
+    "title": "首屏介绍",
+    "purpose": "用主标题、说明和手动轮播介绍产品用途。",
+    "scenes": [
+      "website"
+    ],
+    "roles": [
+      "main"
+    ],
+    "page": "marketing",
+    "fields": [
+      {
+        "key": "title",
+        "label": "标题",
+        "type": "string"
+      },
+      {
+        "key": "description",
+        "label": "说明",
+        "type": "string"
+      },
+      {
+        "key": "composition",
+        "label": "排版",
+        "type": "string",
+        "options": [
+          "stack",
+          "split",
+          "media-text"
+        ]
+      }
+    ],
+    "defaults": {
+      "title": "把界面想法变成可用的起点",
+      "description": "浏览真实组件，先体验，再选择。",
+      "composition": "split"
+    },
+    "layoutFields": [
+      "composition"
+    ],
+    "level": "section",
+    "interactions": [
+      {
+        "id": "demo",
+        "action": "点击下一项或开始了解",
+        "expected": "轮播切换内容，操作显示本地反馈"
+      }
+    ]
+  },
+  {
+    "id": "FeatureGrid",
+    "title": "功能网格",
+    "purpose": "以有层次的短说明组织功能。",
+    "scenes": [
+      "website",
+      "webapp"
+    ],
+    "roles": [
+      "main"
+    ],
+    "page": "marketing",
+    "fields": [
+      {
+        "key": "title",
+        "label": "标题",
+        "type": "string"
+      },
+      {
+        "key": "columns",
+        "label": "列数",
+        "type": "number",
+        "min": 1,
+        "max": 3
+      }
+    ],
+    "defaults": {
+      "title": "从真实体验开始",
+      "columns": 3
+    },
+    "layoutFields": [
+      "columns"
+    ],
+    "level": "section",
+    "interactions": []
+  },
+  {
+    "id": "PricingSection",
+    "title": "方案比较",
+    "purpose": "比较固定示例方案；金额与权益均为演示。",
+    "scenes": [
+      "website"
+    ],
+    "roles": [
+      "main"
+    ],
+    "page": "marketing",
+    "fields": [
+      {
+        "key": "title",
+        "label": "标题",
+        "type": "string"
+      }
+    ],
+    "defaults": {
+      "title": "选择适合的使用方式"
+    },
+    "layoutFields": [],
+    "level": "section",
+    "interactions": [
+      {
+        "id": "demo",
+        "action": "选择示例方案",
+        "expected": "显示所选方案，不创建订单"
+      }
+    ]
+  },
+  {
+    "id": "FaqSection",
+    "title": "常见问题",
+    "purpose": "展开与收起常见问题答案。",
+    "scenes": [
+      "website",
+      "webapp"
+    ],
+    "roles": [
+      "main"
+    ],
+    "page": "detail",
+    "fields": [
+      {
+        "key": "title",
+        "label": "标题",
+        "type": "string"
+      }
+    ],
+    "defaults": {
+      "title": "开始之前"
+    },
+    "layoutFields": [],
+    "level": "section",
+    "interactions": [
+      {
+        "id": "demo",
+        "action": "展开问题",
+        "expected": "显示对应答案"
+      }
+    ]
+  },
+  {
+    "id": "ArticleList",
+    "title": "文章列表",
+    "purpose": "按标题与摘要浏览固定演示文章。",
+    "scenes": [
+      "blog"
+    ],
+    "roles": [
+      "main"
+    ],
+    "page": "listing",
+    "fields": [
+      {
+        "key": "title",
+        "label": "标题",
+        "type": "string"
+      }
+    ],
+    "defaults": {
+      "title": "最近的界面笔记"
+    },
+    "layoutFields": [],
+    "level": "section",
+    "interactions": [
+      {
+        "id": "demo",
+        "action": "选择文章",
+        "expected": "显示所选文章摘要"
+      }
+    ]
+  },
+  {
+    "id": "ArticleDetail",
+    "title": "文章正文",
+    "purpose": "可读行宽的文章、日期和章节。",
+    "scenes": [
+      "blog"
+    ],
+    "roles": [
+      "main"
+    ],
+    "page": "article",
+    "fields": [
+      {
+        "key": "title",
+        "label": "标题",
+        "type": "string"
+      },
+      {
+        "key": "body",
+        "label": "正文",
+        "type": "string"
+      }
+    ],
+    "defaults": {
+      "title": "让组件先回答一个问题",
+      "body": "好的组件先解释用途，再让人理解如何操作。文字、状态和反馈应当形成同一条清楚的路径。"
+    },
+    "layoutFields": [],
+    "level": "section",
+    "interactions": []
+  },
+  {
+    "id": "AuthorProfile",
+    "title": "作者介绍",
+    "purpose": "用文字头像和简介说明作者背景。",
+    "scenes": [
+      "blog"
+    ],
+    "roles": [
+      "aside",
+      "main"
+    ],
+    "page": "article",
+    "fields": [
+      {
+        "key": "title",
+        "label": "作者名称",
+        "type": "string"
+      },
+      {
+        "key": "description",
+        "label": "简介",
+        "type": "string"
+      }
+    ],
+    "defaults": {
+      "title": "示例作者",
+      "description": "记录界面设计与前端工程的练习。"
+    },
+    "layoutFields": [],
+    "level": "section",
+    "interactions": []
+  },
+  {
+    "id": "NewsletterForm",
+    "title": "订阅表单",
+    "purpose": "校验邮箱并显示本地演示确认。",
+    "scenes": [
+      "website",
+      "blog"
+    ],
+    "roles": [
+      "main",
+      "footer"
+    ],
+    "page": "marketing",
+    "fields": [
+      {
+        "key": "title",
+        "label": "标题",
+        "type": "string"
+      }
+    ],
+    "defaults": {
+      "title": "订阅界面笔记"
+    },
+    "layoutFields": [],
+    "level": "section",
+    "interactions": [
+      {
+        "id": "demo",
+        "action": "填写邮箱并提交",
+        "expected": "校验错误或显示本地确认，不发送邮件"
+      }
+    ]
+  },
+  {
+    "id": "SidebarNavigation",
+    "title": "侧栏导航",
+    "purpose": "切换工作区栏目并显示当前内容。",
+    "scenes": [
+      "admin",
+      "webapp"
+    ],
+    "roles": [
+      "navigation",
+      "aside"
+    ],
+    "page": "dashboard",
+    "fields": [
+      {
+        "key": "title",
+        "label": "工作区名称",
+        "type": "string"
+      }
+    ],
+    "defaults": {
+      "title": "演示工作区"
+    },
+    "layoutFields": [],
+    "level": "section",
+    "interactions": [
+      {
+        "id": "demo",
+        "action": "选择栏目",
+        "expected": "高亮当前栏目并更新面板"
+      }
+    ]
+  },
+  {
+    "id": "BreadcrumbBar",
+    "title": "面包屑",
+    "purpose": "表达层级并可返回本地上级内容。",
+    "scenes": [
+      "admin",
+      "webapp",
+      "blog"
+    ],
+    "roles": [
+      "navigation"
+    ],
+    "page": "detail",
+    "fields": [
+      {
+        "key": "title",
+        "label": "当前页面",
+        "type": "string"
+      }
+    ],
+    "defaults": {
+      "title": "成员详情"
+    },
+    "layoutFields": [],
+    "level": "section",
+    "interactions": [
+      {
+        "id": "demo",
+        "action": "选择上级",
+        "expected": "显示本地层级选择"
+      }
+    ]
+  },
+  {
+    "id": "StatsOverview",
+    "title": "数据概览",
+    "purpose": "汇总固定30条示例成员的数量与状态。",
+    "scenes": [
+      "admin",
+      "webapp"
+    ],
+    "roles": [
+      "main"
+    ],
+    "page": "dashboard",
+    "fields": [
+      {
+        "key": "title",
+        "label": "标题",
+        "type": "string"
+      }
+    ],
+    "defaults": {
+      "title": "演示成员概览"
+    },
+    "layoutFields": [],
+    "level": "section",
+    "interactions": []
+  },
+  {
+    "id": "SearchFilters",
+    "title": "搜索筛选",
+    "purpose": "复用成员筛选器，对固定样本执行本地筛选。",
+    "scenes": [
+      "admin",
+      "webapp"
+    ],
+    "roles": [
+      "main"
+    ],
+    "page": "listing",
+    "fields": [
+      {
+        "key": "title",
+        "label": "标题",
+        "type": "string"
+      }
+    ],
+    "defaults": {
+      "title": "查找演示成员"
+    },
+    "layoutFields": [],
+    "level": "section",
+    "interactions": [
+      {
+        "id": "demo",
+        "action": "输入姓名或修改状态",
+        "expected": "匹配数量与列表同步更新"
+      }
+    ]
+  },
+  {
+    "id": "DataTable",
+    "title": "成员表格",
+    "purpose": "复用成员表格的排序、分页与编辑流程。",
+    "scenes": [
+      "admin",
+      "webapp"
+    ],
+    "roles": [
+      "main"
+    ],
+    "page": "listing",
+    "fields": [
+      {
+        "key": "title",
+        "label": "标题",
+        "type": "string"
+      }
+    ],
+    "defaults": {
+      "title": "演示成员"
+    },
+    "layoutFields": [],
+    "level": "section",
+    "interactions": [
+      {
+        "id": "demo",
+        "action": "排序、翻页、编辑",
+        "expected": "真实样本顺序、页码和姓名邮箱变化"
+      }
+    ]
+  },
+  {
+    "id": "PaginationBar",
+    "title": "分页导航",
+    "purpose": "切换固定文章列表的结果范围。",
+    "scenes": [
+      "admin",
+      "blog",
+      "webapp"
+    ],
+    "roles": [
+      "navigation"
+    ],
+    "page": "listing",
+    "fields": [
+      {
+        "key": "initialPage",
+        "label": "初始页码",
+        "type": "number",
+        "min": 1,
+        "max": 3
+      }
+    ],
+    "defaults": {
+      "initialPage": 1
+    },
+    "layoutFields": [],
+    "level": "section",
+    "interactions": [
+      {
+        "id": "demo",
+        "action": "切换页码",
+        "expected": "显示相应结果范围"
+      }
+    ]
+  },
+  {
+    "id": "EditDialog",
+    "title": "编辑弹窗",
+    "purpose": "复用成员编辑弹窗，演示校验、保存和取消。",
+    "scenes": [
+      "admin",
+      "webapp"
+    ],
+    "roles": [
+      "overlay"
+    ],
+    "page": "detail",
+    "fields": [
+      {
+        "key": "title",
+        "label": "区块标题",
+        "type": "string"
+      }
+    ],
+    "defaults": {
+      "title": "编辑演示成员"
+    },
+    "layoutFields": [],
+    "level": "section",
+    "interactions": [
+      {
+        "id": "demo",
+        "action": "打开弹窗并保存",
+        "expected": "校验姓名邮箱，保存本地数据并返回触发焦点"
+      }
+    ]
+  },
+  {
+    "id": "LoginForm",
+    "title": "登录表单",
+    "purpose": "校验邮箱与密码，不连接账户服务。",
+    "scenes": [
+      "webapp",
+      "admin"
+    ],
+    "roles": [
+      "main"
+    ],
+    "page": "account",
+    "fields": [
+      {
+        "key": "title",
+        "label": "标题",
+        "type": "string"
+      }
+    ],
+    "defaults": {
+      "title": "欢迎回来"
+    },
+    "layoutFields": [],
+    "level": "section",
+    "interactions": [
+      {
+        "id": "demo",
+        "action": "填写邮箱密码并提交",
+        "expected": "显示本地校验或演示确认，不建立登录会话"
+      }
+    ]
+  },
+  {
+    "id": "SettingsForm",
+    "title": "偏好设置",
+    "purpose": "保存显示名称和通知偏好到当前预览。",
+    "scenes": [
+      "webapp",
+      "admin"
+    ],
+    "roles": [
+      "main"
+    ],
+    "page": "account",
+    "fields": [
+      {
+        "key": "title",
+        "label": "标题",
+        "type": "string"
+      }
+    ],
+    "defaults": {
+      "title": "个人偏好"
+    },
+    "layoutFields": [],
+    "level": "section",
+    "interactions": [
+      {
+        "id": "demo",
+        "action": "修改名称与通知并保存",
+        "expected": "显示本地保存确认"
+      }
+    ]
+  },
+  {
+    "id": "ActivityFeed",
+    "title": "活动记录",
+    "purpose": "浏览有明确日期的本地演示记录。",
+    "scenes": [
+      "admin",
+      "webapp"
+    ],
+    "roles": [
+      "main",
+      "aside"
+    ],
+    "page": "dashboard",
+    "fields": [
+      {
+        "key": "title",
+        "label": "标题",
+        "type": "string"
+      }
+    ],
+    "defaults": {
+      "title": "近期演示活动"
+    },
+    "layoutFields": [],
+    "level": "section",
+    "interactions": []
+  }
+]
