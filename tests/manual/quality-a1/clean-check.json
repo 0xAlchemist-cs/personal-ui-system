@@ -9,7 +9,7 @@
   "node": "v22.15.0",
   "npm": "11.16.0",
   "os": "Microsoft Windows NT 10.0.26100.0",
-  "inheritedNODE_PATH": "C:\\Users\\Lenovo\\AppData\\Roaming\\npm\\node_modules",
+  "inheritedNODE_PATH": "<workspace>/AppData\\Roaming\\npm\\node_modules",
   "commands": [
     {
       "name": "quality-install",

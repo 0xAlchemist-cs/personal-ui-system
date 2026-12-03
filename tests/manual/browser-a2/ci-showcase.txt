@@ -57,18 +57,18 @@
 2026-10-24T10:39:18.0910187Z ##[endgroup]
 2026-10-24T10:39:18.1922041Z Syncing repository: 0xAlchemist-cs/personal-ui-system
 2026-10-24T10:39:18.1926874Z ##[group]Getting Git version info
-2026-10-24T10:39:18.1929685Z Working directory is '/home/runner/work/personal-ui-system/personal-ui-system'
+2026-10-24T10:39:18.1929685Z Working directory is '<workspace>/work/personal-ui-system/personal-ui-system'
 2026-10-24T10:39:18.1933807Z [command]/usr/bin/git version
 2026-10-24T10:39:18.1941781Z git version 2.55.0
 2026-10-24T10:39:18.1963561Z ##[endgroup]
-2026-10-24T10:39:18.1973420Z Temporarily overriding HOME='/home/runner/work/_temp/e87fbd7c-3a1e-4f4d-b8e5-08a4104ddc9d' before making global git config changes
+2026-10-24T10:39:18.1973420Z Temporarily overriding HOME='<workspace>/work/_temp/e87fbd7c-3a1e-4f4d-b8e5-08a4104ddc9d' before making global git config changes
 2026-10-24T10:39:18.1978734Z Adding repository directory to the temporary git global config as a safe directory
-2026-10-24T10:39:18.1983833Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/personal-ui-system/personal-ui-system
-2026-10-24T10:39:18.2020941Z Deleting the contents of '/home/runner/work/personal-ui-system/personal-ui-system'
+2026-10-24T10:39:18.1983833Z [command]/usr/bin/git config --global --add safe.directory <workspace>/work/personal-ui-system/personal-ui-system
+2026-10-24T10:39:18.2020941Z Deleting the contents of '<workspace>/work/personal-ui-system/personal-ui-system'
 2026-10-24T10:39:18.2025214Z ##[group]Determining repository object format
 2026-10-24T10:39:18.2028080Z ##[endgroup]
 2026-10-24T10:39:18.2030626Z ##[group]Initializing the repository
-2026-10-24T10:39:18.2033035Z [command]/usr/bin/git init /home/runner/work/personal-ui-system/personal-ui-system
+2026-10-24T10:39:18.2033035Z [command]/usr/bin/git init <workspace>/work/personal-ui-system/personal-ui-system
 2026-10-24T10:39:18.2122902Z hint: Using 'master' as the name for the initial branch. This default branch name
 2026-10-24T10:39:18.2126809Z hint: will change to "main" in Git 3.0. To configure the initial branch name
 2026-10-24T10:39:18.2130480Z hint: to use in all of your new repositories, which will suppress this warning,
@@ -82,7 +82,7 @@
 2026-10-24T10:39:18.2147833Z hint: 	git branch -m <name>
 2026-10-24T10:39:18.2149757Z hint:
 2026-10-24T10:39:18.2151891Z hint: Disable this message with "git config set advice.defaultBranchName false"
-2026-10-24T10:39:18.2156182Z Initialized empty Git repository in /home/runner/work/personal-ui-system/personal-ui-system/.git/
+2026-10-24T10:39:18.2156182Z Initialized empty Git repository in <workspace>/work/personal-ui-system/personal-ui-system/.git/
 2026-10-24T10:39:18.2163121Z [command]/usr/bin/git remote add origin https://github.com/0xAlchemist-cs/personal-ui-system
 2026-10-24T10:39:18.2184192Z ##[endgroup]
 2026-10-24T10:39:18.2186896Z ##[group]Disabling automatic garbage collection
@@ -98,9 +98,9 @@
 2026-10-24T10:39:18.2807861Z Removing includeIf entries pointing to credentials config files
 2026-10-24T10:39:18.2811200Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
 2026-10-24T10:39:18.2841723Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
-2026-10-24T10:39:18.3029154Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-bbec7c2e-2099-4690-ba43-3959d39f09fe.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
-2026-10-24T10:39:18.3107857Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/personal-ui-system/personal-ui-system/.git.path /home/runner/work/_temp/git-credentials-bbec7c2e-2099-4690-ba43-3959d39f09fe.config
-2026-10-24T10:39:18.3117886Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/personal-ui-system/personal-ui-system/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-bbec7c2e-2099-4690-ba43-3959d39f09fe.config
+2026-10-24T10:39:18.3029154Z [command]/usr/bin/git config --file <workspace>/work/_temp/git-credentials-bbec7c2e-2099-4690-ba43-3959d39f09fe.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-10-24T10:39:18.3107857Z [command]/usr/bin/git config --local includeIf.gitdir:<workspace>/work/personal-ui-system/personal-ui-system/.git.path <workspace>/work/_temp/git-credentials-bbec7c2e-2099-4690-ba43-3959d39f09fe.config
+2026-10-24T10:39:18.3117886Z [command]/usr/bin/git config --local includeIf.gitdir:<workspace>/work/personal-ui-system/personal-ui-system/.git/worktrees/*.path <workspace>/work/_temp/git-credentials-bbec7c2e-2099-4690-ba43-3959d39f09fe.config
 2026-10-24T10:39:18.3129829Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-bbec7c2e-2099-4690-ba43-3959d39f09fe.config
 2026-10-24T10:39:18.3161943Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-bbec7c2e-2099-4690-ba43-3959d39f09fe.config
 2026-10-24T10:39:18.3190098Z ##[endgroup]
@@ -133,16 +133,16 @@
 2026-10-24T10:39:19.6276318Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
 2026-10-24T10:39:19.6468735Z Removing includeIf entries pointing to credentials config files
 2026-10-24T10:39:19.6482260Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
-2026-10-24T10:39:19.6510008Z includeif.gitdir:/home/runner/work/personal-ui-system/personal-ui-system/.git.path
-2026-10-24T10:39:19.6511562Z includeif.gitdir:/home/runner/work/personal-ui-system/personal-ui-system/.git/worktrees/*.path
+2026-10-24T10:39:19.6510008Z includeif.gitdir:<workspace>/work/personal-ui-system/personal-ui-system/.git.path
+2026-10-24T10:39:19.6511562Z includeif.gitdir:<workspace>/work/personal-ui-system/personal-ui-system/.git/worktrees/*.path
 2026-10-24T10:39:19.6512819Z includeif.gitdir:/github/workspace/.git.path
 2026-10-24T10:39:19.6513781Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
-2026-10-24T10:39:19.6518951Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/personal-ui-system/personal-ui-system/.git.path
-2026-10-24T10:39:19.6541934Z /home/runner/work/_temp/git-credentials-bbec7c2e-2099-4690-ba43-3959d39f09fe.config
-2026-10-24T10:39:19.6551048Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/personal-ui-system/personal-ui-system/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-bbec7c2e\-2099\-4690\-ba43\-3959d39f09fe\.config
-2026-10-24T10:39:19.6586587Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/personal-ui-system/personal-ui-system/.git/worktrees/*.path
-2026-10-24T10:39:19.6616722Z /home/runner/work/_temp/git-credentials-bbec7c2e-2099-4690-ba43-3959d39f09fe.config
-2026-10-24T10:39:19.6620002Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/personal-ui-system/personal-ui-system/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-bbec7c2e\-2099\-4690\-ba43\-3959d39f09fe\.config
+2026-10-24T10:39:19.6518951Z [command]/usr/bin/git config --local --get-all includeif.gitdir:<workspace>/work/personal-ui-system/personal-ui-system/.git.path
+2026-10-24T10:39:19.6541934Z <workspace>/work/_temp/git-credentials-bbec7c2e-2099-4690-ba43-3959d39f09fe.config
+2026-10-24T10:39:19.6551048Z [command]/usr/bin/git config --local --unset includeif.gitdir:<workspace>/work/personal-ui-system/personal-ui-system/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-bbec7c2e\-2099\-4690\-ba43\-3959d39f09fe\.config
+2026-10-24T10:39:19.6586587Z [command]/usr/bin/git config --local --get-all includeif.gitdir:<workspace>/work/personal-ui-system/personal-ui-system/.git/worktrees/*.path
+2026-10-24T10:39:19.6616722Z <workspace>/work/_temp/git-credentials-bbec7c2e-2099-4690-ba43-3959d39f09fe.config
+2026-10-24T10:39:19.6620002Z [command]/usr/bin/git config --local --unset includeif.gitdir:<workspace>/work/personal-ui-system/personal-ui-system/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-bbec7c2e\-2099\-4690\-ba43\-3959d39f09fe\.config
 2026-10-24T10:39:19.6646815Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
 2026-10-24T10:39:19.6668222Z /github/runner_temp/git-credentials-bbec7c2e-2099-4690-ba43-3959d39f09fe.config
 2026-10-24T10:39:19.6681792Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-bbec7c2e\-2099\-4690\-ba43\-3959d39f09fe\.config
@@ -150,7 +150,7 @@
 2026-10-24T10:39:19.6731409Z /github/runner_temp/git-credentials-bbec7c2e-2099-4690-ba43-3959d39f09fe.config
 2026-10-24T10:39:19.6740370Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-bbec7c2e\-2099\-4690\-ba43\-3959d39f09fe\.config
 2026-10-24T10:39:19.6774260Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
-2026-10-24T10:39:19.6967394Z Removing credentials config '/home/runner/work/_temp/git-credentials-bbec7c2e-2099-4690-ba43-3959d39f09fe.config'
+2026-10-24T10:39:19.6967394Z Removing credentials config '<workspace>/work/_temp/git-credentials-bbec7c2e-2099-4690-ba43-3959d39f09fe.config'
 2026-10-24T10:39:19.6977327Z ##[endgroup]
 2026-10-24T10:39:19.7198012Z ##[group]Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
 2026-10-24T10:39:19.7198406Z with:
@@ -170,7 +170,7 @@
 2026-10-24T10:39:20.0114314Z Attempting to download 22.15.0...
 2026-10-24T10:39:21.1208254Z Acquiring 22.15.0 - x64 from https://github.com/actions/node-versions/releases/download/22.15.0-14621731016/node-22.15.0-linux-x64.tar.gz
 2026-10-24T10:39:21.6897820Z Extracting ...
-2026-10-24T10:39:21.7002552Z [command]/usr/bin/tar xz --strip 1 --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/6611578a-f37d-4796-ad61-600c9c09ad93 -f /home/runner/work/_temp/2dccfca8-d3b4-4550-9876-6d14874631d3
+2026-10-24T10:39:21.7002552Z [command]/usr/bin/tar xz --strip 1 --warning=no-unknown-keyword --overwrite -C <workspace>/work/_temp/6611578a-f37d-4796-ad61-600c9c09ad93 -f <workspace>/work/_temp/2dccfca8-d3b4-4550-9876-6d14874631d3
 2026-10-24T10:39:22.8060892Z Adding to the cache ...
 2026-10-24T10:39:24.2085148Z ##[group]Environment details
 2026-10-24T10:39:24.4262100Z node: v22.15.0
@@ -178,7 +178,7 @@
 2026-10-24T10:39:24.4262977Z yarn: 1.22.22
 2026-10-24T10:39:24.4263741Z ##[endgroup]
 2026-10-24T10:39:24.4280361Z [command]/opt/hostedtoolcache/node/22.15.0/x64/bin/npm config get cache
-2026-10-24T10:39:24.5103035Z /home/runner/.npm
+2026-10-24T10:39:24.5103035Z <workspace>/.npm
 2026-10-24T10:39:24.7320143Z npm cache is not found
 2026-10-24T10:39:24.7456414Z ##[group]Run npm install --global npm@11.16.0
 2026-10-24T10:39:24.7456889Z [36;1mnpm install --global npm@11.16.0[0m
@@ -260,7 +260,7 @@
 2026-10-24T10:39:38.7122081Z > vitest run
 2026-10-24T10:39:38.7122203Z 
 2026-10-24T10:39:39.0457319Z 
-2026-10-24T10:39:39.0465532Z [1m[30m[46m RUN [49m[39m[22m [36mv5.0.5 [39m[90m/home/runner/work/personal-ui-system/personal-ui-system/showcase/app[39m
+2026-10-24T10:39:39.0465532Z [1m[30m[46m RUN [49m[39m[22m [36mv5.0.5 [39m[90m<workspace>/work/personal-ui-system/personal-ui-system/showcase/app[39m
 2026-10-24T10:39:39.0466530Z 
 2026-10-24T10:39:39.2872350Z  [32m✓[39m src/features/members/member-query.test.ts [2m([22m[2m15 tests[22m[2m)[22m[32m 14[2mms[22m[39m
 2026-10-24T10:39:39.3049395Z  [32m✓[39m src/theme/resolve-tokens.test.ts [2m([22m[2m24 tests[22m[2m)[22m[32m 14[2mms[22m[39m
@@ -417,7 +417,7 @@
 2026-10-24T10:39:46.5588227Z [90m│[39m  [43mVite[49m [32m✓ built in 1.50s[39m
 2026-10-24T10:39:46.5602815Z [90m│[39m
 2026-10-24T10:39:46.5603289Z [32m◇[39m  Output directory:
-2026-10-24T10:39:46.5603966Z [90m│[39m  /home/runner/work/personal-ui-system/personal-ui-system/showcase/app/storybook-static
+2026-10-24T10:39:46.5603966Z [90m│[39m  <workspace>/work/personal-ui-system/personal-ui-system/showcase/app/storybook-static
 2026-10-24T10:39:46.5605393Z [90m│[39m
 2026-10-24T10:39:46.5605833Z [90m└[39m  Storybook build completed successfully
 2026-10-24T10:39:46.5606054Z 
@@ -654,7 +654,7 @@
 2026-10-24T10:40:08.6499764Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 184.3 MiB
 2026-10-24T10:40:08.7075899Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 184.3 MiB
 2026-10-24T10:40:08.7649543Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 184.3 MiB
-2026-10-24T10:40:11.2615978Z Chrome for Testing 151.0.7922.34 (playwright chromium v1234) downloaded to /home/runner/.cache/ms-playwright/chromium-1234
+2026-10-24T10:40:11.2615978Z Chrome for Testing 151.0.7922.34 (playwright chromium v1234) downloaded to <workspace>/.cache/ms-playwright/chromium-1234
 2026-10-24T10:40:11.2617943Z Downloading FFmpeg (playwright ffmpeg v1011) from https://cdn.playwright.dev/dbazure/download/playwright/builds/ffmpeg/1011/ffmpeg-linux.zip
 2026-10-24T10:40:12.2827884Z |                                                                                |   0% of 2.3 MiB
 2026-10-24T10:40:12.3081765Z |■■■■■■■■                                                                        |  10% of 2.3 MiB
@@ -667,7 +667,7 @@
 2026-10-24T10:40:12.3567201Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 2.3 MiB
 2026-10-24T10:40:12.3579768Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 2.3 MiB
 2026-10-24T10:40:12.3587187Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 2.3 MiB
-2026-10-24T10:40:12.4075269Z FFmpeg (playwright ffmpeg v1011) downloaded to /home/runner/.cache/ms-playwright/ffmpeg-1011
+2026-10-24T10:40:12.4075269Z FFmpeg (playwright ffmpeg v1011) downloaded to <workspace>/.cache/ms-playwright/ffmpeg-1011
 2026-10-24T10:40:12.4078171Z Downloading Chrome Headless Shell 151.0.7922.34 (playwright chromium-headless-shell v1234) from https://cdn.playwright.dev/builds/cft/151.0.7922.34/linux64/chrome-headless-shell-linux64.zip
 2026-10-24T10:40:13.4460209Z |                                                                                |   0% of 114.7 MiB
 2026-10-24T10:40:13.5678867Z |■■■■■■■■                                                                        |  10% of 114.7 MiB
@@ -680,7 +680,7 @@
 2026-10-24T10:40:13.8602299Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 114.7 MiB
 2026-10-24T10:40:13.8899788Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 114.7 MiB
 2026-10-24T10:40:13.9199889Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 114.7 MiB
-2026-10-24T10:40:15.7048995Z Chrome Headless Shell 151.0.7922.34 (playwright chromium-headless-shell v1234) downloaded to /home/runner/.cache/ms-playwright/chromium_headless_shell-1234
+2026-10-24T10:40:15.7048995Z Chrome Headless Shell 151.0.7922.34 (playwright chromium-headless-shell v1234) downloaded to <workspace>/.cache/ms-playwright/chromium_headless_shell-1234
 2026-10-24T10:40:15.7230868Z ##[group]Run npm run test:e2e
 2026-10-24T10:40:15.7231185Z [36;1mnpm run test:e2e[0m
 2026-10-24T10:40:15.7266713Z shell: /usr/bin/bash -e {0}
@@ -735,7 +735,7 @@ showcase/app/test-results/
 2026-10-24T10:40:42.2379011Z   DO_NOT_TRACK: 1
 2026-10-24T10:40:42.2379208Z ##[endgroup]
 2026-10-24T10:40:42.3820500Z Multiple search paths detected. Calculating the least common ancestor of all paths
-2026-10-24T10:40:42.3823088Z The least common ancestor is /home/runner/work/personal-ui-system/personal-ui-system/showcase/app. This will be the root directory of the artifact
+2026-10-24T10:40:42.3823088Z The least common ancestor is <workspace>/work/personal-ui-system/personal-ui-system/showcase/app. This will be the root directory of the artifact
 2026-10-24T10:40:42.3824613Z With the provided path, there will be 5 files uploaded
 2026-10-24T10:40:42.3826021Z Artifact name is valid!
 2026-10-24T10:40:42.3826548Z Root directory input is valid!
@@ -749,16 +749,16 @@ showcase/app/test-results/
 2026-10-24T10:40:43.9389051Z Artifact browser-report-1 has been successfully uploaded! Final size is 938183 bytes. Artifact ID is 12557970229
 2026-10-24T10:40:43.9392098Z Artifact download URL: https://github.com/0xAlchemist-cs/personal-ui-system/actions/runs/40086757728/artifacts/12557970229
 2026-10-24T10:40:43.9550693Z Post job cleanup.
-2026-10-24T10:40:44.0846155Z [command]/usr/bin/tar --posix -cf cache.tzst --exclude cache.tzst -P -C /home/runner/work/personal-ui-system/personal-ui-system --files-from manifest.txt --use-compress-program zstdmt
+2026-10-24T10:40:44.0846155Z [command]/usr/bin/tar --posix -cf cache.tzst --exclude cache.tzst -P -C <workspace>/work/personal-ui-system/personal-ui-system --files-from manifest.txt --use-compress-program zstdmt
 2026-10-24T10:40:45.4917934Z Sent 34865152 of 68779615 (50.7%), 33.3 MBs/sec
 2026-10-24T10:40:46.4586010Z Sent 68779615 of 68779615 (100.0%), 33.3 MBs/sec
 2026-10-24T10:40:46.6950620Z Cache saved with the key: node-cache-Linux-x64-npm-0286405ed07c19ef00f878feba88bbbd45e8522863eb7a7e844dd7b02893af22
 2026-10-24T10:40:46.7077988Z Post job cleanup.
 2026-10-24T10:40:46.7873910Z [command]/usr/bin/git version
 2026-10-24T10:40:46.7922107Z git version 2.55.0
-2026-10-24T10:40:46.7956346Z Temporarily overriding HOME='/home/runner/work/_temp/1e1128e4-8358-4fb8-9a5d-ddb9dac0f045' before making global git config changes
+2026-10-24T10:40:46.7956346Z Temporarily overriding HOME='<workspace>/work/_temp/1e1128e4-8358-4fb8-9a5d-ddb9dac0f045' before making global git config changes
 2026-10-24T10:40:46.7958200Z Adding repository directory to the temporary git global config as a safe directory
-2026-10-24T10:40:46.7962665Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/personal-ui-system/personal-ui-system
+2026-10-24T10:40:46.7962665Z [command]/usr/bin/git config --global --add safe.directory <workspace>/work/personal-ui-system/personal-ui-system
 2026-10-24T10:40:46.7992306Z Removing SSH command configuration
 2026-10-24T10:40:46.7998111Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
 2026-10-24T10:40:46.8029215Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
