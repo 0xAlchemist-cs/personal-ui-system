@@ -1,6 +1,28 @@
-# Showcase：成员管理示范页
+# UI Studio 与成员管理示范
 
-当前交付到 [Phase 02 任务 5](../../docs/superpowers/plans/2026-10-23-showcase-v1.md)。应用首页为成员管理示范页，支持本地组合筛选、创建时间排序、分页与姓名/邮箱编辑；React 应用与 17 个 Story 共用 `ShowcaseThemeProvider`。真实页面、状态、键盘、响应式与缩放验收见 [T5 正式验收](../../tests/manual/showcase-v1/review.md)。
+当前本地主入口：[UI Studio 项目库](http://127.0.0.1:5193/ui-studio/#/projects)，可一键打开灯塔示例。安装、验收与备份见 [Phase 05 稳定交付](../../docs/records/ui-studio-phase05-release.md)。以下独立候选保留各自历史范围。
+
+首页展示 113 项带专属中文 Prompt 的项目组件与动效；切换「coss ui 组件」可另外试玩 12 项源码组件。按来源、效果类别或关键词查找，在详情中操作真实预览，再复制 Prompt；复制被拒时可直接选取完整文本。
+
+共 49 项可排版：原 36 项、12 项 coss ui 和一个 Magic UI 浅网格标题区。其余动效提供预览和 Prompt。确认页面归属后比较方案，选稿编辑或从空容器自由拼装。项目保存在当前浏览器；参考包包含同一冻结版本的提示词、项目 JSON 与 PNG。
+
+在图库边逛边选，通过「查看已选」检查清单，再进入排版工作台确认分组。比较结构时可切换设备预览；选稿进入工作稿，或保留所选从空布局拼装。替换已有工作稿前会询问，取消可继续原稿与撤销历史。
+
+组件库/Prompt来源与验收另见[组件库记录](../../docs/records/component-library/final.md)。完整目标仍为 Magic UI79（77verified、2Tweet按用户决定暂缓）与React Bits218（license-review），不是全来源完成或已发布。旧成员页、M08项目模型和保存/历史合同保留。
+
+| 地址 | 用途 |
+| --- | --- |
+| `/`、`#/gallery` | 图库与搜索 |
+| `#/projects` | 本机项目、新建与 JSON 导入 |
+| `#/favorites` | 独立组件收藏 |
+| `#/project/<id>/cart` | 购物车与分组 |
+| `#/project/<id>/compare` | 方案比较 |
+| `#/project/<id>/edit` | 工作稿编辑 |
+| `#/examples/members` | 原成员示范页 |
+
+同一项目切换步骤保留撤销历史；离开或换项目先完成真实保存。写入失败会留在原项目，可重试或下载 JSON；需要重新确认的旧会话会先进入分组。窄屏可浏览图库与预览，主编辑手势建议在 ≥1024px 桌面使用。候选验证见 [M08 报告](../../docs/records/ui-studio-v1-review.md)。
+
+旧成员示范仍支持组合筛选、排序、分页与姓名/邮箱编辑；原 17 个 Story 及 `ShowcaseThemeProvider` 通路保留。历史正式验收见 [T5](../../tests/manual/showcase-v1/review.md)。
 
 后续 [A2 浏览器冒烟](../../docs/records/2026-10-24-p04-a2-browser-smoke.md) 已补充三视口 11 项可重复检查和 CI，实际修复 768px 编辑按钮聚焦后仍被裁切的问题；本轮没有扩大风格成熟度或重做 T5 全部人工验收。
 
@@ -23,9 +45,7 @@
 
 ## 安装与启动
 
-Windows 可双击桌面的 **UI system** 快捷方式启动工作台。它会打开浏览器，重复点击复用已启动的页面；首次缺少依赖时自动执行安装。启动窗口最小化运行，关闭该 PowerShell 窗口可停止服务；关闭浏览器标签不会停止服务。
-
-换电脑或移动仓库后，在仓库根目录运行 `powershell.exe -NoProfile -ExecutionPolicy Bypass -File tools/create-ui-system-shortcut.ps1` 重新创建快捷方式。快捷方式仅保存在本机桌面，项目中的启动脚本使用相对位置定位应用。入口固定为 `http://127.0.0.1:5173/`，端口冲突会提示，不自动切换地址。此快捷方式启动成员管理页；Storybook 按下文命令单独启动。
+本机可双击桌面的 **UI system** 快捷方式进入 5193；重复点击复用现有服务。换电脑或移动仓库，先按 [Phase 05](../../docs/records/ui-studio-phase05-release.md) 安装与构建，再从仓库根目录运行 `powershell.exe -NoProfile -File tools/create-ui-system-shortcut.ps1 -Studio`。不切换端口，避免打开不同的浏览器项目库。关闭负责启动预览的 PowerShell 窗口会停止服务，关闭浏览器标签不会。
 
 在仓库根目录运行：
 
@@ -90,7 +110,7 @@ npm run build
 npm run test:e2e
 ```
 
-Linux 首次安装需要系统依赖时使用 `npx --no-install playwright install --with-deps chromium`，CI 已执行该命令。Playwright 自行启动并关闭回环地址 `127.0.0.1:5187` 的 preview；端口被占用会失败，不复用可能陈旧的服务。测试使用包内固定 Chromium，在 1440×900、768×1024、375×812 执行 11 项行为与布局检查，单 worker、零重试。
+Linux 首次安装需要系统依赖时使用 `npx --no-install playwright install --with-deps chromium`，CI 已执行该命令。Playwright 自行启动并关闭回环地址 `127.0.0.1:5187` 的 preview；端口被占用会失败，不复用可能陈旧的服务。测试使用包内固定 Chromium、单 worker、零重试；1440×900、768×1024、375×812的原成员11项是历史子集，当前默认发现还包含Studio及新增图库/预览用例，实际执行/跳过以当次报告为准。S05只做适用局部验收，没有重跑这些完整旧矩阵。
 
 `playwright-report/` 保存 HTML，`test-results/results.json` 保存机器结果；失败保留截图和 trace。执行 `npx --no-install playwright show-report` 查看报告，或 `npx --no-install playwright show-trace <trace.zip>` 诊断失败。CI 在浏览器步骤实际执行后上传这些目录，保留 7 天。本轮没有像素基线；附件截图用于诊断，配置禁止创建/更新快照。自动化范围和首次失败证据见 [A2 实施报告](../../docs/records/2026-10-24-p04-a2-browser-smoke.md)。
 

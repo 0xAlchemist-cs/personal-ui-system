@@ -1,0 +1,49 @@
+[
+  {
+    "id": "magicui/interactive-grid-pattern",
+    "check": "grid-hover",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {
+          "hover": "stroke-gray-400/30 transition-all duration-100 ease-in-out not-[&:hover]:duration-1000 fill-gray-300/30"
+        },
+        "screenshot": "interactive-grid-pattern-no-preference.png",
+        "capturedAt": "2026-11-06T06:22:57.742Z",
+        "viewport": {
+          "width": 960,
+          "height": 776
+        },
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {
+          "hover": "stroke-gray-400/30 transition-all duration-100 ease-in-out not-[&:hover]:duration-1000 fill-gray-300/30",
+          "reduce": "animation-name:none; static content / direct interaction remains"
+        },
+        "screenshot": "interactive-grid-pattern-reduce.png",
+        "capturedAt": "2026-11-06T06:22:58.887Z",
+        "viewport": {
+          "width": 960,
+          "height": 776
+        },
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": []
+      }
+    ],
+    "upstream": "37ce829f18dd7d0a7219531a4249b664419933ea",
+    "assets": "No third-party media; source SVG/CSS and local text only"
+  }
+]

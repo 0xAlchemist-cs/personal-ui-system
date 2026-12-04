@@ -1,0 +1,66 @@
+{
+  "results": [
+    {
+      "id": "magicui/animated-circular-progress-bar",
+      "ready": true,
+      "promptCopied": true,
+      "cover": {
+        "width": 960,
+        "height": 600
+      },
+      "iframeContained": true,
+      "childDetached": true,
+      "focusRestored": true
+    },
+    {
+      "id": "magicui/animated-theme-toggler",
+      "ready": true,
+      "promptCopied": true,
+      "cover": {
+        "width": 960,
+        "height": 600
+      },
+      "iframeContained": true,
+      "childDetached": true,
+      "focusRestored": true
+    },
+    {
+      "id": "magicui/avatar-circles",
+      "ready": true,
+      "promptCopied": true,
+      "cover": {
+        "width": 960,
+        "height": 600
+      },
+      "iframeContained": true,
+      "childDetached": true,
+      "focusRestored": true
+    },
+    {
+      "id": "magicui/backlight",
+      "ready": true,
+      "promptCopied": true,
+      "cover": {
+        "width": 960,
+        "height": 600
+      },
+      "iframeContained": true,
+      "childDetached": true,
+      "focusRestored": true
+    },
+    {
+      "id": "magicui/bento-grid",
+      "ready": true,
+      "promptCopied": true,
+      "cover": {
+        "width": 960,
+        "height": 600
+      },
+      "iframeContained": true,
+      "childDetached": true,
+      "focusRestored": true
+    }
+  ],
+  "expectedErrors": [],
+  "unexpectedErrors": []
+}

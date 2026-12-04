@@ -3,6 +3,7 @@ import os from 'node:os';
 
 export default defineConfig({
   testDir: './e2e',
+  testMatch: ['members.spec.ts', 'navigation.spec.ts'],
   fullyParallel: false,
   workers: 1,
   retries: 0,

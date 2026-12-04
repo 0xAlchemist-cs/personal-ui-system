@@ -1,0 +1,51 @@
+/* Fixed Magic UI registry animations, plus accordion definitions from styles/globals.css. */
+@theme inline {
+  --animate-marquee: marquee var(--duration) infinite linear;
+  --animate-marquee-vertical: marquee-vertical var(--duration) linear infinite;
+  --animate-orbit: orbit calc(var(--duration) * 1s) linear infinite;
+  --animate-accordion-down: accordion-down 0.2s ease-out;
+  --animate-accordion-up: accordion-up 0.2s ease-out;
+  @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(calc(-100% - var(--gap))); } }
+  @keyframes marquee-vertical { from { transform: translateY(0); } to { transform: translateY(calc(-100% - var(--gap))); } }
+  @keyframes orbit {
+    0% { transform: rotate(calc(var(--angle) * 1deg)) translateY(calc(var(--radius) * 1px)) rotate(calc(var(--angle) * -1deg)); }
+    100% { transform: rotate(calc(var(--angle) * 1deg + 360deg)) translateY(calc(var(--radius) * 1px)) rotate(calc((var(--angle) * -1deg) - 360deg)); }
+  }
+  @keyframes accordion-down { from { height: 0; } to { height: var(--radix-accordion-content-height); } }
+  @keyframes accordion-up { from { height: var(--radix-accordion-content-height); } to { height: 0; } }
+}
+::view-transition-old(root), ::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
+:root { --effect-muted-background: #ede9f5; }
+:root.dark { --effect-muted-background: #302c3c; }
+.s03-media-card { width: min(520px, 90%); margin: 0; text-align: center; }
+.s03-media-card video { width: 100%; border-radius: 18px; aspect-ratio: 16/9; object-fit: cover; }
+.s03-media-card figcaption, .s03-map figcaption, .s03-pixel figcaption { position: relative; margin-top: 24px; font-size: 14px; color: var(--effect-muted); text-align: center; }
+.s03-bento { width: 100%; }
+.s03-bento > p { margin-top: 20px; text-align: center; }
+.s03-bento-background { padding: 24px; color: #7c3aed; font-size: 30px; font-weight: 650; letter-spacing: -.03em; }
+.s03-theme-toggle { padding: 24px; border-radius: 50%; }
+.s03-theme-toggle svg { width: 32px; height: 32px; }
+.s03-map { width: 100%; margin: 0; }
+.s03-map > svg { max-height: 300px; }
+.s03-file-tree { width: min(400px, 100%); padding: 24px; border: 1px solid var(--effect-border); border-radius: 18px; }
+.s03-file-tree > h2 { font-size: 28px; margin-bottom: 20px; }
+.s03-file-tree button { min-height: 32px; }
+.s03-file-tree > p { font-size: 13px; color: var(--effect-muted); margin-top: 12px; }
+.s03-marquee { width: 100%; overflow: hidden; }
+.s03-marquee article { width: 180px; min-height: 180px; padding: 24px; border: 1px solid var(--effect-border); border-radius: 18px; }
+.s03-marquee article > span { color: #7c3aed; font-size: 12px; }
+.s03-marquee h2 { font-size: 25px; margin-top: 24px; line-height: 1.3; }
+.s03-marquee > p { margin-top: 20px; text-align: center; color: var(--effect-muted); }
+.s03-orbit { position: relative; width: min(400px, 100%); height: 340px; display: flex; align-items: center; justify-content: center; }
+.s03-orbit h2 { font-size: 36px; font-weight: 600; }
+.s03-orbit .animate-orbit > span { width: 100%; height: 100%; display: grid; place-items: center; border-radius: 50%; background: #7c3aed; color: white; font-weight: 600; }
+.s03-pixel { margin: 0; }
+.s03-pixel img { width: 100%; height: 100%; }
+.s03-scroll-wrap { position: relative; width: min(420px, 100%); height: 330px; overflow: hidden; border: 1px solid var(--effect-border); border-radius: 18px; }
+.s03-scroll { height: 100%; overflow-y: auto; padding: 18px; }
+.s03-scroll article { min-height: 110px; padding: 18px; margin-bottom: 14px; border: 1px solid var(--effect-border); border-radius: 12px; }
+.s03-scroll article > span { font-size: 12px; color: #7c3aed; }
+.s03-scroll h2 { font-size: 24px; margin-top: 12px; }
+@media (prefers-reduced-motion: reduce) {
+  .s03-orbit .animate-orbit { transform: rotate(calc(var(--angle) * 1deg)) translateY(calc(var(--radius) * 1px)) rotate(calc(var(--angle) * -1deg)); }
+}

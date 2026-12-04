@@ -1,0 +1,69 @@
+[
+  {
+    "id": "magicui/android",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {
+          "decoded": {
+            "width": 640,
+            "height": 400,
+            "href": "data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20width='640'%20height='400'%20viewBox='0%200%20640%20400'%3e%3cdefs%3e%3clinearGradient%20id='sky'%20x2='1'%20y2='1'%3e%3cstop%20stop-color='%23e9d5ff'/%3e%3cstop%20offset='1'%20stop-color='%23ffedd5'/%3e%3c/linearGradient%3e%3clinearGradient%20id='hill'%20y2='1'%3e%3cstop%20stop-color='%237c3aed'/%3e%3cstop%20offset='1'%20stop-color='%23312e81'/%3e%3c/linearGradient%3e%3c/defs%3e%3crect%20width='640'%20height='400'%20fill='url(%23sky)'/%3e%3ccircle%20cx='470'%20cy='115'%20r='58'%20fill='%23fb923c'/%3e%3cpath%20d='M0%20320%20160%20115%20360%20400H0Z'%20fill='%23c4b5fd'/%3e%3cpath%20d='m200%20400%20195-230%20245%20230Z'%20fill='%23a78bfa'/%3e%3cpath%20d='M0%20400V345q180-150%20365%200t275-25v80Z'%20fill='url(%23hill)'/%3e%3cpath%20d='M0%20370q190-50%20330%2010t310-10'%20fill='none'%20stroke='%23f5d0fe'%20stroke-width='4'/%3e%3c/svg%3e"
+          },
+          "before": "rgb(229, 229, 229)",
+          "after": "rgb(64, 64, 64)",
+          "staticSvg": true
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "android-no-preference.png",
+        "capturedAt": "2026-11-06T12:11:03.850Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {
+          "decoded": {
+            "width": 640,
+            "height": 400,
+            "href": "data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20width='640'%20height='400'%20viewBox='0%200%20640%20400'%3e%3cdefs%3e%3clinearGradient%20id='sky'%20x2='1'%20y2='1'%3e%3cstop%20stop-color='%23e9d5ff'/%3e%3cstop%20offset='1'%20stop-color='%23ffedd5'/%3e%3c/linearGradient%3e%3clinearGradient%20id='hill'%20y2='1'%3e%3cstop%20stop-color='%237c3aed'/%3e%3cstop%20offset='1'%20stop-color='%23312e81'/%3e%3c/linearGradient%3e%3c/defs%3e%3crect%20width='640'%20height='400'%20fill='url(%23sky)'/%3e%3ccircle%20cx='470'%20cy='115'%20r='58'%20fill='%23fb923c'/%3e%3cpath%20d='M0%20320%20160%20115%20360%20400H0Z'%20fill='%23c4b5fd'/%3e%3cpath%20d='m200%20400%20195-230%20245%20230Z'%20fill='%23a78bfa'/%3e%3cpath%20d='M0%20400V345q180-150%20365%200t275-25v80Z'%20fill='url(%23hill)'/%3e%3cpath%20d='M0%20370q190-50%20330%2010t310-10'%20fill='none'%20stroke='%23f5d0fe'%20stroke-width='4'/%3e%3c/svg%3e"
+          },
+          "before": "rgb(229, 229, 229)",
+          "after": "rgb(64, 64, 64)",
+          "staticSvg": true
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "android-reduce.png",
+        "capturedAt": "2026-11-06T12:11:04.802Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      }
+    ]
+  }
+]

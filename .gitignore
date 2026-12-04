@@ -16,3 +16,7 @@ Thumbs.db
 __pycache__/
 
 # Keep reviewed screenshot baselines versioned when introduced.
+
+# UI Studio isolated daily-entry acceptance build
+/showcase/app/dist-local-acceptance/
+/showcase/app/dist-phase05/

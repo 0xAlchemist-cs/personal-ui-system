@@ -1,0 +1,54 @@
+{
+  "results": [
+    {
+      "id": "magicui/android",
+      "ready": true,
+      "promptCopied": true,
+      "cover": {
+        "width": 960,
+        "height": 600
+      },
+      "iframeContained": true,
+      "childDetached": true,
+      "focusRestored": true
+    },
+    {
+      "id": "magicui/safari",
+      "ready": true,
+      "promptCopied": true,
+      "cover": {
+        "width": 960,
+        "height": 600
+      },
+      "iframeContained": true,
+      "childDetached": true,
+      "focusRestored": true
+    },
+    {
+      "id": "magicui/iphone",
+      "ready": true,
+      "promptCopied": true,
+      "cover": {
+        "width": 960,
+        "height": 600
+      },
+      "iframeContained": true,
+      "childDetached": true,
+      "focusRestored": true
+    },
+    {
+      "id": "magicui/video-text",
+      "ready": true,
+      "promptCopied": true,
+      "cover": {
+        "width": 960,
+        "height": 600
+      },
+      "iframeContained": true,
+      "childDetached": true,
+      "focusRestored": true
+    }
+  ],
+  "expectedErrors": [],
+  "unexpectedErrors": []
+}

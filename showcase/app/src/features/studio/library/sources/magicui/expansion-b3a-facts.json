@@ -1,0 +1,213 @@
+[
+  {
+    "id": "magicui/android",
+    "title": "Android",
+    "purpose": "用真实上游SVG设备外观展示本地原创屏幕。",
+    "category": "media",
+    "cover": "/library-covers/magicui-s03/android.png",
+    "tags": [
+      "Android",
+      "用真实上游SVG设备外观展示本地原创屏幕。"
+    ],
+    "files": [
+      "apps/www/registry/magicui/android.tsx",
+      "apps/www/registry/example/android-demo.tsx"
+    ],
+    "dependencies": [
+      {
+        "name": "react 19.3.1 / react-dom 19.3.1",
+        "usage": "当前独立客户端预览，保留目标框架。"
+      },
+      {
+        "name": "Tailwind 4.1.13",
+        "usage": "仅子文档；本批无新增registry动画CSS，编译来源所需类。"
+      }
+    ],
+    "parameters": [
+      {
+        "name": "src",
+        "meaning": "屏幕图像",
+        "example": "studio-landscape.svg"
+      },
+      {
+        "name": "width / height",
+        "meaning": "原始SVG尺寸",
+        "example": "433 / 882"
+      },
+      {
+        "name": "className",
+        "meaning": "保持视图比例缩放",
+        "example": "'h-[430px] w-auto'"
+      }
+    ],
+    "sampleUsage": "import { Android } from '../../vendor/magicui/android';\nimport image from './assets/studio-landscape.svg';\nexport default function AndroidDemo() {\n return <section data-effect=\"android\" className=\"text-center\"><Android src={image} className=\"mx-auto h-[430px] w-auto\" aria-label=\"Android外观与原创本地屏幕\"/><p className=\"mt-4 text-sm\">真实SVG设备框 · 本地原创屏幕</p></section>;\n}\n",
+    "constraints": [
+      "演示图是本项目原创SVG，非远程截图；本项为静态设备外观，不宣称Canvas或Android系统能力。保留上游viewBox与固定几何，不修改宽高坐标体系。videoSrc变体未由本例验证。",
+      "真实本地适配：showcase/app/src/features/studio/library/sources/magicui/android-demo.tsx；按复制位置调整相对import。",
+      "保留MIT；先读目标锁与已有组件，不安装latest、不迁移框架。",
+      "仅预览/Prompt，不支持本工作台购物车或画布。"
+    ]
+  },
+  {
+    "id": "magicui/safari",
+    "title": "Safari",
+    "purpose": "真实Safari SVG外观与HTML屏幕层显示原创本地图。",
+    "category": "media",
+    "cover": "/library-covers/magicui-s03/safari.png",
+    "tags": [
+      "Safari",
+      "真实Safari SVG外观与HTML屏幕层显示原创本地图。"
+    ],
+    "files": [
+      "apps/www/registry/magicui/safari.tsx",
+      "apps/www/registry/example/safari-demo.tsx"
+    ],
+    "dependencies": [
+      {
+        "name": "react 19.3.1 / react-dom 19.3.1",
+        "usage": "当前独立客户端预览，保留目标框架。"
+      },
+      {
+        "name": "Tailwind 4.1.13",
+        "usage": "仅子文档；本批无新增registry动画CSS，编译来源所需类。"
+      }
+    ],
+    "parameters": [
+      {
+        "name": "imageSrc",
+        "meaning": "屏幕图像",
+        "example": "studio-landscape.svg"
+      },
+      {
+        "name": "url",
+        "meaning": "仅显示地址文字",
+        "example": "'studio.local'"
+      },
+      {
+        "name": "mode",
+        "meaning": "工具栏模式",
+        "example": "'default'"
+      }
+    ],
+    "sampleUsage": "import { Safari } from '../../vendor/magicui/safari';\nimport image from './assets/studio-landscape.svg';\nexport default function SafariDemo() {\n return <section data-effect=\"safari\" className=\"w-full max-w-2xl text-center\"><Safari imageSrc={image} url=\"studio.local\" mode=\"default\" aria-label=\"Safari外观与原创本地屏幕\"/><p className=\"mt-6 text-sm\">studio.local仅展示地址文字，不发起请求</p></section>;\n}\n",
+    "constraints": [
+      "地址只作文本，不访问studio.local；真实本地屏幕图解码并由上游mask露出。不是浏览器模拟器，videoSrc/simple变体未由本例验证。",
+      "真实本地适配：showcase/app/src/features/studio/library/sources/magicui/safari-demo.tsx；按复制位置调整相对import。",
+      "保留MIT；先读目标锁与已有组件，不安装latest、不迁移框架。",
+      "仅预览/Prompt，不支持本工作台购物车或画布。"
+    ]
+  },
+  {
+    "id": "magicui/iphone",
+    "title": "iPhone",
+    "purpose": "真实iPhone设备SVG与圆角屏幕层呈现原创本地图。",
+    "category": "media",
+    "cover": "/library-covers/magicui-s03/iphone.png",
+    "tags": [
+      "iPhone",
+      "真实iPhone设备SVG与圆角屏幕层呈现原创本地图。"
+    ],
+    "files": [
+      "apps/www/registry/magicui/iphone.tsx",
+      "apps/www/registry/example/iphone-demo.tsx"
+    ],
+    "dependencies": [
+      {
+        "name": "react 19.3.1 / react-dom 19.3.1",
+        "usage": "当前独立客户端预览，保留目标框架。"
+      },
+      {
+        "name": "Tailwind 4.1.13",
+        "usage": "仅子文档；本批无新增registry动画CSS，编译来源所需类。"
+      }
+    ],
+    "parameters": [
+      {
+        "name": "src",
+        "meaning": "屏幕图片",
+        "example": "studio-landscape.svg"
+      },
+      {
+        "name": "className",
+        "meaning": "局部最大宽度",
+        "example": "'max-w-[210px]'"
+      }
+    ],
+    "sampleUsage": "import { Iphone } from '../../vendor/magicui/iphone';\nimport image from './assets/studio-landscape.svg';\nexport default function IphoneDemo() {\n return <section data-effect=\"iphone\" className=\"text-center\"><Iphone src={image} className=\"mx-auto max-w-[210px]\" aria-label=\"iPhone外观与原创本地屏幕\"/><p className=\"mt-4 text-sm\">真实SVG设备框 · 本地原创屏幕</p></section>;\n}\n",
+    "constraints": [
+      "纯设备外观，非iOS交互模拟器；本地原创SVG真实加载，不使用空白屏幕或第三方站点截图。videoSrc变体未由本例验证。",
+      "真实本地适配：showcase/app/src/features/studio/library/sources/magicui/iphone-demo.tsx；按复制位置调整相对import。",
+      "保留MIT；先读目标锁与已有组件，不安装latest、不迁移框架。",
+      "仅预览/Prompt，不支持本工作台购物车或画布。"
+    ]
+  },
+  {
+    "id": "magicui/video-text",
+    "title": "Video Text",
+    "purpose": "用真实SVG文字遮罩显示原创WebM动态光场，支持播放暂停。",
+    "category": "media",
+    "cover": "/library-covers/magicui-s03/video-text.png",
+    "tags": [
+      "Video Text",
+      "用真实SVG文字遮罩显示原创WebM动态光场，支持播放暂停。"
+    ],
+    "files": [
+      "apps/www/registry/magicui/video-text.tsx",
+      "apps/www/registry/example/video-text-demo.tsx",
+      "apps/www/lib/utils.ts"
+    ],
+    "dependencies": [
+      {
+        "name": "react 19.3.1 / react-dom 19.3.1",
+        "usage": "当前独立客户端预览，保留目标框架。"
+      },
+      {
+        "name": "clsx 2.1.1 / tailwind-merge 3.3.1",
+        "usage": "局部cn。"
+      },
+      {
+        "name": "Tailwind 4.1.13",
+        "usage": "仅子文档；本批无新增registry动画CSS，编译来源所需类。"
+      }
+    ],
+    "parameters": [
+      {
+        "name": "src",
+        "meaning": "本地原创视频",
+        "example": "studio-light-loop.webm"
+      },
+      {
+        "name": "children",
+        "meaning": "遮罩文字",
+        "example": "'STUDIO'"
+      },
+      {
+        "name": "fontSize",
+        "meaning": "字号vw",
+        "example": "9"
+      },
+      {
+        "name": "autoPlay",
+        "meaning": "normal自动/reduce暂停",
+        "example": "true / false"
+      },
+      {
+        "name": "muted / loop",
+        "meaning": "静音循环",
+        "example": "true"
+      },
+      {
+        "name": "preload",
+        "meaning": "预载策略",
+        "example": "'auto'"
+      }
+    ],
+    "sampleUsage": "import { useRef, useState } from 'react';\nimport { VideoText } from '../../vendor/magicui/video-text';\nimport { useReducedMotion } from './use-reduced-motion';\nimport video from './assets/studio-light-loop.webm';\nexport default function VideoTextDemo() {\n const reduce=useReducedMotion(),ref=useRef<HTMLElement>(null),[playing,setPlaying]=useState(!reduce);\n return <section ref={ref} data-effect=\"video-text\" className=\"w-full max-w-3xl rounded-2xl bg-slate-950 p-8 text-center text-white\"><div className=\"h-64\"><VideoText src={video} fontSize={9} autoPlay={!reduce} muted loop preload=\"auto\">STUDIO</VideoText></div><button className=\"rounded-lg border px-5 py-3\" onClick={async()=>{const v=ref.current!.querySelector('video')!;if(v.paused){await v.play();setPlaying(true);}else{v.pause();setPlaying(false);}}}>{playing?'暂停本地视频':'播放本地视频'}</button><p className=\"mt-5 text-sm\">真实原创WebM文字遮罩 · {reduce?'默认暂停，允许手动播放':'静音循环'}</p></section>;\n}\n",
+    "constraints": [
+      "reduce默认暂停但真实解码首帧，允许用户手动播放；示例使用本项目原创640×360 VP9 WebM，目标替换为自己许可明确的本地视频，不下载上游海洋视频。依赖目标浏览器媒体/SVG mask支持，传固定纯文本而非HTML。",
+      "真实本地适配：showcase/app/src/features/studio/library/sources/magicui/video-text-demo.tsx；按复制位置调整相对import。",
+      "保留MIT；先读目标锁与已有组件，不安装latest、不迁移框架。",
+      "仅预览/Prompt，不支持本工作台购物车或画布。"
+    ]
+  }
+]

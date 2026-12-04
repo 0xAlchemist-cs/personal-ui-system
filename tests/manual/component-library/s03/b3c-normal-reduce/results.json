@@ -1,0 +1,389 @@
+[
+  {
+    "id": "magicui/retro-grid",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {
+          "before": [
+            {
+              "type": "webgl",
+              "draws": 56,
+              "visibleDraws": 56,
+              "rgbActive": 455,
+              "rgbSum": 141231,
+              "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+            }
+          ],
+          "after": [
+            {
+              "draws": 78,
+              "visibleDraws": 78,
+              "rgbActive": 575,
+              "rgbSum": 182369
+            }
+          ],
+          "angle": 45,
+          "unmountGPU": [
+            {
+              "lost": false,
+              "errors": [],
+              "programs": 0,
+              "buffers": 0,
+              "textures": 0,
+              "framebuffers": 0
+            }
+          ]
+        },
+        "runningBefore": {
+          "raf": 1,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "retro-grid-no-preference.png",
+        "capturedAt": "2026-11-07T01:44:04.542Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {
+          "before": [
+            {
+              "type": "webgl",
+              "draws": 3,
+              "visibleDraws": 3,
+              "rgbActive": 445,
+              "rgbSum": 137252,
+              "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+            }
+          ],
+          "after": [
+            {
+              "draws": 3,
+              "visibleDraws": 3,
+              "rgbActive": 445,
+              "rgbSum": 137252
+            }
+          ],
+          "angle": 45,
+          "unmountGPU": [
+            {
+              "lost": false,
+              "errors": [],
+              "programs": 0,
+              "buffers": 0,
+              "textures": 0,
+              "framebuffers": 0
+            }
+          ]
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "retro-grid-reduce.png",
+        "capturedAt": "2026-11-07T01:44:06.901Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      }
+    ]
+  },
+  {
+    "id": "magicui/icon-cloud",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {
+          "context": "2d",
+          "before": {
+            "width": 400,
+            "height": 400,
+            "active": 14902
+          },
+          "after": {
+            "changedChannels": 69024
+          },
+          "pausedStatic": 14484,
+          "draggedChannels": 86609,
+          "userInitiatedPlayPause": true
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "icon-cloud-no-preference.png",
+        "capturedAt": "2026-11-07T01:44:09.583Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {
+          "context": "2d",
+          "before": {
+            "width": 400,
+            "height": 400,
+            "active": 15093
+          },
+          "after": {
+            "changedChannels": 0
+          },
+          "pausedStatic": 15093,
+          "draggedChannels": 88557,
+          "userInitiatedPlayPause": true
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "icon-cloud-reduce.png",
+        "capturedAt": "2026-11-07T01:44:12.128Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      }
+    ]
+  },
+  {
+    "id": "magicui/floating-3d-particles",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {
+          "context": "2d",
+          "before": {
+            "width": 768,
+            "height": 440,
+            "active": 3934
+          },
+          "after": {
+            "changedChannels": 30889
+          },
+          "drift": -0.8
+        },
+        "runningBefore": {
+          "raf": 1,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "floating-3d-particles-no-preference.png",
+        "capturedAt": "2026-11-07T01:44:14.094Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {
+          "context": "2d",
+          "before": {
+            "width": 768,
+            "height": 440,
+            "active": 3335
+          },
+          "after": {
+            "changedChannels": 0
+          },
+          "drift": -0.8
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "floating-3d-particles-reduce.png",
+        "capturedAt": "2026-11-07T01:44:15.996Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      }
+    ]
+  },
+  {
+    "id": "magicui/dither-field",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {
+          "pointer": [
+            383,
+            131,
+            0.8233526945114136
+          ],
+          "before": [
+            {
+              "type": "webgl2",
+              "draws": 62,
+              "visibleDraws": 31,
+              "rgbActive": 563,
+              "rgbSum": 258339,
+              "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+            }
+          ],
+          "after": [
+            {
+              "draws": 84,
+              "visibleDraws": 42,
+              "rgbActive": 570,
+              "rgbSum": 260175
+            }
+          ],
+          "pattern": "waves",
+          "realContextRebuild": true,
+          "unmountGPU": [
+            {
+              "lost": true,
+              "errors": [],
+              "programs": 0,
+              "buffers": 0,
+              "textures": 0,
+              "framebuffers": 0
+            },
+            {
+              "lost": true,
+              "errors": [],
+              "programs": 0,
+              "buffers": 0,
+              "textures": 0,
+              "framebuffers": 0
+            }
+          ]
+        },
+        "runningBefore": {
+          "raf": 1,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "dither-field-no-preference.png",
+        "capturedAt": "2026-11-07T01:44:18.776Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {
+          "before": [
+            {
+              "type": "webgl2",
+              "draws": 6,
+              "visibleDraws": 3,
+              "rgbActive": 549,
+              "rgbSum": 252471,
+              "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+            }
+          ],
+          "after": [
+            {
+              "draws": 6,
+              "visibleDraws": 3,
+              "rgbActive": 549,
+              "rgbSum": 252471
+            }
+          ],
+          "pattern": "waves",
+          "realContextRebuild": true,
+          "unmountGPU": [
+            {
+              "lost": true,
+              "errors": [],
+              "programs": 0,
+              "buffers": 0,
+              "textures": 0,
+              "framebuffers": 0
+            },
+            {
+              "lost": true,
+              "errors": [],
+              "programs": 0,
+              "buffers": 0,
+              "textures": 0,
+              "framebuffers": 0
+            }
+          ]
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "dither-field-reduce.png",
+        "capturedAt": "2026-11-07T01:44:20.981Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      }
+    ]
+  }
+]

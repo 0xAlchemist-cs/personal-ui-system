@@ -10,7 +10,9 @@
 
 ## 从这里开始
 
-下一轮产品方向已整理为 [UI Studio 大纲](docs/superpowers/plans/2026-11-01-ui-studio.md)：效果图库、购物车、三套方案、自由编辑与提示词导出。模块规格和执行提示词已分文件关联；当前仅有计划，桌面入口仍打开现有成员示范页。
+本地日常使用：[UI Studio 项目库](http://127.0.0.1:5193/ui-studio/#/projects)。5193 停机或主入口产物丢失时，见 [Windows 恢复、备份与回退](docs/guides/ui-studio-local-recovery.md)。
+
+UI Studio 可浏览 **125 项组件与动效**，其中 49 项可加入排版。先浏览真实预览和三个整页样板，再多选、比稿、编辑或自由拼装，最后导出 Prompt、项目 JSON、预览图和 ZIP。旧成员示范保留在 `#/examples/members`；安装与验收见 [Phase 05 稳定交付](docs/records/ui-studio-phase05-release.md)。
 
 1. 阅读 [AGENTS.md](AGENTS.md) 和 [前端开发规范](prompts/frontend-development.md)。
 2. 根据页面类型选择 [风格预设](design-system/styles/README.md)，读取对应的设计规则和 Token。
@@ -60,7 +62,7 @@ Windows 本机可双击桌面的 **UI system** 打开工作台；换电脑或移
 
 按 [复用策略](docs/guides/project-reuse.md) 将所需规范和 Token 保存为目标项目内的快照，并记录版本、来源与本地修改。快照内的引用必须闭合，项目应能独立检出、构建和部署。
 
-不要把 `D:\personal-ui-systerm` 或其他本机路径写进项目依赖、构建脚本或导入语句。官方 Skill 副本及来源随仓库保存；Storybook、Playwright、组件包与 Registry 分发仍按 [路线图](docs/roadmap.md) 演进。
+不要把本机绝对路径写进项目依赖、构建脚本或导入语句。官方 Skill 副本及来源随仓库保存；Storybook、Playwright、组件包与 Registry 分发仍按 [路线图](docs/roadmap.md) 演进。
 
 ## 维护
 

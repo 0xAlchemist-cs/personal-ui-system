@@ -1,0 +1,59 @@
+[
+  {
+    "id": "magicui/scroll-based-velocity",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {
+          "before": "translateX(-20.6126px)",
+          "baseline": "translateX(-39.6352px)",
+          "accelerated": "translateX(-100.813px)",
+          "scrollY": 160,
+          "copies": 6
+        },
+        "runningBefore": {
+          "raf": 1,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "scroll-based-velocity-no-preference.png",
+        "capturedAt": "2026-11-06T11:59:12.026Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 600
+        },
+        "errors": [],
+        "externalRequests": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {
+          "staticComplete": true
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "scroll-based-velocity-reduce.png",
+        "capturedAt": "2026-11-06T11:59:12.798Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 600
+        },
+        "errors": [],
+        "externalRequests": []
+      }
+    ]
+  }
+]

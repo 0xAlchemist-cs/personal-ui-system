@@ -1,0 +1,743 @@
+[
+  {
+    "id": "magicui/scroll-progress",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {
+          "before": {
+            "transform": "matrix(0, 0, 0, 1, 0, 0)",
+            "opacity": "1",
+            "filter": "none",
+            "background": "0% 0%",
+            "x": ""
+          },
+          "after": {
+            "transform": "none",
+            "opacity": "1",
+            "filter": "none",
+            "background": "0% 0%",
+            "x": ""
+          },
+          "scroll": 1164,
+          "actualDocumentScroll": true
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "scroll-progress-no-preference.png",
+        "capturedAt": "2026-11-06T11:44:52.970Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 600
+        },
+        "errors": [],
+        "externalRequests": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {
+          "before": {
+            "transform": "matrix(0, 0, 0, 1, 0, 0)",
+            "opacity": "1",
+            "filter": "none",
+            "background": "0% 0%",
+            "x": ""
+          },
+          "after": {
+            "transform": "none",
+            "opacity": "1",
+            "filter": "none",
+            "background": "0% 0%",
+            "x": ""
+          },
+          "scroll": 1164,
+          "actualDocumentScroll": true
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "scroll-progress-reduce.png",
+        "capturedAt": "2026-11-06T11:44:54.484Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 600
+        },
+        "errors": [],
+        "externalRequests": []
+      }
+    ]
+  },
+  {
+    "id": "magicui/dot-pattern",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {
+          "dots": 448,
+          "changed": true,
+          "sample": [
+            "0.713014",
+            "0.835754",
+            "0.755492",
+            "0.968354",
+            "0.4"
+          ]
+        },
+        "runningBefore": {
+          "raf": 1,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "dot-pattern-no-preference.png",
+        "capturedAt": "2026-11-06T11:44:58.150Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {
+          "dots": 448,
+          "changed": false,
+          "sample": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ]
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "dot-pattern-reduce.png",
+        "capturedAt": "2026-11-06T11:44:59.313Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      }
+    ]
+  },
+  {
+    "id": "magicui/border-beam",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {
+          "before": "1.25%",
+          "after": "9.15%",
+          "click": true
+        },
+        "runningBefore": {
+          "raf": 1,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "border-beam-no-preference.png",
+        "capturedAt": "2026-11-06T11:45:00.519Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {
+          "before": "100%",
+          "after": "100%",
+          "click": true
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "border-beam-reduce.png",
+        "capturedAt": "2026-11-06T11:45:01.684Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      }
+    ]
+  },
+  {
+    "id": "magicui/light-rays",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {
+          "before": [
+            {
+              "opacity": "0",
+              "transform": "matrix(0.912674, -0.408688, 0.408688, 0.912674, 0, 0)"
+            },
+            {
+              "opacity": "0",
+              "transform": "matrix(0.963255, -0.268587, 0.268587, 0.963255, 0, 0)"
+            },
+            {
+              "opacity": "0",
+              "transform": "matrix(0.992511, -0.122153, 0.122153, 0.992511, 0, 0)"
+            },
+            {
+              "opacity": "0",
+              "transform": "matrix(0.986205, -0.165526, 0.165526, 0.986205, 0, 0)"
+            },
+            {
+              "opacity": "0",
+              "transform": "matrix(0.96531, -0.261108, 0.261108, 0.96531, 0, 0)"
+            },
+            {
+              "opacity": "0",
+              "transform": "matrix(0.909355, 0.41602, -0.41602, 0.909355, 0, 0)"
+            }
+          ],
+          "after": [
+            {
+              "opacity": "0.0890913",
+              "transform": "matrix(0.915829, -0.401568, 0.401568, 0.915829, 0, 0)"
+            },
+            {
+              "opacity": "0.77419",
+              "transform": "matrix(0.979522, -0.201338, 0.201338, 0.979522, 0, 0)"
+            },
+            {
+              "opacity": "0",
+              "transform": "matrix(0.992511, -0.122153, 0.122153, 0.992511, 0, 0)"
+            },
+            {
+              "opacity": "0.390273",
+              "transform": "matrix(0.989392, -0.145273, 0.145273, 0.989392, 0, 0)"
+            },
+            {
+              "opacity": "0.715031",
+              "transform": "matrix(0.971376, -0.237549, 0.237549, 0.971376, 0, 0)"
+            },
+            {
+              "opacity": "0.106146",
+              "transform": "matrix(0.904579, 0.426306, -0.426306, 0.904579, 0, 0)"
+            }
+          ]
+        },
+        "runningBefore": {
+          "raf": 1,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "light-rays-no-preference.png",
+        "capturedAt": "2026-11-06T11:45:05.151Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {
+          "rays": 0,
+          "ambientLayers": 2
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "light-rays-reduce.png",
+        "capturedAt": "2026-11-06T11:45:06.054Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      }
+    ]
+  },
+  {
+    "id": "magicui/warp-background",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {
+          "beams": 12,
+          "before": "matrix(1, 0, 0, 1, -19.1484, 568.13)",
+          "after": "matrix(1, 0, 0, 1, -19.1484, 441.741)"
+        },
+        "runningBefore": {
+          "raf": 1,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "warp-background-no-preference.png",
+        "capturedAt": "2026-11-06T11:45:07.739Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {
+          "beams": 0,
+          "staticGrid": true
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "warp-background-reduce.png",
+        "capturedAt": "2026-11-06T11:45:08.609Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      }
+    ]
+  },
+  {
+    "id": "magicui/pointer",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {
+          "before": {
+            "left": "292px",
+            "top": "408px"
+          },
+          "after": {
+            "left": "442px",
+            "top": "458px"
+          }
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "pointer-no-preference.png",
+        "capturedAt": "2026-11-06T11:45:09.868Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {},
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "pointer-reduce.png",
+        "capturedAt": "2026-11-06T11:45:10.990Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      }
+    ]
+  },
+  {
+    "id": "magicui/lens",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {
+          "realMask": "radial-gradient(75px at 280px 160px, rgb(0, 0, 0) 100%, rgba(0, 0, 0, 0) 100%)",
+          "zoom": 2,
+          "keyboardPin": true
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "lens-no-preference.png",
+        "capturedAt": "2026-11-06T11:45:12.157Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {
+          "realMask": "radial-gradient(75px at 280px 160px, rgb(0, 0, 0) 100%, rgba(0, 0, 0, 0) 100%)",
+          "zoom": 2,
+          "keyboardPin": true
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "lens-reduce.png",
+        "capturedAt": "2026-11-06T11:45:13.310Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      }
+    ]
+  },
+  {
+    "id": "magicui/smooth-cursor",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {
+          "before": {
+            "left": "270.525px",
+            "top": "378.081px",
+            "transform": "translateX(-50%) translateY(-50%) scale(0.986856) rotate(104.294deg)"
+          },
+          "after": {
+            "left": "449.475px",
+            "top": "467.005px",
+            "transform": "translateX(-50%) translateY(-50%) rotate(111.022deg)"
+          }
+        },
+        "runningBefore": {
+          "raf": 1,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "smooth-cursor-no-preference.png",
+        "capturedAt": "2026-11-06T11:45:15.606Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {},
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "smooth-cursor-reduce.png",
+        "capturedAt": "2026-11-06T11:45:17.435Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      }
+    ]
+  },
+  {
+    "id": "magicui/animated-list",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {
+          "before": 1,
+          "after": 3
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "animated-list-no-preference.png",
+        "capturedAt": "2026-11-06T11:45:21.324Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {
+          "before": 3,
+          "after": 3
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "animated-list-reduce.png",
+        "capturedAt": "2026-11-06T11:45:22.890Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      }
+    ]
+  },
+  {
+    "id": "magicui/animated-grid-pattern",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {
+          "squares": 24,
+          "sampleBefore": [
+            {
+              "x": "145",
+              "y": "1",
+              "opacity": "0.0167516"
+            },
+            {
+              "x": "1",
+              "y": "325",
+              "opacity": "0"
+            },
+            {
+              "x": "757",
+              "y": "289",
+              "opacity": "0"
+            },
+            {
+              "x": "721",
+              "y": "145",
+              "opacity": "0"
+            }
+          ],
+          "sampleAfter": [
+            {
+              "x": "73",
+              "y": "1",
+              "opacity": "0.172213"
+            },
+            {
+              "x": "109",
+              "y": "37",
+              "opacity": "0.0716769"
+            },
+            {
+              "x": "505",
+              "y": "145",
+              "opacity": "0"
+            },
+            {
+              "x": "73",
+              "y": "1",
+              "opacity": "0"
+            }
+          ]
+        },
+        "runningBefore": {
+          "raf": 1,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "animated-grid-pattern-no-preference.png",
+        "capturedAt": "2026-11-06T11:45:26.969Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {
+          "squares": 24,
+          "sampleBefore": [
+            {
+              "x": "613",
+              "y": "181",
+              "opacity": "0.45"
+            },
+            {
+              "x": "217",
+              "y": "73",
+              "opacity": "0.45"
+            },
+            {
+              "x": "505",
+              "y": "253",
+              "opacity": "0.45"
+            },
+            {
+              "x": "289",
+              "y": "289",
+              "opacity": "0.45"
+            }
+          ],
+          "sampleAfter": [
+            {
+              "x": "613",
+              "y": "181",
+              "opacity": "0.45"
+            },
+            {
+              "x": "217",
+              "y": "73",
+              "opacity": "0.45"
+            },
+            {
+              "x": "505",
+              "y": "253",
+              "opacity": "0.45"
+            },
+            {
+              "x": "289",
+              "y": "289",
+              "opacity": "0.45"
+            }
+          ]
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "animated-grid-pattern-reduce.png",
+        "capturedAt": "2026-11-06T11:45:28.601Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      }
+    ]
+  }
+]

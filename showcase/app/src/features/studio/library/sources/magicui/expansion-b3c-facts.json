@@ -1,0 +1,267 @@
+[
+  {
+    "id": "magicui/retro-grid",
+    "title": "Retro Grid",
+    "purpose": "真实WebGL透视网格持续滚动，按钮改变实际投影角度。",
+    "category": "background",
+    "cover": "/library-covers/magicui-s03/retro-grid.png",
+    "tags": [
+      "Retro Grid",
+      "真实WebGL透视网格持续滚动，按钮改变实际投影角度。"
+    ],
+    "files": [
+      "apps/www/registry/magicui/retro-grid.tsx",
+      "apps/www/registry/example/retro-grid-demo.tsx",
+      "apps/www/lib/utils.ts"
+    ],
+    "dependencies": [
+      {
+        "name": "react 19.3.1 / react-dom 19.3.1",
+        "usage": "当前独立客户端预览，保留目标框架。"
+      },
+      {
+        "name": "clsx 2.1.1 / tailwind-merge 3.3.1",
+        "usage": "局部cn。"
+      },
+      {
+        "name": "Tailwind 4.1.13",
+        "usage": "仅子文档；本批无新增registry动画CSS，编译来源所需类。"
+      }
+    ],
+    "parameters": [
+      {
+        "name": "angle",
+        "meaning": "投影角度度数",
+        "example": "65 / 45"
+      },
+      {
+        "name": "cellSize",
+        "meaning": "网格像素",
+        "example": "48"
+      },
+      {
+        "name": "opacity",
+        "meaning": "整体透明度",
+        "example": "0.7"
+      },
+      {
+        "name": "lightLineColor / darkLineColor",
+        "meaning": "主题线色",
+        "example": "'#8b5cf6' / '#c4b5fd'"
+      }
+    ],
+    "sampleUsage": "import { useState } from 'react';\nimport { RetroGrid } from '../../vendor/magicui/retro-grid';\nexport default function RetroGridDemo() {\n const [angle,setAngle]=useState(65);\n return <section data-effect=\"retro-grid\" className=\"relative flex h-[440px] w-full max-w-3xl flex-col items-center justify-center overflow-hidden rounded-2xl border bg-background\"><RetroGrid angle={angle} cellSize={48} opacity={0.7} lightLineColor=\"#8b5cf6\" darkLineColor=\"#c4b5fd\"/><div className=\"relative z-10 text-center\"><h2 className=\"bg-linear-to-b from-pink-500 to-violet-700 bg-clip-text text-5xl font-bold text-transparent\">Future, in perspective</h2><p className=\"mt-5\">真实WebGL透视网格 · {angle}°</p><button className=\"mt-6 rounded-lg border bg-background/90 px-5 py-3\" onClick={()=>setAngle(v=>v===65?45:65)}>切换视角</button></div></section>;\n}\n",
+    "constraints": [
+      "保留固定上游shader、LOD与WebGL1 OES_standard_derivatives闭包；reduce绘制时间0的真实静态帧并停RAF。无GL或上下文丢失时有上游CSS网格降级，不能把降级截图当GPU通过；本次分别实测GL与恢复。",
+      "真实本地适配：showcase/app/src/features/studio/library/sources/magicui/retro-grid-demo.tsx；按复制位置调整相对import。",
+      "保留MIT；先读目标锁与已有组件，不安装latest、不迁移框架。",
+      "仅预览/Prompt，不支持本工作台购物车或画布。"
+    ]
+  },
+  {
+    "id": "magicui/icon-cloud",
+    "title": "Icon Cloud",
+    "purpose": "真实Canvas2D球面图标投影，支持拖动、暂停与用户主动恢复。",
+    "category": "interaction",
+    "cover": "/library-covers/magicui-s03/icon-cloud.png",
+    "tags": [
+      "Icon Cloud",
+      "真实Canvas2D球面图标投影，支持拖动、暂停与用户主动恢复。"
+    ],
+    "files": [
+      "apps/www/registry/magicui/icon-cloud.tsx",
+      "apps/www/registry/example/icon-cloud-demo.tsx",
+      "apps/www/lib/utils.ts",
+      "apps/www/components/ui/button.tsx"
+    ],
+    "dependencies": [
+      {
+        "name": "react 19.3.1 / react-dom 19.3.1",
+        "usage": "当前独立客户端预览，保留目标框架。"
+      },
+      {
+        "name": "clsx 2.1.1 / tailwind-merge 3.3.1",
+        "usage": "局部cn。"
+      },
+      {
+        "name": "Tailwind 4.1.13",
+        "usage": "仅子文档；本批无新增registry动画CSS，编译来源所需类。"
+      },
+      {
+        "name": "lucide-react 0.544.0",
+        "usage": "Actual play/pause control icons."
+      },
+      {
+        "name": "@radix-ui/react-slot 1.2.3 / class-variance-authority 0.7.1",
+        "usage": "固定上游Button闭包：Slot/cva/cn，MIT；随文完整Button或目标已有兼容接口。"
+      }
+    ],
+    "parameters": [
+      {
+        "name": "images",
+        "meaning": "24张本地原创图标URL",
+        "example": "Array.from({ length: 24 }, (_, i) => [a, b, c][i % 3]!)"
+      },
+      {
+        "name": "showControl",
+        "meaning": "展示真实播放暂停按钮",
+        "example": "true"
+      },
+      {
+        "name": "icons",
+        "meaning": "可替代images的SVG节点列表",
+        "example": "undefined（本例只使用images）"
+      }
+    ],
+    "sampleUsage": "import { IconCloud } from '../../vendor/magicui/icon-cloud';\nimport a from './assets/avatar-a.svg';\nimport b from './assets/avatar-b.svg';\nimport c from './assets/avatar-c.svg';\nconst images=Array.from({length:24},(_,i)=>[a,b,c][i%3]!);\nexport default function IconCloudDemo() {\n return <section data-effect=\"icon-cloud\" className=\"w-full max-w-md text-center\"><IconCloud images={images} showControl/><p className=\"mt-4 text-sm\">24张本地原创图标 · 真实Canvas球面投影</p></section>;\n}\n",
+    "constraints": [
+      "固定上游还依赖apps/www/components/ui/button.tsx；已列入同一37ce829来源并随文提供其仅cn import改相对路径的完整版本。目标也可复用自己的Button：需要variant=\"outline\"、size=\"icon\"、onClick、className、aria-label及children，不能默默留下不可解析的@/components/ui/button。原SimpleIcons替换为许可明确的本地图标，真实解码到Canvas2D而非WebGL。响应式坐标与错误反馈是本地适配：所有鼠标局部坐标用(e.clientX - rect.left) * (canvas.width / rect.width)，Y对应canvas.height / rect.height；上游固定400px时不含此换算。随文icon-cloud.patch使用img.onerror设置本组件imageError并显示role=alert、停止资产失败空转，目标项目不依赖本工作台错误消息链；换素材后由目标按key重挂重试，卸载清理图片回调。原生reduce默认暂停，允许用户主动播放。",
+      "真实本地适配：showcase/app/src/features/studio/library/sources/magicui/icon-cloud-demo.tsx；按复制位置调整相对import。",
+      "保留MIT；先读目标锁与已有组件，不安装latest、不迁移框架。",
+      "仅预览/Prompt，不支持本工作台购物车或画布。"
+    ]
+  },
+  {
+    "id": "magicui/floating-3d-particles",
+    "title": "Floating 3D Particles",
+    "purpose": "真实Canvas2D极坐标透视粒子旋转漂浮，可反转方向。",
+    "category": "background",
+    "cover": "/library-covers/magicui-s03/floating-3d-particles.png",
+    "tags": [
+      "Floating 3D Particles",
+      "真实Canvas2D极坐标透视粒子旋转漂浮，可反转方向。"
+    ],
+    "files": [
+      "apps/www/registry/magicui/floating-3d-particles.tsx",
+      "apps/www/registry/example/floating-3d-particles-demo.tsx",
+      "apps/www/lib/utils.ts"
+    ],
+    "dependencies": [
+      {
+        "name": "react 19.3.1 / react-dom 19.3.1",
+        "usage": "当前独立客户端预览，保留目标框架。"
+      },
+      {
+        "name": "clsx 2.1.1 / tailwind-merge 3.3.1",
+        "usage": "局部cn。"
+      },
+      {
+        "name": "Tailwind 4.1.13",
+        "usage": "仅子文档；本批无新增registry动画CSS，编译来源所需类。"
+      }
+    ],
+    "parameters": [
+      {
+        "name": "quantity",
+        "meaning": "桌面粒子数",
+        "example": "240"
+      },
+      {
+        "name": "color",
+        "meaning": "粒子色",
+        "example": "'#a78bfa'"
+      },
+      {
+        "name": "size",
+        "meaning": "平均半径像素",
+        "example": "4"
+      },
+      {
+        "name": "opacity",
+        "meaning": "平均透明度",
+        "example": "0.45"
+      },
+      {
+        "name": "drift",
+        "meaning": "逐帧垂直漂浮方向/速度",
+        "example": "0.8 / -0.8"
+      },
+      {
+        "name": "depth",
+        "meaning": "透视深度系数",
+        "example": "0.7"
+      }
+    ],
+    "sampleUsage": "import { useState } from 'react';\nimport { Floating3DParticles } from '../../vendor/magicui/floating-3d-particles';\nexport default function Floating3DParticlesDemo() {\n const [drift,setDrift]=useState(0.8);\n return <section data-effect=\"floating-3d-particles\" className=\"relative flex h-[440px] w-full max-w-3xl items-center justify-center overflow-hidden rounded-2xl bg-slate-950 text-white\"><Floating3DParticles quantity={240} color=\"#a78bfa\" size={4} opacity={0.45} drift={drift} depth={0.7}/><div className=\"relative z-10 text-center\"><h2 className=\"text-4xl font-semibold\">Depth without a scene</h2><p className=\"mt-5\">真实Canvas2D透视投影 · {drift>0?'向上漂浮':'向下漂浮'}</p><button className=\"mt-6 rounded-lg border px-5 py-3\" onClick={()=>setDrift(v=>-v)}>反转漂浮方向</button></div></section>;\n}\n",
+    "constraints": [
+      "上游是Canvas2D伪3D投影，非WebGL；手机<768按20%减量不变。上游暂停/离屏/reduce仍保留每帧空转RAF；真正停止是本地调度补丁，随文floating-3d-particles.patch可直接应用。tick开头s.rafId=null，未mounted或s.paused直接return且不安排下一帧；reduce只在staticDirty为true时画staticFrame并清脏标记，然后return。requestTick仅s.mounted && !s.paused && s.rafId===null时排帧；updatePause在暂停时cancelAnimationFrame并清句柄，恢复时requestTick。resize/偏好变化置staticDirty=true后requestTick，normal才持续调度；卸载先mounted=false、取消帧并断开观察器/监听。",
+      "真实本地适配：showcase/app/src/features/studio/library/sources/magicui/floating-3d-particles-demo.tsx；按复制位置调整相对import。",
+      "保留MIT；先读目标锁与已有组件，不安装latest、不迁移框架。",
+      "仅预览/Prompt，不支持本工作台购物车或画布。"
+    ]
+  },
+  {
+    "id": "magicui/dither-field",
+    "title": "Dither Field",
+    "purpose": "真实WebGL2双通道光场与8×8 Bayer有序抖色，支持指针光晕和模式切换。",
+    "category": "background",
+    "cover": "/library-covers/magicui-s03/dither-field.png",
+    "tags": [
+      "Dither Field",
+      "真实WebGL2双通道光场与8×8 Bayer有序抖色，支持指针光晕和模式切换。"
+    ],
+    "files": [
+      "apps/www/registry/magicui/dither-field.tsx",
+      "apps/www/registry/example/dither-field-demo.tsx",
+      "apps/www/lib/utils.ts"
+    ],
+    "dependencies": [
+      {
+        "name": "react 19.3.1 / react-dom 19.3.1",
+        "usage": "当前独立客户端预览，保留目标框架。"
+      },
+      {
+        "name": "clsx 2.1.1 / tailwind-merge 3.3.1",
+        "usage": "局部cn。"
+      },
+      {
+        "name": "Tailwind 4.1.13",
+        "usage": "仅子文档；本批无新增registry动画CSS，编译来源所需类。"
+      }
+    ],
+    "parameters": [
+      {
+        "name": "pattern",
+        "meaning": "程序光场",
+        "example": "'horizon' / 'waves'"
+      },
+      {
+        "name": "color",
+        "meaning": "低中高三色",
+        "example": "['#c4b5fd','#8b5cf6','#4c1d95']"
+      },
+      {
+        "name": "dotSize",
+        "meaning": "CSS点尺寸",
+        "example": "2"
+      },
+      {
+        "name": "intensity",
+        "meaning": "亮度系数",
+        "example": "0.9"
+      },
+      {
+        "name": "speed",
+        "meaning": "时间倍速",
+        "example": "1"
+      },
+      {
+        "name": "fps",
+        "meaning": "绘制帧率上限",
+        "example": "30"
+      },
+      {
+        "name": "interactive",
+        "meaning": "指针光晕",
+        "example": "true"
+      }
+    ],
+    "sampleUsage": "import { useState } from 'react';\nimport { DitherField, type DitherPattern } from '../../vendor/magicui/dither-field';\nconst ramp=['#c4b5fd','#8b5cf6','#4c1d95'] as const;\nexport default function DitherFieldDemo() {\n const [pattern,setPattern]=useState<DitherPattern>('horizon');\n return <section data-effect=\"dither-field\" className=\"w-full max-w-3xl\"><DitherField pattern={pattern} color={ramp} dotSize={2} intensity={0.9} speed={1} fps={30} interactive className=\"flex h-[440px] w-full flex-col items-center justify-center rounded-2xl border bg-background px-6 pb-24 text-center\"><div className=\"max-w-xl rounded-2xl bg-background/90 p-6 backdrop-blur-sm\"><h2 className=\"text-3xl font-semibold sm:text-4xl\">Light, one dot at a time</h2><p className=\"mt-5\">真实WebGL2双通道有序抖色 · {pattern}</p><button className=\"mt-6 rounded-full border bg-background px-5 py-3\" onClick={()=>setPattern(v=>v==='horizon'?'waves':'horizon')}>切换光场</button></div></DitherField></section>;\n}\n",
+    "constraints": [
+      "保留上游双pass shader/纹理/上下文恢复，reduce真实静态GPU帧且无RAF。无GL时上游CSS点阵只是降级，不算GPU通过；本例为程序模式，无远程图片/视频。src媒体变体未由本例验证，不能照搬未授权媒体。",
+      "真实本地适配：showcase/app/src/features/studio/library/sources/magicui/dither-field-demo.tsx；按复制位置调整相对import。",
+      "保留MIT；先读目标锁与已有组件，不安装latest、不迁移框架。",
+      "仅预览/Prompt，不支持本工作台购物车或画布。"
+    ]
+  }
+]

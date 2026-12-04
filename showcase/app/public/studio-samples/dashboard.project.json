@@ -1,0 +1,174 @@
+{
+  "kind": "personal-ui-studio",
+  "schemaVersion": "1.0",
+  "id": "studio-sample-member-dashboard",
+  "title": "成员管理",
+  "purpose": "数据后台示例：浏览成员概览，并在列表中筛选、排序和编辑演示记录。所有交互均使用本地示例数据。",
+  "targetStack": {
+    "framework": "React + Vite",
+    "language": "TypeScript",
+    "ui": "Ant Design"
+  },
+  "presetId": "enterprise-data",
+  "cart": [
+    {
+      "id": "sample-dashboard-overview",
+      "componentId": "StatsOverview",
+      "variantId": "default",
+      "props": {
+        "title": "成员管理"
+      }
+    },
+    {
+      "id": "sample-dashboard-table",
+      "componentId": "DataTable",
+      "variantId": "default",
+      "props": {
+        "title": "成员列表"
+      }
+    }
+  ],
+  "pagePlan": {
+    "pages": [
+      {
+        "id": "member-dashboard",
+        "title": "成员管理",
+        "kind": "dashboard"
+      }
+    ],
+    "assignments": {
+      "member-dashboard": [
+        "sample-dashboard-overview",
+        "sample-dashboard-table"
+      ]
+    }
+  },
+  "planConfirmed": true,
+  "candidates": [],
+  "generationHistory": [],
+  "workingDoc": {
+    "id": "studio-sample-member-dashboard-doc",
+    "revision": 0,
+    "presetId": "enterprise-data",
+    "sourceCart": [
+      {
+        "id": "sample-dashboard-overview",
+        "componentId": "StatsOverview",
+        "variantId": "default",
+        "props": {
+          "title": "成员管理"
+        }
+      },
+      {
+        "id": "sample-dashboard-table",
+        "componentId": "DataTable",
+        "variantId": "default",
+        "props": {
+          "title": "成员列表"
+        }
+      }
+    ],
+    "pages": [
+      {
+        "id": "member-dashboard",
+        "title": "成员管理",
+        "kind": "dashboard",
+        "rootNodeId": "dashboard-page"
+      }
+    ],
+    "nodes": {
+      "dashboard-overview": {
+        "id": "dashboard-overview",
+        "componentId": "StatsOverview",
+        "sourceCartId": "sample-dashboard-overview",
+        "props": {
+          "title": "成员管理"
+        },
+        "children": [],
+        "style": {
+          "widthMode": "fill",
+          "background": {
+            "kind": "hex",
+            "value": "#ffffff"
+          },
+          "radius": 10,
+          "padding": 24
+        },
+        "overrides": {
+          "mobile": {
+            "padding": 14
+          }
+        }
+      },
+      "dashboard-table": {
+        "id": "dashboard-table",
+        "componentId": "DataTable",
+        "sourceCartId": "sample-dashboard-table",
+        "props": {
+          "title": "成员列表"
+        },
+        "children": [],
+        "style": {
+          "widthMode": "fill",
+          "background": {
+            "kind": "hex",
+            "value": "#ffffff"
+          },
+          "radius": 10,
+          "padding": 24
+        },
+        "overrides": {
+          "mobile": {
+            "padding": 14
+          }
+        }
+      },
+      "dashboard-content": {
+        "id": "dashboard-content",
+        "componentId": "layout.column",
+        "sourceCartId": null,
+        "props": {},
+        "children": [
+          "dashboard-overview",
+          "dashboard-table"
+        ],
+        "style": {
+          "widthMode": "fixed",
+          "width": 1136,
+          "gap": 16
+        },
+        "overrides": {
+          "mobile": {
+            "gap": 12
+          }
+        }
+      },
+      "dashboard-page": {
+        "id": "dashboard-page",
+        "componentId": "layout.column",
+        "sourceCartId": null,
+        "props": {},
+        "children": [
+          "dashboard-content"
+        ],
+        "style": {
+          "widthMode": "fill",
+          "background": {
+            "kind": "hex",
+            "value": "#f2f2ef"
+          },
+          "padding": 40
+        },
+        "overrides": {
+          "tablet": {
+            "padding": 22
+          },
+          "mobile": {
+            "padding": 12
+          }
+        }
+      }
+    }
+  },
+  "sourceVariantId": null
+}

@@ -1,0 +1,499 @@
+[
+  {
+    "id": "magicui/hero-video-dialog",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {
+          "width": 640,
+          "frames": 17,
+          "time": 0.547497,
+          "focusRestored": true
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "hero-video-dialog-no-preference.png",
+        "capturedAt": "2026-11-06T11:56:28.027Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {
+          "width": 640,
+          "frames": 17,
+          "time": 0.542396,
+          "focusRestored": true
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "hero-video-dialog-reduce.png",
+        "capturedAt": "2026-11-06T11:56:30.875Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      }
+    ]
+  },
+  {
+    "id": "magicui/dock",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {
+          "before": 44,
+          "after": 71.765625,
+          "keyboardSelection": true
+        },
+        "runningBefore": {
+          "raf": 1,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "dock-no-preference.png",
+        "capturedAt": "2026-11-06T11:56:32.131Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {
+          "before": 44,
+          "after": 44,
+          "keyboardSelection": true
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "dock-reduce.png",
+        "capturedAt": "2026-11-06T11:56:33.365Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      }
+    ]
+  },
+  {
+    "id": "magicui/animated-beam",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {
+          "path": "M 88,112 Q 288,42 488,112",
+          "before": "95.87811%",
+          "after": "105.15717%"
+        },
+        "runningBefore": {
+          "raf": 1,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "animated-beam-no-preference.png",
+        "capturedAt": "2026-11-06T11:56:35.023Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {
+          "path": "M 88,112 Q 288,42 488,112",
+          "before": "110%",
+          "after": "110%"
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "animated-beam-reduce.png",
+        "capturedAt": "2026-11-06T11:56:36.657Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      }
+    ]
+  },
+  {
+    "id": "magicui/highlighter",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {
+          "svg": 2,
+          "paths": 4,
+          "redraw": true
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "highlighter-no-preference.png",
+        "capturedAt": "2026-11-06T11:56:39.852Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {
+          "svg": 2,
+          "paths": 4,
+          "redraw": true
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "highlighter-reduce.png",
+        "capturedAt": "2026-11-06T11:56:43.063Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      }
+    ]
+  },
+  {
+    "id": "magicui/terminal",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {
+          "before": "✓ 本地示例已准备",
+          "after": "> preview --local\n✓ 本地示例已准备\n未执行任何shell命令",
+          "sequence": true
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "terminal-no-preference.png",
+        "capturedAt": "2026-11-06T11:56:46.528Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {
+          "before": "> preview --local\n✓ 本地示例已准备\n未执行任何shell命令",
+          "after": "> preview --local\n✓ 本地示例已准备\n未执行任何shell命令",
+          "sequence": true
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "terminal-reduce.png",
+        "capturedAt": "2026-11-06T11:56:47.378Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      }
+    ]
+  },
+  {
+    "id": "magicui/sparkles-text",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {
+          "stars": 12,
+          "before": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "after": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0.00344323",
+            "0",
+            "0",
+            "0",
+            "0.487025",
+            "0.630605",
+            "0",
+            "0.674598"
+          ]
+        },
+        "runningBefore": {
+          "raf": 1,
+          "intervals": 1
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "sparkles-text-no-preference.png",
+        "capturedAt": "2026-11-06T11:56:48.731Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {
+          "stars": 0
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "sparkles-text-reduce.png",
+        "capturedAt": "2026-11-06T11:56:50.080Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      }
+    ]
+  },
+  {
+    "id": "magicui/text-animate",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {
+          "before": {
+            "transform": "matrix(1, 0, 0, 1, 0, 19.0014)",
+            "opacity": "0.034349",
+            "filter": "blur(9.54425px)",
+            "background": "0% 0%",
+            "x": ""
+          },
+          "after": {
+            "transform": "none",
+            "opacity": "1",
+            "filter": "blur(0px)",
+            "background": "0% 0%",
+            "x": ""
+          }
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "text-animate-no-preference.png",
+        "capturedAt": "2026-11-06T11:56:53.078Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {},
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "text-animate-reduce.png",
+        "capturedAt": "2026-11-06T11:56:54.458Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      }
+    ]
+  },
+  {
+    "id": "magicui/text-reveal",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {
+          "before": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "after": [
+            "0.514098",
+            "0.685464",
+            "0.943608",
+            "0",
+            "0"
+          ],
+          "scrollY": 700
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "text-reveal-no-preference.png",
+        "capturedAt": "2026-11-06T11:56:55.681Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 600
+        },
+        "errors": [],
+        "externalRequests": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {},
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "text-reveal-reduce.png",
+        "capturedAt": "2026-11-06T11:56:56.985Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 600
+        },
+        "errors": [],
+        "externalRequests": []
+      }
+    ]
+  }
+]

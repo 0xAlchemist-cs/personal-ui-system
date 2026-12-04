@@ -55,7 +55,7 @@
       "case": "missing-file",
       "expectedNonzero": true,
       "actualExit": 1,
-      "output": "{\n  \"ok\": false,\n  \"status\": \"failed\",\n  \"scope\": \"P03-T2 static snapshot contract\",\n  \"error\": \"ENOENT: no such file or directory, lstat 'C:\\\\Users\\\\Lenovo\\\\.codex\\\\visualizations\\\\2026\\\\10\\\\22\\\\01a16433-a0fc-7a63-8b66-f7d302ad1593\\\\p03-t2-negative-missing-file\\\\.personal-ui\\\\LICENSE'\"\n}"
+      "output": "{\n  \"ok\": false,\n  \"status\": \"failed\",\n  \"scope\": \"P03-T2 static snapshot contract\",\n  \"error\": \"ENOENT: no such file or directory, lstat '<workspace>/.personal-ui\\\\LICENSE'\"\n}"
     },
     {
       "case": "manifest-path-escape",
@@ -67,7 +67,7 @@
       "case": "broken-markdown-link",
       "expectedNonzero": true,
       "actualExit": 1,
-      "output": "{\n  \"ok\": false,\n  \"status\": \"failed\",\n  \"scope\": \"P03-T2 static snapshot contract\",\n  \"error\": \"ENOENT: no such file or directory, lstat 'C:\\\\Users\\\\Lenovo\\\\.codex\\\\visualizations\\\\2026\\\\10\\\\22\\\\01a16433-a0fc-7a63-8b66-f7d302ad1593\\\\p03-t2-negative-broken-markdown-link\\\\.personal-ui\\\\prompts\\\\missing.md'\"\n}"
+      "output": "{\n  \"ok\": false,\n  \"status\": \"failed\",\n  \"scope\": \"P03-T2 static snapshot contract\",\n  \"error\": \"ENOENT: no such file or directory, lstat '<workspace>/.personal-ui\\\\prompts\\\\missing.md'\"\n}"
     },
     {
       "case": "relative-import-escape",

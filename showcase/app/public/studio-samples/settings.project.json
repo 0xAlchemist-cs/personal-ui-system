@@ -1,0 +1,544 @@
+{
+  "kind": "personal-ui-studio",
+  "schemaVersion": "1.0",
+  "id": "studio-sample-workspace-settings",
+  "title": "工作区设置",
+  "purpose": "工作区设置示例：编辑账户资料与通知偏好；预览操作只影响当前会话，不连接账户或发送通知。",
+  "targetStack": {
+    "framework": "React + Vite",
+    "language": "TypeScript",
+    "ui": "coss ui、Ant Design 与 Magic UI"
+  },
+  "presetId": "minimal-saas",
+  "cart": [
+    {
+      "id": "sample-settings-intro",
+      "componentId": "magicui/grid-pattern",
+      "variantId": "default",
+      "props": {
+        "title": "工作区设置",
+        "description": "管理你的账户资料与通知偏好。",
+        "spacing": 28
+      }
+    },
+    {
+      "id": "sample-settings-avatar",
+      "componentId": "coss/avatar",
+      "variantId": "default",
+      "props": {
+        "label": "林"
+      }
+    },
+    {
+      "id": "sample-settings-local",
+      "componentId": "coss/badge",
+      "variantId": "default",
+      "props": {
+        "label": "本地生效"
+      }
+    },
+    {
+      "id": "sample-settings-account",
+      "componentId": "coss/badge",
+      "variantId": "default",
+      "props": {
+        "label": "账户资料"
+      }
+    },
+    {
+      "id": "sample-settings-account-divider",
+      "componentId": "coss/separator",
+      "variantId": "default",
+      "props": {}
+    },
+    {
+      "id": "sample-settings-name",
+      "componentId": "TextInput",
+      "variantId": "default",
+      "props": {
+        "label": "显示名称",
+        "initialValue": "林朝"
+      }
+    },
+    {
+      "id": "sample-settings-notifications",
+      "componentId": "coss/badge",
+      "variantId": "default",
+      "props": {
+        "label": "消息提醒"
+      }
+    },
+    {
+      "id": "sample-settings-notification-divider",
+      "componentId": "coss/separator",
+      "variantId": "default",
+      "props": {}
+    },
+    {
+      "id": "sample-settings-updates",
+      "componentId": "coss/switch",
+      "variantId": "default",
+      "props": {
+        "label": "项目更新",
+        "initialChecked": true
+      }
+    },
+    {
+      "id": "sample-settings-comments",
+      "componentId": "coss/switch",
+      "variantId": "default",
+      "props": {
+        "label": "评论提醒",
+        "initialChecked": true
+      }
+    },
+    {
+      "id": "sample-settings-summary",
+      "componentId": "coss/switch",
+      "variantId": "default",
+      "props": {
+        "label": "每周摘要",
+        "initialChecked": false
+      }
+    },
+    {
+      "id": "sample-settings-workdays",
+      "componentId": "coss/checkbox",
+      "variantId": "default",
+      "props": {
+        "label": "仅在工作日提醒",
+        "initialChecked": false
+      }
+    }
+  ],
+  "pagePlan": {
+    "pages": [
+      {
+        "id": "workspace-settings",
+        "title": "工作区设置",
+        "kind": "account"
+      }
+    ],
+    "assignments": {
+      "workspace-settings": [
+        "sample-settings-intro",
+        "sample-settings-avatar",
+        "sample-settings-local",
+        "sample-settings-account",
+        "sample-settings-account-divider",
+        "sample-settings-name",
+        "sample-settings-notifications",
+        "sample-settings-notification-divider",
+        "sample-settings-updates",
+        "sample-settings-comments",
+        "sample-settings-summary",
+        "sample-settings-workdays"
+      ]
+    }
+  },
+  "planConfirmed": true,
+  "candidates": [],
+  "generationHistory": [],
+  "workingDoc": {
+    "id": "studio-sample-workspace-settings-doc",
+    "revision": 0,
+    "presetId": "minimal-saas",
+    "sourceCart": [
+      {
+        "id": "sample-settings-intro",
+        "componentId": "magicui/grid-pattern",
+        "variantId": "default",
+        "props": {
+          "title": "工作区设置",
+          "description": "管理你的账户资料与通知偏好。",
+          "spacing": 28
+        }
+      },
+      {
+        "id": "sample-settings-avatar",
+        "componentId": "coss/avatar",
+        "variantId": "default",
+        "props": {
+          "label": "林"
+        }
+      },
+      {
+        "id": "sample-settings-local",
+        "componentId": "coss/badge",
+        "variantId": "default",
+        "props": {
+          "label": "本地生效"
+        }
+      },
+      {
+        "id": "sample-settings-account",
+        "componentId": "coss/badge",
+        "variantId": "default",
+        "props": {
+          "label": "账户资料"
+        }
+      },
+      {
+        "id": "sample-settings-account-divider",
+        "componentId": "coss/separator",
+        "variantId": "default",
+        "props": {}
+      },
+      {
+        "id": "sample-settings-name",
+        "componentId": "TextInput",
+        "variantId": "default",
+        "props": {
+          "label": "显示名称",
+          "initialValue": "林朝"
+        }
+      },
+      {
+        "id": "sample-settings-notifications",
+        "componentId": "coss/badge",
+        "variantId": "default",
+        "props": {
+          "label": "消息提醒"
+        }
+      },
+      {
+        "id": "sample-settings-notification-divider",
+        "componentId": "coss/separator",
+        "variantId": "default",
+        "props": {}
+      },
+      {
+        "id": "sample-settings-updates",
+        "componentId": "coss/switch",
+        "variantId": "default",
+        "props": {
+          "label": "项目更新",
+          "initialChecked": true
+        }
+      },
+      {
+        "id": "sample-settings-comments",
+        "componentId": "coss/switch",
+        "variantId": "default",
+        "props": {
+          "label": "评论提醒",
+          "initialChecked": true
+        }
+      },
+      {
+        "id": "sample-settings-summary",
+        "componentId": "coss/switch",
+        "variantId": "default",
+        "props": {
+          "label": "每周摘要",
+          "initialChecked": false
+        }
+      },
+      {
+        "id": "sample-settings-workdays",
+        "componentId": "coss/checkbox",
+        "variantId": "default",
+        "props": {
+          "label": "仅在工作日提醒",
+          "initialChecked": false
+        }
+      }
+    ],
+    "pages": [
+      {
+        "id": "workspace-settings",
+        "title": "工作区设置",
+        "kind": "account",
+        "rootNodeId": "settings-page"
+      }
+    ],
+    "nodes": {
+      "settings-intro": {
+        "id": "settings-intro",
+        "componentId": "magicui/grid-pattern",
+        "sourceCartId": "sample-settings-intro",
+        "props": {
+          "title": "工作区设置",
+          "description": "管理你的账户资料与通知偏好。",
+          "spacing": 28
+        },
+        "children": [],
+        "style": {},
+        "overrides": {}
+      },
+      "settings-avatar": {
+        "id": "settings-avatar",
+        "componentId": "coss/avatar",
+        "sourceCartId": "sample-settings-avatar",
+        "props": {
+          "label": "林"
+        },
+        "children": [],
+        "style": {},
+        "overrides": {}
+      },
+      "settings-local": {
+        "id": "settings-local",
+        "componentId": "coss/badge",
+        "sourceCartId": "sample-settings-local",
+        "props": {
+          "label": "本地生效"
+        },
+        "children": [],
+        "style": {},
+        "overrides": {}
+      },
+      "settings-identity": {
+        "id": "settings-identity",
+        "componentId": "layout.grid",
+        "sourceCartId": null,
+        "props": {
+          "columns": 2
+        },
+        "children": [
+          "settings-avatar",
+          "settings-local"
+        ],
+        "style": {
+          "gap": 4,
+          "widthMode": "fixed",
+          "width": 148
+        },
+        "overrides": {}
+      },
+      "settings-account": {
+        "id": "settings-account",
+        "componentId": "coss/badge",
+        "sourceCartId": "sample-settings-account",
+        "props": {
+          "label": "账户资料"
+        },
+        "children": [],
+        "style": {},
+        "overrides": {}
+      },
+      "settings-account-divider": {
+        "id": "settings-account-divider",
+        "componentId": "coss/separator",
+        "sourceCartId": "sample-settings-account-divider",
+        "props": {},
+        "children": [],
+        "style": {},
+        "overrides": {}
+      },
+      "settings-name": {
+        "id": "settings-name",
+        "componentId": "TextInput",
+        "sourceCartId": "sample-settings-name",
+        "props": {
+          "label": "显示名称",
+          "initialValue": "林朝"
+        },
+        "children": [],
+        "style": {},
+        "overrides": {}
+      },
+      "settings-account-group": {
+        "id": "settings-account-group",
+        "componentId": "layout.column",
+        "sourceCartId": null,
+        "props": {},
+        "children": [
+          "settings-account",
+          "settings-account-divider",
+          "settings-identity",
+          "settings-name"
+        ],
+        "style": {
+          "widthMode": "fill",
+          "background": {
+            "kind": "hex",
+            "value": "#ffffff"
+          },
+          "radius": 12,
+          "padding": 22,
+          "gap": 8
+        },
+        "overrides": {
+          "mobile": {
+            "padding": 14,
+            "gap": 6
+          }
+        }
+      },
+      "settings-notifications": {
+        "id": "settings-notifications",
+        "componentId": "coss/badge",
+        "sourceCartId": "sample-settings-notifications",
+        "props": {
+          "label": "消息提醒"
+        },
+        "children": [],
+        "style": {},
+        "overrides": {}
+      },
+      "settings-notification-divider": {
+        "id": "settings-notification-divider",
+        "componentId": "coss/separator",
+        "sourceCartId": "sample-settings-notification-divider",
+        "props": {},
+        "children": [],
+        "style": {},
+        "overrides": {}
+      },
+      "settings-updates": {
+        "id": "settings-updates",
+        "componentId": "coss/switch",
+        "sourceCartId": "sample-settings-updates",
+        "props": {
+          "label": "项目更新",
+          "initialChecked": true
+        },
+        "children": [],
+        "style": {
+          "fontSize": 15
+        },
+        "overrides": {}
+      },
+      "settings-comments": {
+        "id": "settings-comments",
+        "componentId": "coss/switch",
+        "sourceCartId": "sample-settings-comments",
+        "props": {
+          "label": "评论提醒",
+          "initialChecked": true
+        },
+        "children": [],
+        "style": {
+          "fontSize": 15
+        },
+        "overrides": {}
+      },
+      "settings-summary": {
+        "id": "settings-summary",
+        "componentId": "coss/switch",
+        "sourceCartId": "sample-settings-summary",
+        "props": {
+          "label": "每周摘要",
+          "initialChecked": false
+        },
+        "children": [],
+        "style": {
+          "fontSize": 15
+        },
+        "overrides": {}
+      },
+      "settings-workdays": {
+        "id": "settings-workdays",
+        "componentId": "coss/checkbox",
+        "sourceCartId": "sample-settings-workdays",
+        "props": {
+          "label": "仅在工作日提醒",
+          "initialChecked": false
+        },
+        "children": [],
+        "style": {
+          "fontSize": 15
+        },
+        "overrides": {}
+      },
+      "settings-notifications-group": {
+        "id": "settings-notifications-group",
+        "componentId": "layout.column",
+        "sourceCartId": null,
+        "props": {},
+        "children": [
+          "settings-notifications",
+          "settings-notification-divider",
+          "settings-updates",
+          "settings-comments",
+          "settings-summary",
+          "settings-workdays"
+        ],
+        "style": {
+          "widthMode": "fill",
+          "background": {
+            "kind": "hex",
+            "value": "#ffffff"
+          },
+          "radius": 12,
+          "padding": 22,
+          "gap": 8
+        },
+        "overrides": {
+          "mobile": {
+            "padding": 14,
+            "gap": 6
+          }
+        }
+      },
+      "settings-groups": {
+        "id": "settings-groups",
+        "componentId": "layout.grid",
+        "sourceCartId": null,
+        "props": {
+          "columns": 2
+        },
+        "children": [
+          "settings-account-group",
+          "settings-notifications-group"
+        ],
+        "style": {
+          "widthMode": "fill",
+          "gap": 18
+        },
+        "overrides": {
+          "mobile": {
+            "gap": 12
+          }
+        }
+      },
+      "settings-composition": {
+        "id": "settings-composition",
+        "componentId": "layout.column",
+        "sourceCartId": null,
+        "props": {},
+        "children": [
+          "settings-intro",
+          "settings-groups"
+        ],
+        "style": {
+          "widthMode": "fixed",
+          "width": 1136,
+          "gap": 18
+        },
+        "overrides": {
+          "mobile": {
+            "gap": 12
+          }
+        }
+      },
+      "settings-page": {
+        "id": "settings-page",
+        "componentId": "layout.column",
+        "sourceCartId": null,
+        "props": {},
+        "children": [
+          "settings-composition"
+        ],
+        "style": {
+          "widthMode": "fill",
+          "background": {
+            "kind": "hex",
+            "value": "#f2f2ef"
+          },
+          "padding": 54
+        },
+        "overrides": {
+          "tablet": {
+            "padding": 22
+          },
+          "mobile": {
+            "padding": 14
+          }
+        }
+      }
+    }
+  },
+  "sourceVariantId": null
+}

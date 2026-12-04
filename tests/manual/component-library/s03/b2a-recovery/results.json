@@ -1,0 +1,617 @@
+[
+  {
+    "id": "magicui/number-ticker",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {
+          "before": "12.2",
+          "final": "1,280.5",
+          "replay": true
+        },
+        "runningBefore": {
+          "raf": 1,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "number-ticker-no-preference.png",
+        "capturedAt": "2026-11-06T11:35:45.462Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {
+          "before": "1,280.5",
+          "final": "1,280.5",
+          "replay": true
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "number-ticker-reduce.png",
+        "capturedAt": "2026-11-06T11:35:46.314Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      }
+    ]
+  },
+  {
+    "id": "magicui/blur-fade",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {
+          "before": {
+            "transform": "matrix(1, 0, 0, 1, 0, -22)",
+            "opacity": "0",
+            "filter": "blur(9.81975px)",
+            "background": "0% 0%",
+            "x": ""
+          },
+          "after": {
+            "transform": "none",
+            "opacity": "1",
+            "filter": "blur(0px)",
+            "background": "0% 0%",
+            "x": ""
+          },
+          "decoded": true
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "blur-fade-no-preference.png",
+        "capturedAt": "2026-11-06T11:35:48.440Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {
+          "before": {
+            "transform": "none",
+            "opacity": "1",
+            "filter": "blur(0px)",
+            "background": "0% 0%",
+            "x": ""
+          },
+          "after": {
+            "transform": "none",
+            "opacity": "1",
+            "filter": "blur(0px)",
+            "background": "0% 0%",
+            "x": ""
+          },
+          "decoded": true
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "blur-fade-reduce.png",
+        "capturedAt": "2026-11-06T11:35:50.557Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      }
+    ]
+  },
+  {
+    "id": "magicui/shiny-button",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {
+          "before": {
+            "transform": "matrix(0.886635, 0, 0, 0.886635, 0, 0)",
+            "opacity": "1",
+            "filter": "none",
+            "background": "0% 0%",
+            "x": "97.53458%"
+          },
+          "after": {
+            "transform": "matrix(0.999418, 0, 0, 0.999418, 0, 0)",
+            "opacity": "1",
+            "filter": "none",
+            "background": "0% 0%",
+            "x": "-42.42477%"
+          },
+          "clicked": true
+        },
+        "runningBefore": {
+          "raf": 1,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "shiny-button-no-preference.png",
+        "capturedAt": "2026-11-06T11:35:52.559Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {
+          "before": {
+            "transform": "none",
+            "opacity": "1",
+            "filter": "none",
+            "background": "0% 0%",
+            "x": "100%"
+          },
+          "after": {
+            "transform": "none",
+            "opacity": "1",
+            "filter": "none",
+            "background": "0% 0%",
+            "x": "100%"
+          },
+          "clicked": true
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "shiny-button-reduce.png",
+        "capturedAt": "2026-11-06T11:35:54.277Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      }
+    ]
+  },
+  {
+    "id": "magicui/typing-animation",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {
+          "before": "_",
+          "final": "从想法到真实界面"
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "typing-animation-no-preference.png",
+        "capturedAt": "2026-11-06T11:35:56.325Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {
+          "before": "从想法到真实界面",
+          "final": "从想法到真实界面"
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "typing-animation-reduce.png",
+        "capturedAt": "2026-11-06T11:35:57.180Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      }
+    ]
+  },
+  {
+    "id": "magicui/hyper-text",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {
+          "scramble": "B0ABC 1C01",
+          "final": "BUILD REAL",
+          "keyboardReplay": true
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "hyper-text-no-preference.png",
+        "capturedAt": "2026-11-06T11:36:02.802Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {
+          "scramble": "BUILD REAL",
+          "final": "BUILD REAL",
+          "keyboardReplay": true
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "hyper-text-reduce.png",
+        "capturedAt": "2026-11-06T11:36:07.970Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      }
+    ]
+  },
+  {
+    "id": "magicui/line-shadow-text",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {
+          "before": {
+            "transform": "none",
+            "opacity": "1",
+            "filter": "none",
+            "background": "0.332667% -0.332667%",
+            "x": ""
+          },
+          "after": {
+            "transform": "none",
+            "opacity": "1",
+            "filter": "none",
+            "background": "2.444% -2.444%",
+            "x": ""
+          },
+          "darkShadow": "#f4f4f5"
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "line-shadow-text-no-preference.png",
+        "capturedAt": "2026-11-06T11:36:09.189Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {
+          "before": {
+            "transform": "none",
+            "opacity": "1",
+            "filter": "none",
+            "background": "0% 0%",
+            "x": ""
+          },
+          "after": {
+            "transform": "none",
+            "opacity": "1",
+            "filter": "none",
+            "background": "0% 0%",
+            "x": ""
+          },
+          "darkShadow": "#f4f4f5"
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "line-shadow-text-reduce.png",
+        "capturedAt": "2026-11-06T11:36:10.370Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      }
+    ]
+  },
+  {
+    "id": "magicui/text-3d-flip",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {
+          "before": {
+            "transform": "matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, -24, 1)",
+            "opacity": "1",
+            "filter": "none",
+            "background": "0% 0%",
+            "x": ""
+          },
+          "during": {
+            "transform": "matrix3d(1, 0, 0, 0, 0, 0.761988, 0.647591, 0, 0, -0.647591, 0.761988, 0, 0, 0, -13.2373, 1)",
+            "opacity": "1",
+            "filter": "none",
+            "background": "0% 0%",
+            "x": ""
+          },
+          "keyboard": true
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "text-3d-flip-no-preference.png",
+        "capturedAt": "2026-11-06T11:36:12.945Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {},
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "text-3d-flip-reduce.png",
+        "capturedAt": "2026-11-06T11:36:13.784Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      }
+    ]
+  },
+  {
+    "id": "magicui/spinning-text",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {
+          "before": {
+            "transform": "matrix(0.999671, 0.0256535, -0.0256535, 0.999671, 0, 0)",
+            "opacity": "1",
+            "filter": "none",
+            "background": "0% 0%",
+            "x": ""
+          },
+          "after": {
+            "transform": "matrix(0.981694, 0.190466, -0.190466, 0.981694, 0, 0)",
+            "opacity": "1",
+            "filter": "none",
+            "background": "0% 0%",
+            "x": ""
+          }
+        },
+        "runningBefore": {
+          "raf": 1,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "spinning-text-no-preference.png",
+        "capturedAt": "2026-11-06T11:36:14.948Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {
+          "before": {
+            "transform": "none",
+            "opacity": "1",
+            "filter": "none",
+            "background": "0% 0%",
+            "x": ""
+          },
+          "after": {
+            "transform": "none",
+            "opacity": "1",
+            "filter": "none",
+            "background": "0% 0%",
+            "x": ""
+          }
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "spinning-text-reduce.png",
+        "capturedAt": "2026-11-06T11:36:16.590Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      }
+    ]
+  },
+  {
+    "id": "magicui/comic-text",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {
+          "opacity": "1",
+          "stroke": "1.75px",
+          "background": "radial-gradient(circle at 1px 1px, rgb(239, 68, 68) 1px, rgba(0, 0, 0, 0) 0px)",
+          "font": "Bangers, \"Comic Sans MS\", Impact, sans-serif"
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "comic-text-no-preference.png",
+        "capturedAt": "2026-11-06T11:36:19.044Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {
+          "opacity": "1",
+          "stroke": "1.75px",
+          "background": "radial-gradient(circle at 1px 1px, rgb(239, 68, 68) 1px, rgba(0, 0, 0, 0) 0px)",
+          "font": "Bangers, \"Comic Sans MS\", Impact, sans-serif"
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "comic-text-reduce.png",
+        "capturedAt": "2026-11-06T11:36:20.976Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      }
+    ]
+  }
+]

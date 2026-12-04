@@ -1,0 +1,653 @@
+[
+  {
+    "id": "magicui/grid-pattern",
+    "title": "Grid Pattern",
+    "purpose": "用可高亮的 SVG 方格建立轻量页面底纹。",
+    "category": "background",
+    "cover": "/library-covers/magicui-s03/grid-pattern.png",
+    "tags": [
+      "Grid Pattern",
+      "浅网格标题区",
+      "用可高亮的 SVG 方格建立轻量页面底纹。"
+    ],
+    "files": [
+      "apps/www/registry/magicui/grid-pattern.tsx",
+      "apps/www/registry/example/grid-pattern-demo.tsx"
+    ],
+    "parameters": [
+      {
+        "name": "width / height",
+        "meaning": "单格尺寸",
+        "example": "40 / 40"
+      },
+      {
+        "name": "squares",
+        "meaning": "高亮坐标",
+        "example": "[[1,1],[4,4],[7,2]]"
+      }
+    ],
+    "sampleUsage": "\n<div className=\"s03-pattern\"><GridPattern squares={[[1,1],[4,4],[7,2]]} /><h2>留白，也有秩序。</h2></div>",
+    "constraints": [
+      "静态 SVG，无自动动效；本地高亮坐标去掉上游 demo 重复项，避免重复 key。",
+      "本地适配 demo：showcase/app/src/features/studio/library/sources/magicui/grid-pattern-demo.tsx；布局/中文文案本地提供，不复制上游登录或付费流程。",
+      "Tailwind 与 registry keyframes 只在 effect-preview.html 子入口加载；不覆盖目标宿主全局 CSS。",
+      "当前受检 React 19.3.1 / Vite 8.3.5 / Tailwind 4.1.13；目标已有不同框架时适配设计和交互，不迁移框架，不安装 latest。",
+      "保留 MIT；无第三方媒体素材、账号、后台或网络请求。展厅可将同一 SVG 底纹作为浅网格标题区加入页面，编辑标题、说明及 16–80px 网格间距；页面版本使用作用域 CSS，无需载入演示样式。"
+    ]
+  },
+  {
+    "id": "magicui/hexagon-pattern",
+    "title": "Hexagon Pattern",
+    "purpose": "用六边形蜂巢与局部高亮构建几何背景。",
+    "category": "background",
+    "cover": "/library-covers/magicui-s03/hexagon-pattern.png",
+    "tags": [
+      "Hexagon Pattern",
+      "用六边形蜂巢与局部高亮构建几何背景。"
+    ],
+    "files": [
+      "apps/www/registry/magicui/hexagon-pattern.tsx",
+      "apps/www/registry/example/hexagon-pattern-demo.tsx"
+    ],
+    "parameters": [
+      {
+        "name": "radius",
+        "meaning": "六边形半径",
+        "example": "32"
+      },
+      {
+        "name": "gap",
+        "meaning": "边缘间距",
+        "example": "4"
+      },
+      {
+        "name": "direction",
+        "meaning": "排列朝向",
+        "example": "horizontal"
+      },
+      {
+        "name": "hexagons",
+        "meaning": "高亮列行坐标",
+        "example": "[[1,1],[3,3],[5,2]]"
+      }
+    ],
+    "sampleUsage": "\n<div className=\"s03-pattern\"><HexagonPattern radius={32} gap={4} direction=\"horizontal\" hexagons={[[1,1],[3,3],[5,2]]} /><h2>六边的灵感。</h2></div>",
+    "constraints": [
+      "静态 SVG，保留 shared-edge 算法；gap 不是缩小视觉半径。",
+      "本地适配 demo：showcase/app/src/features/studio/library/sources/magicui/hexagon-pattern-demo.tsx；布局/中文文案本地提供，不复制上游登录或付费流程。",
+      "Tailwind 与 registry keyframes 只在 effect-preview.html 子入口加载；不覆盖目标宿主全局 CSS。",
+      "当前受检 React 19.3.1 / Vite 8.3.5 / Tailwind 4.1.13；目标已有不同框架时适配设计和交互，不迁移框架，不安装 latest。",
+      "保留 MIT；无第三方媒体素材、账号、后台或网络请求；仅预览与 Prompt，不提供画布或购物车。"
+    ]
+  },
+  {
+    "id": "magicui/striped-pattern",
+    "title": "Striped Pattern",
+    "purpose": "通过重复 SVG 斜线为内容建立克制的纹理。",
+    "category": "background",
+    "cover": "/library-covers/magicui-s03/striped-pattern.png",
+    "tags": [
+      "Striped Pattern",
+      "通过重复 SVG 斜线为内容建立克制的纹理。"
+    ],
+    "files": [
+      "apps/www/registry/magicui/striped-pattern.tsx",
+      "apps/www/registry/example/striped-pattern-demo.tsx"
+    ],
+    "parameters": [
+      {
+        "name": "direction",
+        "meaning": "斜线方向 left/right",
+        "example": "left"
+      },
+      {
+        "name": "width / height",
+        "meaning": "图案单元尺寸",
+        "example": "12 / 12"
+      }
+    ],
+    "sampleUsage": "\n<div className=\"s03-pattern\"><StripedPattern direction=\"left\" width={12} height={12} className=\"text-violet-400/50\" /><h2>让节奏浮现。</h2></div>",
+    "constraints": [
+      "静态图案，不是视频或 canvas；颜色来自 SVG currentColor。",
+      "本地适配 demo：showcase/app/src/features/studio/library/sources/magicui/striped-pattern-demo.tsx；布局/中文文案本地提供，不复制上游登录或付费流程。",
+      "Tailwind 与 registry keyframes 只在 effect-preview.html 子入口加载；不覆盖目标宿主全局 CSS。",
+      "当前受检 React 19.3.1 / Vite 8.3.5 / Tailwind 4.1.13；目标已有不同框架时适配设计和交互，不迁移框架，不安装 latest。",
+      "保留 MIT；无第三方媒体素材、账号、后台或网络请求；仅预览与 Prompt，不提供画布或购物车。"
+    ]
+  },
+  {
+    "id": "magicui/interactive-grid-pattern",
+    "title": "Interactive Grid Pattern",
+    "purpose": "指针经过时点亮对应网格，离开后恢复。",
+    "category": "interaction",
+    "cover": "/library-covers/magicui-s03/interactive-grid-pattern.png",
+    "tags": [
+      "Interactive Grid Pattern",
+      "指针经过时点亮对应网格，离开后恢复。"
+    ],
+    "files": [
+      "apps/www/registry/magicui/interactive-grid-pattern.tsx",
+      "apps/www/registry/example/interactive-grid-pattern-demo.tsx"
+    ],
+    "parameters": [
+      {
+        "name": "width / height",
+        "meaning": "单格像素",
+        "example": "40 / 40"
+      },
+      {
+        "name": "squares",
+        "meaning": "横纵格数",
+        "example": "[20,10]"
+      },
+      {
+        "name": "squaresClassName",
+        "meaning": "单格局部样式",
+        "example": "未额外设置"
+      }
+    ],
+    "sampleUsage": "\n<div className=\"s03-pattern\"><InteractiveGridPattern width={40} height={40} squares={[20,10]} /><h2>把指针移到网格上。</h2></div>",
+    "constraints": [
+      "网格只是装饰性 pointer 反馈，不冒充键盘按钮；reduce 时去掉过渡，仍可即时指示。",
+      "本地适配 demo：showcase/app/src/features/studio/library/sources/magicui/interactive-grid-pattern-demo.tsx；布局/中文文案本地提供，不复制上游登录或付费流程。",
+      "Tailwind 与 registry keyframes 只在 effect-preview.html 子入口加载；不覆盖目标宿主全局 CSS。",
+      "当前受检 React 19.3.1 / Vite 8.3.5 / Tailwind 4.1.13；目标已有不同框架时适配设计和交互，不迁移框架，不安装 latest。",
+      "保留 MIT；无第三方媒体素材、账号、后台或网络请求；仅预览与 Prompt，不提供画布或购物车。"
+    ]
+  },
+  {
+    "id": "magicui/noise-texture",
+    "title": "Noise Texture",
+    "purpose": "用本地 SVG feTurbulence 添加细腻噪声，不下载纹理图片。",
+    "category": "background",
+    "cover": "/library-covers/magicui-s03/noise-texture.png",
+    "tags": [
+      "Noise Texture",
+      "用本地 SVG feTurbulence 添加细腻噪声，不下载纹理图片。"
+    ],
+    "files": [
+      "apps/www/registry/magicui/noise-texture.tsx",
+      "apps/www/registry/example/noise-texture-demo.tsx"
+    ],
+    "parameters": [
+      {
+        "name": "frequency",
+        "meaning": "噪声频率",
+        "example": "0.4"
+      },
+      {
+        "name": "octaves",
+        "meaning": "细节层数",
+        "example": "6"
+      },
+      {
+        "name": "slope",
+        "meaning": "通道对比斜率",
+        "example": "0.2"
+      },
+      {
+        "name": "noiseOpacity",
+        "meaning": "噪声矩形透明度",
+        "example": "0.7"
+      }
+    ],
+    "sampleUsage": "\n<div className=\"s03-pattern bg-linear-to-br from-violet-100 to-orange-100\"><NoiseTexture frequency={0.4} octaves={6} slope={0.2} noiseOpacity={0.7} /><h2>触得到的细节。</h2></div>",
+    "constraints": [
+      "静态 SVG 滤镜；没有远程图像或持续 JS 循环。",
+      "本地适配 demo：showcase/app/src/features/studio/library/sources/magicui/noise-texture-demo.tsx；布局/中文文案本地提供，不复制上游登录或付费流程。",
+      "Tailwind 与 registry keyframes 只在 effect-preview.html 子入口加载；不覆盖目标宿主全局 CSS。",
+      "当前受检 React 19.3.1 / Vite 8.3.5 / Tailwind 4.1.13；目标已有不同框架时适配设计和交互，不迁移框架，不安装 latest。",
+      "保留 MIT；无第三方媒体素材、账号、后台或网络请求；仅预览与 Prompt，不提供画布或购物车。"
+    ]
+  },
+  {
+    "id": "magicui/neon-gradient-card",
+    "title": "Neon Gradient Card",
+    "purpose": "让双色霓虹沿卡片边缘与柔光层持续流动。",
+    "category": "cards",
+    "cover": "/library-covers/magicui-s03/neon-gradient-card.png",
+    "tags": [
+      "Neon Gradient Card",
+      "让双色霓虹沿卡片边缘与柔光层持续流动。"
+    ],
+    "files": [
+      "apps/www/registry/magicui/neon-gradient-card.tsx",
+      "apps/www/registry/example/neon-gradient-card-demo.tsx"
+    ],
+    "parameters": [
+      {
+        "name": "borderSize",
+        "meaning": "边框像素",
+        "example": "2"
+      },
+      {
+        "name": "borderRadius",
+        "meaning": "圆角像素",
+        "example": "20"
+      },
+      {
+        "name": "neonColors",
+        "meaning": "霓虹两端颜色",
+        "example": "{ firstColor: '#ff00aa', secondColor: '#00FFF1' }"
+      }
+    ],
+    "sampleUsage": "\n<div style={{width:'min(340px,90%)',height:280}}><NeonGradientCard borderSize={2} borderRadius={20} neonColors={{firstColor:'#ff00aa',secondColor:'#00FFF1'}}><h2 className=\"text-4xl font-semibold\">霓虹中的<br />下一个想法。</h2><p className=\"mt-6\">两种颜色，一段流动的边界。</p></NeonGradientCard></div>",
+    "constraints": [
+      "窗口 resize 与 children 变化重新测量；保留上游监听清理。reduce 时边框停止流动。",
+      "本地适配 demo：showcase/app/src/features/studio/library/sources/magicui/neon-gradient-card-demo.tsx；布局/中文文案本地提供，不复制上游登录或付费流程。",
+      "Tailwind 与 registry keyframes 只在 effect-preview.html 子入口加载；不覆盖目标宿主全局 CSS。",
+      "当前受检 React 19.3.1 / Vite 8.3.5 / Tailwind 4.1.13；目标已有不同框架时适配设计和交互，不迁移框架，不安装 latest。",
+      "保留 MIT；无第三方媒体素材、账号、后台或网络请求；仅预览与 Prompt，不提供画布或购物车。"
+    ]
+  },
+  {
+    "id": "magicui/meteors",
+    "title": "Meteors",
+    "purpose": "让带尾迹的流星穿过局部容器，增强标题空间感。",
+    "category": "background",
+    "cover": "/library-covers/magicui-s03/meteors.png",
+    "tags": [
+      "Meteors",
+      "让带尾迹的流星穿过局部容器，增强标题空间感。"
+    ],
+    "files": [
+      "apps/www/registry/magicui/meteors.tsx",
+      "apps/www/registry/example/meteors-demo.tsx"
+    ],
+    "parameters": [
+      {
+        "name": "number",
+        "meaning": "流星数量",
+        "example": "18"
+      },
+      {
+        "name": "minDelay / maxDelay",
+        "meaning": "随机延迟秒数",
+        "example": "0 / 0.4"
+      },
+      {
+        "name": "minDuration / maxDuration",
+        "meaning": "随机时长范围秒",
+        "example": "1 / 3"
+      },
+      {
+        "name": "angle",
+        "meaning": "轨迹角度",
+        "example": "215"
+      }
+    ],
+    "sampleUsage": "\n<div className=\"s03-pattern\"><Meteors number={18} minDelay={0} maxDelay={0.4} minDuration={1} maxDuration={3} angle={215} /><h2>让灵感划过夜空。</h2></div>",
+    "constraints": [
+      "随机位置是视觉装饰，不承诺每次相同；容器 overflow 限定尾迹。reduce 时保留静态场景。",
+      "本地适配 demo：showcase/app/src/features/studio/library/sources/magicui/meteors-demo.tsx；布局/中文文案本地提供，不复制上游登录或付费流程。",
+      "Tailwind 与 registry keyframes 只在 effect-preview.html 子入口加载；不覆盖目标宿主全局 CSS。",
+      "当前受检 React 19.3.1 / Vite 8.3.5 / Tailwind 4.1.13；目标已有不同框架时适配设计和交互，不迁移框架，不安装 latest。",
+      "保留 MIT；无第三方媒体素材、账号、后台或网络请求；仅预览与 Prompt，不提供画布或购物车。"
+    ]
+  },
+  {
+    "id": "magicui/ripple",
+    "title": "Ripple",
+    "purpose": "用同心圆的缓慢呼吸形成内容背后的涟漪。",
+    "category": "background",
+    "cover": "/library-covers/magicui-s03/ripple.png",
+    "tags": [
+      "Ripple",
+      "用同心圆的缓慢呼吸形成内容背后的涟漪。"
+    ],
+    "files": [
+      "apps/www/registry/magicui/ripple.tsx",
+      "apps/www/registry/example/ripple-demo.tsx"
+    ],
+    "parameters": [
+      {
+        "name": "mainCircleSize",
+        "meaning": "起始圆直径",
+        "example": "150"
+      },
+      {
+        "name": "mainCircleOpacity",
+        "meaning": "首圆透明度",
+        "example": "0.24"
+      },
+      {
+        "name": "numCircles",
+        "meaning": "圆数量",
+        "example": "6"
+      }
+    ],
+    "sampleUsage": "\n<div className=\"s03-pattern\"><Ripple mainCircleSize={150} mainCircleOpacity={0.24} numCircles={6} /><h2>一圈，接着一圈。</h2></div>",
+    "constraints": [
+      "没有点击事件，自动 CSS 呼吸而非指针涟漪；reduce 时同心圆静态显示。",
+      "本地适配 demo：showcase/app/src/features/studio/library/sources/magicui/ripple-demo.tsx；布局/中文文案本地提供，不复制上游登录或付费流程。",
+      "Tailwind 与 registry keyframes 只在 effect-preview.html 子入口加载；不覆盖目标宿主全局 CSS。",
+      "当前受检 React 19.3.1 / Vite 8.3.5 / Tailwind 4.1.13；目标已有不同框架时适配设计和交互，不迁移框架，不安装 latest。",
+      "保留 MIT；无第三方媒体素材、账号、后台或网络请求；仅预览与 Prompt，不提供画布或购物车。"
+    ]
+  },
+  {
+    "id": "magicui/shimmer-button",
+    "title": "Shimmer Button",
+    "purpose": "让一道高光沿按钮边缘移动，点击执行真实本地操作。",
+    "category": "interaction",
+    "cover": "/library-covers/magicui-s03/shimmer-button.png",
+    "tags": [
+      "Shimmer Button",
+      "让一道高光沿按钮边缘移动，点击执行真实本地操作。"
+    ],
+    "files": [
+      "apps/www/registry/magicui/shimmer-button.tsx",
+      "apps/www/registry/example/shimmer-button-demo.tsx"
+    ],
+    "parameters": [
+      {
+        "name": "shimmerColor",
+        "meaning": "高光颜色",
+        "example": "#ffffff"
+      },
+      {
+        "name": "shimmerDuration",
+        "meaning": "高光速度",
+        "example": "3s"
+      },
+      {
+        "name": "background",
+        "meaning": "按钮底色",
+        "example": "#171719"
+      },
+      {
+        "name": "borderRadius",
+        "meaning": "按钮圆角",
+        "example": "100px"
+      }
+    ],
+    "sampleUsage": "const [count, setCount] = useState(0);\n<div className=\"s03-button-demo\"><ShimmerButton shimmerColor=\"#ffffff\" shimmerDuration=\"3s\" background=\"#171719\" borderRadius=\"100px\" onClick={() => setCount(count + 1)}>开启新的想法</ShimmerButton><p role=\"status\">已执行 {count} 次 · 仅本次预览</p></div>",
+    "constraints": [
+      "onClick 是原生 button 回调；本示例只计数，不导航或购买。reduce 时停止边缘动画。",
+      "本地适配 demo：showcase/app/src/features/studio/library/sources/magicui/shimmer-button-demo.tsx；布局/中文文案本地提供，不复制上游登录或付费流程。",
+      "Tailwind 与 registry keyframes 只在 effect-preview.html 子入口加载；不覆盖目标宿主全局 CSS。",
+      "当前受检 React 19.3.1 / Vite 8.3.5 / Tailwind 4.1.13；目标已有不同框架时适配设计和交互，不迁移框架，不安装 latest。",
+      "保留 MIT；无第三方媒体素材、账号、后台或网络请求；仅预览与 Prompt，不提供画布或购物车。"
+    ]
+  },
+  {
+    "id": "magicui/pulsating-button",
+    "title": "Pulsating Button",
+    "purpose": "用外扩脉冲强调一个主要动作，并保留点击反馈。",
+    "category": "interaction",
+    "cover": "/library-covers/magicui-s03/pulsating-button.png",
+    "tags": [
+      "Pulsating Button",
+      "用外扩脉冲强调一个主要动作，并保留点击反馈。"
+    ],
+    "files": [
+      "apps/www/registry/magicui/pulsating-button.tsx",
+      "apps/www/registry/example/pulsating-button-demo.tsx"
+    ],
+    "parameters": [
+      {
+        "name": "pulseColor",
+        "meaning": "脉冲颜色",
+        "example": "#8b5cf6"
+      },
+      {
+        "name": "duration",
+        "meaning": "单次周期",
+        "example": "1.5s"
+      },
+      {
+        "name": "distance",
+        "meaning": "外扩距离",
+        "example": "8px"
+      },
+      {
+        "name": "variant",
+        "meaning": "pulse/ripple",
+        "example": "pulse"
+      }
+    ],
+    "sampleUsage": "const [count, setCount] = useState(0);\n<div className=\"s03-button-demo\"><PulsatingButton pulseColor=\"#8b5cf6\" duration=\"1.5s\" distance=\"8px\" variant=\"pulse\" onClick={() => setCount(count + 1)}>记录这一刻</PulsatingButton><p role=\"status\">已执行 {count} 次 · 仅本次预览</p></div>",
+    "constraints": [
+      "显式 pulseColor 不需要背景观察循环；保留上游卸载清理。reduce 时停止脉冲，按钮仍可操作。",
+      "本地适配 demo：showcase/app/src/features/studio/library/sources/magicui/pulsating-button-demo.tsx；布局/中文文案本地提供，不复制上游登录或付费流程。",
+      "Tailwind 与 registry keyframes 只在 effect-preview.html 子入口加载；不覆盖目标宿主全局 CSS。",
+      "当前受检 React 19.3.1 / Vite 8.3.5 / Tailwind 4.1.13；目标已有不同框架时适配设计和交互，不迁移框架，不安装 latest。",
+      "保留 MIT；无第三方媒体素材、账号、后台或网络请求；仅预览与 Prompt，不提供画布或购物车。"
+    ]
+  },
+  {
+    "id": "magicui/ripple-button",
+    "title": "Ripple Button",
+    "purpose": "每次点击都从指针位置产生扩散波纹，随后清理。",
+    "category": "interaction",
+    "cover": "/library-covers/magicui-s03/ripple-button.png",
+    "tags": [
+      "Ripple Button",
+      "每次点击都从指针位置产生扩散波纹，随后清理。"
+    ],
+    "files": [
+      "apps/www/registry/magicui/ripple-button.tsx",
+      "apps/www/registry/example/ripple-button-demo.tsx"
+    ],
+    "parameters": [
+      {
+        "name": "rippleColor",
+        "meaning": "波纹颜色",
+        "example": "#ADD8E6"
+      },
+      {
+        "name": "duration",
+        "meaning": "波纹存活时长",
+        "example": "600ms"
+      }
+    ],
+    "sampleUsage": "const [count, setCount] = useState(0);\n<div className=\"s03-button-demo\"><RippleButton rippleColor=\"#ADD8E6\" duration=\"600ms\" onClick={() => setCount(count + 1)}>点一下，看看回响</RippleButton><p role=\"status\">已执行 {count} 次 · 仅本次预览</p></div>",
+    "constraints": [
+      "波纹有独立定时器并在卸载时清理；键盘点击仍执行操作，reduce 时不播放扩散。",
+      "本地适配 demo：showcase/app/src/features/studio/library/sources/magicui/ripple-button-demo.tsx；布局/中文文案本地提供，不复制上游登录或付费流程。",
+      "Tailwind 与 registry keyframes 只在 effect-preview.html 子入口加载；不覆盖目标宿主全局 CSS。",
+      "当前受检 React 19.3.1 / Vite 8.3.5 / Tailwind 4.1.13；目标已有不同框架时适配设计和交互，不迁移框架，不安装 latest。",
+      "保留 MIT；无第三方媒体素材、账号、后台或网络请求；仅预览与 Prompt，不提供画布或购物车。"
+    ]
+  },
+  {
+    "id": "magicui/animated-gradient-text",
+    "title": "Animated Gradient Text",
+    "purpose": "用双色循环渐变突出标题中的一句话。",
+    "category": "text",
+    "cover": "/library-covers/magicui-s03/animated-gradient-text.png",
+    "tags": [
+      "Animated Gradient Text",
+      "用双色循环渐变突出标题中的一句话。"
+    ],
+    "files": [
+      "apps/www/registry/magicui/animated-gradient-text.tsx",
+      "apps/www/registry/example/animated-gradient-text-demo.tsx"
+    ],
+    "parameters": [
+      {
+        "name": "speed",
+        "meaning": "背景尺寸系数，不是秒数",
+        "example": "1"
+      },
+      {
+        "name": "colorFrom",
+        "meaning": "渐变起色",
+        "example": "#ffaa40"
+      },
+      {
+        "name": "colorTo",
+        "meaning": "渐变终色",
+        "example": "#9c40ff"
+      },
+      {
+        "name": "children",
+        "meaning": "文字内容",
+        "example": "下一次灵感，正在靠近。"
+      }
+    ],
+    "sampleUsage": "\n<h2 className=\"text-center text-4xl font-semibold\"><AnimatedGradientText speed={1} colorFrom=\"#ffaa40\" colorTo=\"#9c40ff\">下一次灵感，正在靠近。</AnimatedGradientText></h2>",
+    "constraints": [
+      "speed 设置 --bg-size=speed*300%，周期来自 registry gradient 8s；reduce 时保留静态渐变。",
+      "本地适配 demo：showcase/app/src/features/studio/library/sources/magicui/animated-gradient-text-demo.tsx；布局/中文文案本地提供，不复制上游登录或付费流程。",
+      "Tailwind 与 registry keyframes 只在 effect-preview.html 子入口加载；不覆盖目标宿主全局 CSS。",
+      "当前受检 React 19.3.1 / Vite 8.3.5 / Tailwind 4.1.13；目标已有不同框架时适配设计和交互，不迁移框架，不安装 latest。",
+      "保留 MIT；无第三方媒体素材、账号、后台或网络请求；仅预览与 Prompt，不提供画布或购物车。"
+    ]
+  },
+  {
+    "id": "magicui/animated-shiny-text",
+    "title": "Animated Shiny Text",
+    "purpose": "为一条简短介绍添加周期扫光，不将文案伪装成按钮。",
+    "category": "text",
+    "cover": "/library-covers/magicui-s03/animated-shiny-text.png",
+    "tags": [
+      "Animated Shiny Text",
+      "为一条简短介绍添加周期扫光，不将文案伪装成按钮。"
+    ],
+    "files": [
+      "apps/www/registry/magicui/animated-shiny-text.tsx",
+      "apps/www/registry/example/animated-shiny-text-demo.tsx"
+    ],
+    "parameters": [
+      {
+        "name": "shimmerWidth",
+        "meaning": "扫光背景宽度像素",
+        "example": "100"
+      },
+      {
+        "name": "children",
+        "meaning": "提示文案",
+        "example": "新的灵感，正在抵达。"
+      }
+    ],
+    "sampleUsage": "\n<div className=\"s03-badge\"><AnimatedShinyText shimmerWidth={100}>新的灵感，正在抵达。</AnimatedShinyText></div>",
+    "constraints": [
+      "装饰 span，没有跳转或 click API；8s扫光定义来自 registry，reduce 时静态显示。",
+      "本地适配 demo：showcase/app/src/features/studio/library/sources/magicui/animated-shiny-text-demo.tsx；布局/中文文案本地提供，不复制上游登录或付费流程。",
+      "Tailwind 与 registry keyframes 只在 effect-preview.html 子入口加载；不覆盖目标宿主全局 CSS。",
+      "当前受检 React 19.3.1 / Vite 8.3.5 / Tailwind 4.1.13；目标已有不同框架时适配设计和交互，不迁移框架，不安装 latest。",
+      "保留 MIT；无第三方媒体素材、账号、后台或网络请求；仅预览与 Prompt，不提供画布或购物车。"
+    ]
+  },
+  {
+    "id": "magicui/shine-border",
+    "title": "Shine Border",
+    "purpose": "在独立内容卡片边缘形成多色移动高光。",
+    "category": "cards",
+    "cover": "/library-covers/magicui-s03/shine-border.png",
+    "tags": [
+      "Shine Border",
+      "在独立内容卡片边缘形成多色移动高光。"
+    ],
+    "files": [
+      "apps/www/registry/magicui/shine-border.tsx",
+      "apps/www/registry/example/shine-border-demo.tsx"
+    ],
+    "parameters": [
+      {
+        "name": "borderWidth",
+        "meaning": "边框像素",
+        "example": "2"
+      },
+      {
+        "name": "duration",
+        "meaning": "移动周期秒",
+        "example": "8"
+      },
+      {
+        "name": "shineColor",
+        "meaning": "高光色数组",
+        "example": "['#A07CFE','#FE8FB5','#FFBE7B']"
+      }
+    ],
+    "sampleUsage": "\n<div className=\"s03-card\"><ShineBorder borderWidth={2} duration={8} shineColor={['#A07CFE','#FE8FB5','#FFBE7B']} /><p className=\"demo-eyebrow\">A BRIGHTER EDGE</p><h2>给想法<br />一道光。</h2><p>高光是背景，内容始终可读。</p></div>",
+    "constraints": [
+      "组件是 pointer-events:none 的绝对定位边框，children 应放在父容器，不放进 ShineBorder。",
+      "本地适配 demo：showcase/app/src/features/studio/library/sources/magicui/shine-border-demo.tsx；布局/中文文案本地提供，不复制上游登录或付费流程。",
+      "Tailwind 与 registry keyframes 只在 effect-preview.html 子入口加载；不覆盖目标宿主全局 CSS。",
+      "当前受检 React 19.3.1 / Vite 8.3.5 / Tailwind 4.1.13；目标已有不同框架时适配设计和交互，不迁移框架，不安装 latest。",
+      "保留 MIT；无第三方媒体素材、账号、后台或网络请求；仅预览与 Prompt，不提供画布或购物车。"
+    ]
+  },
+  {
+    "id": "magicui/rainbow-button",
+    "title": "Rainbow Button",
+    "purpose": "以循环彩虹边缘与底部柔光突出行动按钮。",
+    "category": "interaction",
+    "cover": "/library-covers/magicui-s03/rainbow-button.png",
+    "tags": [
+      "Rainbow Button",
+      "以循环彩虹边缘与底部柔光突出行动按钮。"
+    ],
+    "files": [
+      "apps/www/registry/magicui/rainbow-button.tsx",
+      "apps/www/registry/example/rainbow-button-demo.tsx"
+    ],
+    "parameters": [
+      {
+        "name": "variant",
+        "meaning": "default/outline",
+        "example": "default"
+      },
+      {
+        "name": "size",
+        "meaning": "default/sm/lg/icon",
+        "example": "lg"
+      },
+      {
+        "name": "children",
+        "meaning": "操作文字",
+        "example": "为想法加点颜色"
+      }
+    ],
+    "sampleUsage": "const [count, setCount] = useState(0);\n<div className=\"s03-button-demo\"><RainbowButton variant=\"default\" size=\"lg\" onClick={() => setCount(count + 1)}>为想法加点颜色</RainbowButton><p role=\"status\">已执行 {count} 次 · 仅本次预览</p></div>",
+    "constraints": [
+      "依赖现有 Slot 与 CVA；颜色变量来自 registry light/dark。reduce 停止动画，点击仍反馈。",
+      "本地适配 demo：showcase/app/src/features/studio/library/sources/magicui/rainbow-button-demo.tsx；布局/中文文案本地提供，不复制上游登录或付费流程。",
+      "Tailwind 与 registry keyframes 只在 effect-preview.html 子入口加载；不覆盖目标宿主全局 CSS。",
+      "当前受检 React 19.3.1 / Vite 8.3.5 / Tailwind 4.1.13；目标已有不同框架时适配设计和交互，不迁移框架，不安装 latest。",
+      "保留 MIT；无第三方媒体素材、账号、后台或网络请求；仅预览与 Prompt，不提供画布或购物车。"
+    ]
+  },
+  {
+    "id": "magicui/kinetic-text",
+    "title": "Kinetic Text",
+    "purpose": "指针经过字母时改变字重、描边与相邻间距。",
+    "category": "text",
+    "cover": "/library-covers/magicui-s03/kinetic-text.png",
+    "tags": [
+      "Kinetic Text",
+      "指针经过字母时改变字重、描边与相邻间距。"
+    ],
+    "files": [
+      "apps/www/registry/magicui/kinetic-text.tsx",
+      "apps/www/registry/example/kinetic-text-demo.tsx"
+    ],
+    "parameters": [
+      {
+        "name": "text",
+        "meaning": "可访问的完整文字",
+        "example": "Nostalgia"
+      },
+      {
+        "name": "as",
+        "meaning": "语义标签",
+        "example": "h2"
+      },
+      {
+        "name": "className",
+        "meaning": "局部字号",
+        "example": "text-6xl"
+      }
+    ],
+    "sampleUsage": "\n<KineticText text=\"Nostalgia\" as=\"h2\" className=\"text-6xl\" />",
+    "constraints": [
+      "保留独立 sr-only 完整文字；字重是否平滑取决于目标字体。reduce 时去掉过渡，不限制直接 hover 反馈。",
+      "本地适配 demo：showcase/app/src/features/studio/library/sources/magicui/kinetic-text-demo.tsx；布局/中文文案本地提供，不复制上游登录或付费流程。",
+      "Tailwind 与 registry keyframes 只在 effect-preview.html 子入口加载；不覆盖目标宿主全局 CSS。",
+      "当前受检 React 19.3.1 / Vite 8.3.5 / Tailwind 4.1.13；目标已有不同框架时适配设计和交互，不迁移框架，不安装 latest。",
+      "保留 MIT；无第三方媒体素材、账号、后台或网络请求；仅预览与 Prompt，不提供画布或购物车。"
+    ]
+  }
+]

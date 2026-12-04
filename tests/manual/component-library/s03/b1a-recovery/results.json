@@ -1,0 +1,380 @@
+[
+  {
+    "id": "magicui/ripple-button",
+    "check": "button-ripple",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {
+          "rippleCreated": true,
+          "animation": {
+            "before": [
+              {
+                "index": 4,
+                "pseudo": null,
+                "animation": "rippling",
+                "value": "matrix(0.0928186, 0, 0, 0.0928186, 0, 0)|0% 0%|none|0.953591|none|none"
+              }
+            ],
+            "after": [
+              {
+                "index": 4,
+                "pseudo": null,
+                "animation": "rippling",
+                "value": "matrix(0.600908, 0, 0, 0.600908, 0, 0)|0% 0%|none|0.699546|none|none"
+              }
+            ]
+          },
+          "rippleCleaned": true
+        },
+        "screenshot": "ripple-button-no-preference.png",
+        "capturedAt": "2026-11-06T06:21:17.278Z",
+        "viewport": {
+          "width": 960,
+          "height": 776
+        },
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {
+          "rippleCreated": true,
+          "reduce": "animation-name:none; static content / direct interaction remains",
+          "rippleCleaned": true
+        },
+        "screenshot": "ripple-button-reduce.png",
+        "capturedAt": "2026-11-06T06:21:18.718Z",
+        "viewport": {
+          "width": 960,
+          "height": 776
+        },
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": []
+      }
+    ],
+    "upstream": "37ce829f18dd7d0a7219531a4249b664419933ea",
+    "assets": "No third-party media; source SVG/CSS and local text only"
+  },
+  {
+    "id": "magicui/animated-gradient-text",
+    "check": "gradient-animation",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {
+          "animation": {
+            "before": [
+              {
+                "index": 1,
+                "pseudo": null,
+                "animation": "gradient",
+                "value": "none|3.12375% 0%|none|1|none|none"
+              }
+            ],
+            "after": [
+              {
+                "index": 1,
+                "pseudo": null,
+                "animation": "gradient",
+                "value": "none|20.6213% 0%|none|1|none|none"
+              }
+            ]
+          }
+        },
+        "screenshot": "animated-gradient-text-no-preference.png",
+        "capturedAt": "2026-11-06T06:21:19.810Z",
+        "viewport": {
+          "width": 960,
+          "height": 776
+        },
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {
+          "reduce": "animation-name:none; static content / direct interaction remains"
+        },
+        "screenshot": "animated-gradient-text-reduce.png",
+        "capturedAt": "2026-11-06T06:21:20.878Z",
+        "viewport": {
+          "width": 960,
+          "height": 776
+        },
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": []
+      }
+    ],
+    "upstream": "37ce829f18dd7d0a7219531a4249b664419933ea",
+    "assets": "No third-party media; source SVG/CSS and local text only"
+  },
+  {
+    "id": "magicui/animated-shiny-text",
+    "check": "shiny-animation",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {
+          "animation": {
+            "before": [
+              {
+                "index": 1,
+                "pseudo": null,
+                "animation": "shiny-text",
+                "value": "none|calc(-96.0036% - 96.0036px) 0px|none|1|none|none"
+              }
+            ],
+            "after": [
+              {
+                "index": 1,
+                "pseudo": null,
+                "animation": "shiny-text",
+                "value": "none|calc(-27.6385% - 27.6385px) 0px|none|1|none|none"
+              }
+            ]
+          }
+        },
+        "screenshot": "animated-shiny-text-no-preference.png",
+        "capturedAt": "2026-11-06T06:21:21.960Z",
+        "viewport": {
+          "width": 960,
+          "height": 776
+        },
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {
+          "reduce": "animation-name:none; static content / direct interaction remains"
+        },
+        "screenshot": "animated-shiny-text-reduce.png",
+        "capturedAt": "2026-11-06T06:21:23.005Z",
+        "viewport": {
+          "width": 960,
+          "height": 776
+        },
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": []
+      }
+    ],
+    "upstream": "37ce829f18dd7d0a7219531a4249b664419933ea",
+    "assets": "No third-party media; source SVG/CSS and local text only"
+  },
+  {
+    "id": "magicui/shine-border",
+    "check": "shine-animation",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {
+          "animation": {
+            "before": [
+              {
+                "index": 1,
+                "pseudo": null,
+                "animation": "shine",
+                "value": "none|2.08415% 2.08415%|none|1|none|none"
+              }
+            ],
+            "after": [
+              {
+                "index": 1,
+                "pseudo": null,
+                "animation": "shine",
+                "value": "none|13.3325% 13.3325%|none|1|none|none"
+              }
+            ]
+          }
+        },
+        "screenshot": "shine-border-no-preference.png",
+        "capturedAt": "2026-11-06T06:21:24.096Z",
+        "viewport": {
+          "width": 960,
+          "height": 776
+        },
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {
+          "reduce": "animation-name:none; static content / direct interaction remains"
+        },
+        "screenshot": "shine-border-reduce.png",
+        "capturedAt": "2026-11-06T06:21:25.140Z",
+        "viewport": {
+          "width": 960,
+          "height": 776
+        },
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": []
+      }
+    ],
+    "upstream": "37ce829f18dd7d0a7219531a4249b664419933ea",
+    "assets": "No third-party media; source SVG/CSS and local text only"
+  },
+  {
+    "id": "magicui/rainbow-button",
+    "check": "button-rainbow",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {
+          "animation": {
+            "before": [
+              {
+                "index": 1,
+                "pseudo": null,
+                "animation": "rainbow",
+                "value": "none|13.3366% 50%, 13.3366% 50%, 13.3366% 50%|none|1|none|none"
+              },
+              {
+                "index": 1,
+                "pseudo": "::before",
+                "animation": "rainbow",
+                "value": "none|13.3366% 50%|none|1|none|-50%"
+              }
+            ],
+            "after": [
+              {
+                "index": 1,
+                "pseudo": null,
+                "animation": "rainbow",
+                "value": "none|59.99% 50%, 59.99% 50%, 59.99% 50%|none|1|none|none"
+              },
+              {
+                "index": 1,
+                "pseudo": "::before",
+                "animation": "rainbow",
+                "value": "none|59.99% 50%|none|1|none|-50%"
+              }
+            ]
+          }
+        },
+        "screenshot": "rainbow-button-no-preference.png",
+        "capturedAt": "2026-11-06T06:21:26.279Z",
+        "viewport": {
+          "width": 960,
+          "height": 776
+        },
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {
+          "reduce": "animation-name:none; static content / direct interaction remains"
+        },
+        "screenshot": "rainbow-button-reduce.png",
+        "capturedAt": "2026-11-06T06:21:27.377Z",
+        "viewport": {
+          "width": 960,
+          "height": 776
+        },
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": []
+      }
+    ],
+    "upstream": "37ce829f18dd7d0a7219531a4249b664419933ea",
+    "assets": "No third-party media; source SVG/CSS and local text only"
+  },
+  {
+    "id": "magicui/kinetic-text",
+    "check": "kinetic-hover",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {
+          "hoverWeight": 900
+        },
+        "screenshot": "kinetic-text-no-preference.png",
+        "capturedAt": "2026-11-06T06:21:28.991Z",
+        "viewport": {
+          "width": 960,
+          "height": 776
+        },
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {
+          "hoverWeight": 900,
+          "reduce": "animation-name:none; static content / direct interaction remains"
+        },
+        "screenshot": "kinetic-text-reduce.png",
+        "capturedAt": "2026-11-06T06:21:30.638Z",
+        "viewport": {
+          "width": 960,
+          "height": 776
+        },
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": []
+      }
+    ],
+    "upstream": "37ce829f18dd7d0a7219531a4249b664419933ea",
+    "assets": "No third-party media; source SVG/CSS and local text only"
+  }
+]

@@ -62,14 +62,15 @@ export async function expectFocusTrapped(page: Page, dialog: Locator) {
   }
 }
 
-export const test = base.extend<{ browserHealth: void }>({
-  browserHealth: [async ({ page }, use, testInfo) => {
+export const test = base.extend<{ entryPath: string; browserHealth: void }>({
+  entryPath: ['/', { option: true }],
+  browserHealth: [async ({ page, entryPath }, use, testInfo) => {
     const issues: string[] = [];
     page.on('pageerror', (error) => issues.push(`pageerror: ${error.message}`));
     page.on('console', (message) => {
       if (message.type() === 'error') issues.push(`console error: ${message.text()}`);
     });
-    await page.goto('/');
+    await page.goto(entryPath);
     await expect(memberRows(page)).toHaveCount(10);
     await expectNoDocumentOverflow(page);
     await use();

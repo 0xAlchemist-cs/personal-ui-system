@@ -1,0 +1,631 @@
+[
+  {
+    "id": "magicui/word-rotate",
+    "title": "Word Rotate",
+    "purpose": "逐词上下切换设计、构建、交付三个阶段。",
+    "category": "text",
+    "cover": "/library-covers/magicui-s03/word-rotate.png",
+    "tags": [
+      "Word Rotate",
+      "逐词上下切换设计、构建、交付三个阶段。"
+    ],
+    "files": [
+      "apps/www/registry/magicui/word-rotate.tsx",
+      "apps/www/registry/example/word-rotate-demo.tsx",
+      "apps/www/lib/utils.ts"
+    ],
+    "dependencies": [
+      {
+        "name": "react 19.3.1 / react-dom 19.3.1",
+        "usage": "当前独立客户端预览，保留目标框架。"
+      },
+      {
+        "name": "motion 12.23.12",
+        "usage": "实际motion/react闭包与生命周期。"
+      },
+      {
+        "name": "clsx 2.1.1 / tailwind-merge 3.3.1",
+        "usage": "局部cn。"
+      },
+      {
+        "name": "Tailwind 4.1.13",
+        "usage": "仅子文档；registry动画见expansion-b2a.css。"
+      }
+    ],
+    "parameters": [
+      {
+        "name": "words",
+        "meaning": "非空轮换列表",
+        "example": "['设计','构建','交付']"
+      },
+      {
+        "name": "duration",
+        "meaning": "轮换周期毫秒",
+        "example": "1400"
+      }
+    ],
+    "sampleUsage": "import { WordRotate } from '../../vendor/magicui/word-rotate';\nimport { useReducedMotion } from './use-reduced-motion';\nconst words = ['设计', '构建', '交付'];\nexport default function WordRotateDemo() {\n  const reduce = useReducedMotion();\n  return <section className=\"text-center\"><p className=\"mb-5 text-sm\">让下一步清晰可见</p><div data-effect=\"word-rotate\" className=\"text-6xl font-bold\">{reduce ? <h1>{words[0]}</h1> : <WordRotate words={words} duration={1400} />}</div><p className=\"mt-5 text-sm\">{reduce ? '减少动态效果：静态首词' : '每1.4秒轮换一个词'}</p></section>;\n}\n",
+    "constraints": [
+      "reduce显示首词，不创建轮换interval；不是业务状态通知。",
+      "真实本地适配：showcase/app/src/features/studio/library/sources/magicui/word-rotate-demo.tsx；按复制位置调整相对import。",
+      "保留MIT；先读目标锁与已有组件，不安装latest、不迁移框架。",
+      "仅预览/Prompt，不支持本工作台购物车或画布。"
+    ]
+  },
+  {
+    "id": "magicui/number-ticker",
+    "title": "Number Ticker",
+    "purpose": "用真实spring从0计数到1280.5并可重播。",
+    "category": "data",
+    "cover": "/library-covers/magicui-s03/number-ticker.png",
+    "tags": [
+      "Number Ticker",
+      "用真实spring从0计数到1280.5并可重播。"
+    ],
+    "files": [
+      "apps/www/registry/magicui/number-ticker.tsx",
+      "apps/www/registry/example/number-ticker-demo.tsx",
+      "apps/www/lib/utils.ts"
+    ],
+    "dependencies": [
+      {
+        "name": "react 19.3.1 / react-dom 19.3.1",
+        "usage": "当前独立客户端预览，保留目标框架。"
+      },
+      {
+        "name": "motion 12.23.12",
+        "usage": "实际motion/react闭包与生命周期。"
+      },
+      {
+        "name": "clsx 2.1.1 / tailwind-merge 3.3.1",
+        "usage": "局部cn。"
+      },
+      {
+        "name": "Tailwind 4.1.13",
+        "usage": "仅子文档；registry动画见expansion-b2a.css。"
+      }
+    ],
+    "parameters": [
+      {
+        "name": "value",
+        "meaning": "目标数字",
+        "example": "1280.5"
+      },
+      {
+        "name": "startValue",
+        "meaning": "起始数字",
+        "example": "0"
+      },
+      {
+        "name": "decimalPlaces",
+        "meaning": "小数位",
+        "example": "1"
+      },
+      {
+        "name": "direction",
+        "meaning": "计数方向",
+        "example": "'up'"
+      },
+      {
+        "name": "delay",
+        "meaning": "延迟秒",
+        "example": "0"
+      }
+    ],
+    "sampleUsage": "import { useState } from 'react';\nimport { NumberTicker } from '../../vendor/magicui/number-ticker';\nimport { useReducedMotion } from './use-reduced-motion';\nexport default function NumberTickerDemo() {\n  const reduce = useReducedMotion();\n  const [iteration, setIteration] = useState(0);\n  return <section className=\"text-center\"><p className=\"mb-6 text-sm\">本地演示目标值，不是业务统计</p><div data-effect=\"number-ticker\"><NumberTicker key={iteration} value={1280.5} startValue={reduce ? 1280.5 : 0} decimalPlaces={1} className=\"text-6xl font-semibold\" /></div><button className=\"mt-8 rounded-lg border px-5 py-3\" onClick={() => setIteration(v => v + 1)}>重播计数</button></section>;\n}\n",
+    "constraints": [
+      "1280.5为明确演示值，非联网统计；reduce直接呈现目标数字。",
+      "真实本地适配：showcase/app/src/features/studio/library/sources/magicui/number-ticker-demo.tsx；按复制位置调整相对import。",
+      "保留MIT；先读目标锁与已有组件，不安装latest、不迁移框架。",
+      "仅预览/Prompt，不支持本工作台购物车或画布。"
+    ]
+  },
+  {
+    "id": "magicui/blur-fade",
+    "title": "Blur Fade",
+    "purpose": "让原创景观从模糊与位移逐渐清晰显现。",
+    "category": "media",
+    "cover": "/library-covers/magicui-s03/blur-fade.png",
+    "tags": [
+      "Blur Fade",
+      "让原创景观从模糊与位移逐渐清晰显现。"
+    ],
+    "files": [
+      "apps/www/registry/magicui/blur-fade.tsx",
+      "apps/www/registry/example/blur-fade-demo.tsx"
+    ],
+    "dependencies": [
+      {
+        "name": "react 19.3.1 / react-dom 19.3.1",
+        "usage": "当前独立客户端预览，保留目标框架。"
+      },
+      {
+        "name": "motion 12.23.12",
+        "usage": "实际motion/react闭包与生命周期。"
+      },
+      {
+        "name": "Tailwind 4.1.13",
+        "usage": "仅子文档；registry动画见expansion-b2a.css。"
+      }
+    ],
+    "parameters": [
+      {
+        "name": "duration",
+        "meaning": "淡入秒",
+        "example": "0.9"
+      },
+      {
+        "name": "delay",
+        "meaning": "延迟秒",
+        "example": "0.2"
+      },
+      {
+        "name": "offset",
+        "meaning": "起始位移像素",
+        "example": "22"
+      },
+      {
+        "name": "blur",
+        "meaning": "CSS模糊",
+        "example": "'10px'"
+      },
+      {
+        "name": "inView",
+        "meaning": "等待进入视口",
+        "example": "false"
+      }
+    ],
+    "sampleUsage": "import { useState } from 'react';\nimport { BlurFade } from '../../vendor/magicui/blur-fade';\nimport { useReducedMotion } from './use-reduced-motion';\nimport landscape from './assets/studio-landscape.svg';\nexport default function BlurFadeDemo() {\n  const reduce = useReducedMotion();\n  const [iteration, setIteration] = useState(0);\n  return <section className=\"w-full max-w-xl text-center\"><div data-effect=\"blur-fade\"><BlurFade key={iteration} duration={reduce ? 0 : 0.9} delay={0.2} offset={22} blur=\"10px\" initial={reduce ? false : 'hidden'}><img src={landscape} alt=\"本地原创几何山景\" className=\"w-full rounded-2xl\" /></BlurFade></div><button className=\"mt-6 rounded-lg border px-5 py-3\" onClick={() => setIteration(v => v + 1)}>重播淡入</button></section>;\n}\n",
+    "constraints": [
+      "上游随机照片替换为原创SVG；reduce initial=false/duration=0，不下载照片。",
+      "真实本地适配：showcase/app/src/features/studio/library/sources/magicui/blur-fade-demo.tsx；按复制位置调整相对import。",
+      "保留MIT；先读目标锁与已有组件，不安装latest、不迁移框架。",
+      "仅预览/Prompt，不支持本工作台购物车或画布。"
+    ]
+  },
+  {
+    "id": "magicui/shiny-button",
+    "title": "Shiny Button",
+    "purpose": "保留motion遮罩扫光，点击给出本地次数反馈。",
+    "category": "interaction",
+    "cover": "/library-covers/magicui-s03/shiny-button.png",
+    "tags": [
+      "Shiny Button",
+      "保留motion遮罩扫光，点击给出本地次数反馈。"
+    ],
+    "files": [
+      "apps/www/registry/magicui/shiny-button.tsx",
+      "apps/www/registry/example/shiny-button-demo.tsx",
+      "apps/www/lib/utils.ts"
+    ],
+    "dependencies": [
+      {
+        "name": "react 19.3.1 / react-dom 19.3.1",
+        "usage": "当前独立客户端预览，保留目标框架。"
+      },
+      {
+        "name": "motion 12.23.12",
+        "usage": "实际motion/react闭包与生命周期。"
+      },
+      {
+        "name": "clsx 2.1.1 / tailwind-merge 3.3.1",
+        "usage": "局部cn。"
+      },
+      {
+        "name": "Tailwind 4.1.13",
+        "usage": "仅子文档；registry动画见expansion-b2a.css。"
+      }
+    ],
+    "parameters": [
+      {
+        "name": "children",
+        "meaning": "按钮文案",
+        "example": "'启动灵感'"
+      },
+      {
+        "name": "onClick",
+        "meaning": "局部反馈",
+        "example": "() => setCount(v => v + 1)"
+      },
+      {
+        "name": "animate",
+        "meaning": "reduce静止位置",
+        "example": "{ '--x': '100%', scale: 1 }"
+      },
+      {
+        "name": "transition",
+        "meaning": "reduce停循环",
+        "example": "{ duration: 0, repeat: 0 }"
+      }
+    ],
+    "sampleUsage": "import { useState } from 'react';\nimport { ShinyButton } from '../../vendor/magicui/shiny-button';\nimport { useReducedMotion } from './use-reduced-motion';\nexport default function ShinyButtonDemo() {\n  const reduce = useReducedMotion();\n  const [count, setCount] = useState(0);\n  return <section className=\"text-center\"><div data-effect=\"shiny-button\"><ShinyButton {...(reduce ? { initial: false, animate: { '--x': '100%', scale: 1 }, transition: { duration: 0, repeat: 0 }, whileTap: { scale: 1 } } : {})} onClick={() => setCount(v => v + 1)}>启动灵感</ShinyButton></div><p className=\"mt-8\" aria-live=\"polite\">已触发 {count} 次</p></section>;\n}\n",
+    "constraints": [
+      "normal保留上游--x扫光spring，reduce停止循环保留点击；无支付或账户。",
+      "真实本地适配：showcase/app/src/features/studio/library/sources/magicui/shiny-button-demo.tsx；按复制位置调整相对import。",
+      "保留MIT；先读目标锁与已有组件，不安装latest、不迁移框架。",
+      "仅预览/Prompt，不支持本工作台购物车或画布。"
+    ]
+  },
+  {
+    "id": "magicui/typing-animation",
+    "title": "Typing Animation",
+    "purpose": "逐字符输入中文短句并可重新开始。",
+    "category": "text",
+    "cover": "/library-covers/magicui-s03/typing-animation.png",
+    "tags": [
+      "Typing Animation",
+      "逐字符输入中文短句并可重新开始。"
+    ],
+    "files": [
+      "apps/www/registry/magicui/typing-animation.tsx",
+      "apps/www/registry/example/typing-animation-demo.tsx",
+      "apps/www/lib/utils.ts"
+    ],
+    "dependencies": [
+      {
+        "name": "react 19.3.1 / react-dom 19.3.1",
+        "usage": "当前独立客户端预览，保留目标框架。"
+      },
+      {
+        "name": "motion 12.23.12",
+        "usage": "实际motion/react闭包与生命周期。"
+      },
+      {
+        "name": "clsx 2.1.1 / tailwind-merge 3.3.1",
+        "usage": "局部cn。"
+      },
+      {
+        "name": "Tailwind 4.1.13",
+        "usage": "仅子文档；registry动画见expansion-b2a.css。"
+      }
+    ],
+    "parameters": [
+      {
+        "name": "children",
+        "meaning": "输入文本",
+        "example": "'从想法到真实界面'"
+      },
+      {
+        "name": "duration",
+        "meaning": "每字符毫秒",
+        "example": "140"
+      },
+      {
+        "name": "startOnView",
+        "meaning": "等待进入视口",
+        "example": "false"
+      },
+      {
+        "name": "cursorStyle",
+        "meaning": "光标形态",
+        "example": "'underscore'"
+      },
+      {
+        "name": "loop",
+        "meaning": "循环",
+        "example": "false"
+      }
+    ],
+    "sampleUsage": "import { useState } from 'react';\nimport { TypingAnimation } from '../../vendor/magicui/typing-animation';\nimport { useReducedMotion } from './use-reduced-motion';\nexport default function TypingAnimationDemo() {\n  const reduce = useReducedMotion();\n  const [iteration, setIteration] = useState(0);\n  return <section className=\"text-center\"><div data-effect=\"typing-animation\" className=\"text-4xl font-semibold\">{reduce ? <span>从想法到真实界面</span> : <TypingAnimation key={iteration} duration={140} startOnView={false} cursorStyle=\"underscore\">从想法到真实界面</TypingAnimation>}</div><button className=\"mt-8 rounded-lg border px-5 py-3\" onClick={() => setIteration(v => v + 1)}>重新输入</button></section>;\n}\n",
+    "constraints": [
+      "reduce显示完整句子，不创建timer或闪烁光标；本demo为单句，原API也支持words/typeSpeed/deleteSpeed。",
+      "真实本地适配：showcase/app/src/features/studio/library/sources/magicui/typing-animation-demo.tsx；按复制位置调整相对import。",
+      "保留MIT；先读目标锁与已有组件，不安装latest、不迁移框架。",
+      "仅预览/Prompt，不支持本工作台购物车或画布。"
+    ]
+  },
+  {
+    "id": "magicui/hyper-text",
+    "title": "Hyper Text",
+    "purpose": "随机字符逐步解码为BUILD REAL，悬停或按钮可重播。",
+    "category": "text",
+    "cover": "/library-covers/magicui-s03/hyper-text.png",
+    "tags": [
+      "Hyper Text",
+      "随机字符逐步解码为BUILD REAL，悬停或按钮可重播。"
+    ],
+    "files": [
+      "apps/www/registry/magicui/hyper-text.tsx",
+      "apps/www/registry/example/hyper-text-demo.tsx",
+      "apps/www/lib/utils.ts"
+    ],
+    "dependencies": [
+      {
+        "name": "react 19.3.1 / react-dom 19.3.1",
+        "usage": "当前独立客户端预览，保留目标框架。"
+      },
+      {
+        "name": "motion 12.23.12",
+        "usage": "实际motion/react闭包与生命周期。"
+      },
+      {
+        "name": "clsx 2.1.1 / tailwind-merge 3.3.1",
+        "usage": "局部cn。"
+      },
+      {
+        "name": "Tailwind 4.1.13",
+        "usage": "仅子文档；registry动画见expansion-b2a.css。"
+      }
+    ],
+    "parameters": [
+      {
+        "name": "children",
+        "meaning": "目标字符串",
+        "example": "'BUILD REAL'"
+      },
+      {
+        "name": "duration",
+        "meaning": "解码毫秒",
+        "example": "1200"
+      },
+      {
+        "name": "characterSet",
+        "meaning": "非空随机字符集合",
+        "example": "['0','1','A','B','C']"
+      },
+      {
+        "name": "animateOnHover",
+        "meaning": "悬停触发",
+        "example": "true"
+      }
+    ],
+    "sampleUsage": "import { useState } from 'react';\nimport { HyperText } from '../../vendor/magicui/hyper-text';\nimport { useReducedMotion } from './use-reduced-motion';\nexport default function HyperTextDemo() {\n  const reduce = useReducedMotion();\n  const [iteration, setIteration] = useState(0);\n  return <section className=\"text-center\"><div data-effect=\"hyper-text\">{reduce ? <p className=\"py-2 font-mono text-4xl font-bold\">BUILD REAL</p> : <HyperText key={iteration} duration={1200} animateOnHover characterSet={['0', '1', 'A', 'B', 'C']}>BUILD REAL</HyperText>}</div><button className=\"mt-8 rounded-lg border px-5 py-3\" onClick={() => setIteration(v => v + 1)}>重播字符解码</button><p className=\"mt-5 text-sm\">悬停标题或用按钮重新触发</p></section>;\n}\n",
+    "constraints": [
+      "目标字符转大写；reduce显示完整文字并卸载随机RAF，键盘按钮可重播。",
+      "真实本地适配：showcase/app/src/features/studio/library/sources/magicui/hyper-text-demo.tsx；按复制位置调整相对import。",
+      "保留MIT；先读目标锁与已有组件，不安装latest、不迁移框架。",
+      "仅预览/Prompt，不支持本工作台购物车或画布。"
+    ]
+  },
+  {
+    "id": "magicui/line-shadow-text",
+    "title": "Line Shadow Text",
+    "purpose": "为Faster添加真实CSS条纹阴影滚动。",
+    "category": "text",
+    "cover": "/library-covers/magicui-s03/line-shadow-text.png",
+    "tags": [
+      "Line Shadow Text",
+      "为Faster添加真实CSS条纹阴影滚动。"
+    ],
+    "files": [
+      "apps/www/registry/magicui/line-shadow-text.tsx",
+      "apps/www/registry/example/line-shadow-text-demo.tsx",
+      "apps/www/lib/utils.ts"
+    ],
+    "dependencies": [
+      {
+        "name": "react 19.3.1 / react-dom 19.3.1",
+        "usage": "当前独立客户端预览，保留目标框架。"
+      },
+      {
+        "name": "motion 12.23.12",
+        "usage": "实际motion/react闭包与生命周期。"
+      },
+      {
+        "name": "clsx 2.1.1 / tailwind-merge 3.3.1",
+        "usage": "局部cn。"
+      },
+      {
+        "name": "Tailwind 4.1.13",
+        "usage": "仅子文档；registry动画见expansion-b2a.css。"
+      },
+      {
+        "name": "next-themes 0.4.6",
+        "usage": "demo读取局部forcedTheme/resolvedTheme。"
+      }
+    ],
+    "parameters": [
+      {
+        "name": "children",
+        "meaning": "阴影文本",
+        "example": "'Faster'"
+      },
+      {
+        "name": "shadowColor",
+        "meaning": "局部主题颜色",
+        "example": "'#18181b'"
+      },
+      {
+        "name": "as",
+        "meaning": "语义标签",
+        "example": "'span'"
+      }
+    ],
+    "sampleUsage": "import { useTheme } from 'next-themes';\nimport { LineShadowText } from '../../vendor/magicui/line-shadow-text';\nexport default function LineShadowTextDemo() {\n  const { forcedTheme, resolvedTheme } = useTheme();\n  return <section data-effect=\"line-shadow-text\" className=\"text-center text-6xl font-semibold\"><span>Ship </span><LineShadowText className=\"italic\" shadowColor={(forcedTheme ?? resolvedTheme) === 'dark' ? '#f4f4f5' : '#18181b'}>Faster</LineShadowText></section>;\n}\n",
+    "constraints": [
+      "必须保留registry line-shadow keyframes；reduce停动画保留条纹，深色使用#f4f4f5。",
+      "真实本地适配：showcase/app/src/features/studio/library/sources/magicui/line-shadow-text-demo.tsx；按复制位置调整相对import。",
+      "保留MIT；先读目标锁与已有组件，不安装latest、不迁移框架。",
+      "仅预览/Prompt，不支持本工作台购物车或画布。"
+    ]
+  },
+  {
+    "id": "magicui/text-3d-flip",
+    "title": "Text 3D Flip",
+    "purpose": "悬停或聚焦短句，按字错峰执行真实3D翻转。",
+    "category": "text",
+    "cover": "/library-covers/magicui-s03/text-3d-flip.png",
+    "tags": [
+      "Text 3D Flip",
+      "悬停或聚焦短句，按字错峰执行真实3D翻转。"
+    ],
+    "files": [
+      "apps/www/registry/magicui/text-3d-flip.tsx",
+      "apps/www/registry/example/text-3d-flip-demo.tsx",
+      "apps/www/lib/utils.ts"
+    ],
+    "dependencies": [
+      {
+        "name": "react 19.3.1 / react-dom 19.3.1",
+        "usage": "当前独立客户端预览，保留目标框架。"
+      },
+      {
+        "name": "motion 12.23.12",
+        "usage": "实际motion/react闭包与生命周期。"
+      },
+      {
+        "name": "clsx 2.1.1 / tailwind-merge 3.3.1",
+        "usage": "局部cn。"
+      },
+      {
+        "name": "Tailwind 4.1.13",
+        "usage": "仅子文档；registry动画见expansion-b2a.css。"
+      }
+    ],
+    "parameters": [
+      {
+        "name": "children",
+        "meaning": "文本",
+        "example": "'Build with care'"
+      },
+      {
+        "name": "rotateDirection",
+        "meaning": "旋转方向",
+        "example": "'top'"
+      },
+      {
+        "name": "staggerDuration",
+        "meaning": "逐字延迟秒",
+        "example": "0.04"
+      },
+      {
+        "name": "staggerFrom",
+        "meaning": "错峰起点",
+        "example": "'first'"
+      },
+      {
+        "name": "transition",
+        "meaning": "spring参数",
+        "example": "{ type: 'spring', damping: 25, stiffness: 160 }"
+      }
+    ],
+    "sampleUsage": "import Text3DFlip from '../../vendor/magicui/text-3d-flip';\nimport { useReducedMotion } from './use-reduced-motion';\nexport default function Text3DFlipDemo() {\n  const reduce = useReducedMotion();\n  return <section className=\"text-center\"><div data-effect=\"text-3d-flip\">{reduce ? <p className=\"text-5xl font-semibold\">Build with care</p> : <Text3DFlip className=\"justify-center text-5xl font-semibold\" rotateDirection=\"top\" staggerDuration={0.04} transition={{ type: 'spring', damping: 25, stiffness: 160 }}>Build with care</Text3DFlip>}</div><p className=\"mt-8 text-sm\">{reduce ? '减少动态效果：保留完整文字' : '悬停或聚焦文字，逐字翻转'}</p></section>;\n}\n",
+    "constraints": [
+      "保留Intl.Segmenter字素拆分；增加聚焦触发/tabIndex，reduce直接完整文字。",
+      "真实本地适配：showcase/app/src/features/studio/library/sources/magicui/text-3d-flip-demo.tsx；按复制位置调整相对import。",
+      "保留MIT；先读目标锁与已有组件，不安装latest、不迁移框架。",
+      "仅预览/Prompt，不支持本工作台购物车或画布。"
+    ]
+  },
+  {
+    "id": "magicui/spinning-text",
+    "title": "Spinning Text",
+    "purpose": "文字按圆周定位持续旋转，中心保留STUDIO。",
+    "category": "text",
+    "cover": "/library-covers/magicui-s03/spinning-text.png",
+    "tags": [
+      "Spinning Text",
+      "文字按圆周定位持续旋转，中心保留STUDIO。"
+    ],
+    "files": [
+      "apps/www/registry/magicui/spinning-text.tsx",
+      "apps/www/registry/example/spinning-text-demo.tsx",
+      "apps/www/lib/utils.ts"
+    ],
+    "dependencies": [
+      {
+        "name": "react 19.3.1 / react-dom 19.3.1",
+        "usage": "当前独立客户端预览，保留目标框架。"
+      },
+      {
+        "name": "motion 12.23.12",
+        "usage": "实际motion/react闭包与生命周期。"
+      },
+      {
+        "name": "clsx 2.1.1 / tailwind-merge 3.3.1",
+        "usage": "局部cn。"
+      },
+      {
+        "name": "Tailwind 4.1.13",
+        "usage": "仅子文档；registry动画见expansion-b2a.css。"
+      }
+    ],
+    "parameters": [
+      {
+        "name": "children",
+        "meaning": "环形字符串",
+        "example": "'DESIGN • BUILD • SHARE •'"
+      },
+      {
+        "name": "radius",
+        "meaning": "半径ch",
+        "example": "7"
+      },
+      {
+        "name": "duration",
+        "meaning": "旋转一周秒",
+        "example": "12"
+      },
+      {
+        "name": "reverse",
+        "meaning": "反向",
+        "example": "false"
+      }
+    ],
+    "sampleUsage": "import { SpinningText } from '../../vendor/magicui/spinning-text';\nimport { useReducedMotion } from './use-reduced-motion';\nexport default function SpinningTextDemo() {\n  const reduce = useReducedMotion();\n  return <section data-effect=\"spinning-text\" className=\"relative flex size-80 items-center justify-center\"><SpinningText className=\"absolute inset-0 text-xl\" radius={7} duration={12} {...(reduce ? { transition: { repeat: 0, duration: 0 }, variants: { container: { visible: { rotate: 0 } } } } : {})}>DESIGN • BUILD • SHARE •</SpinningText><span className=\"text-3xl font-bold\">STUDIO</span></section>;\n}\n",
+    "constraints": [
+      "reduce保留圆周布局而rotate=0；按UTF-16切分，不适合复杂组合emoji。",
+      "真实本地适配：showcase/app/src/features/studio/library/sources/magicui/spinning-text-demo.tsx；按复制位置调整相对import。",
+      "保留MIT；先读目标锁与已有组件，不安装latest、不迁移框架。",
+      "仅预览/Prompt，不支持本工作台购物车或画布。"
+    ]
+  },
+  {
+    "id": "magicui/comic-text",
+    "title": "Comic Text",
+    "purpose": "用描边、半色调网点和投影呈现漫画标题BOOM。",
+    "category": "text",
+    "cover": "/library-covers/magicui-s03/comic-text.png",
+    "tags": [
+      "Comic Text",
+      "用描边、半色调网点和投影呈现漫画标题BOOM。"
+    ],
+    "files": [
+      "apps/www/registry/magicui/comic-text.tsx",
+      "apps/www/registry/example/comic-text-demo.tsx",
+      "apps/www/lib/utils.ts"
+    ],
+    "dependencies": [
+      {
+        "name": "react 19.3.1 / react-dom 19.3.1",
+        "usage": "当前独立客户端预览，保留目标框架。"
+      },
+      {
+        "name": "motion 12.23.12",
+        "usage": "实际motion/react闭包与生命周期。"
+      },
+      {
+        "name": "clsx 2.1.1 / tailwind-merge 3.3.1",
+        "usage": "局部cn。"
+      },
+      {
+        "name": "Tailwind 4.1.13",
+        "usage": "仅子文档；registry动画见expansion-b2a.css。"
+      }
+    ],
+    "parameters": [
+      {
+        "name": "children",
+        "meaning": "标题",
+        "example": "'BOOM!'"
+      },
+      {
+        "name": "fontSize",
+        "meaning": "字号rem",
+        "example": "5"
+      },
+      {
+        "name": "style",
+        "meaning": "覆盖内联样式",
+        "example": "{}"
+      }
+    ],
+    "sampleUsage": "import { ComicText } from '../../vendor/magicui/comic-text';\nexport default function ComicTextDemo() {\n  return <section data-effect=\"comic-text\" className=\"text-center\"><ComicText fontSize={5}>BOOM!</ComicText><p className=\"mt-8 text-sm\">本机字体回退；没有下载第三方字体</p></section>;\n}\n",
+    "constraints": [
+      "未下载Bangers，真实使用本机Comic Sans MS/Impact/sans-serif回退；reduce禁入场动画，不承诺跨系统字形一致。",
+      "真实本地适配：showcase/app/src/features/studio/library/sources/magicui/comic-text-demo.tsx；按复制位置调整相对import。",
+      "保留MIT；先读目标锁与已有组件，不安装latest、不迁移框架。",
+      "仅预览/Prompt，不支持本工作台购物车或画布。"
+    ]
+  }
+]

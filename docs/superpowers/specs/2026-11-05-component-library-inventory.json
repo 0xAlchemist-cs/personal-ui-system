@@ -1,0 +1,1595 @@
+{
+    "checkedAt":  "2026-11-05T15:17:05.4486901+08:00",
+    "baseline":  "0e593daab279241a325b4c2e876c522f42072eb9",
+    "sources":  [
+                    {
+                        "id":  "magicui",
+                        "repo":  "https://github.com/magicuidesign/magicui",
+                        "commit":  "37ce829f18dd7d0a7219531a4249b664419933ea",
+                        "license":  "MIT",
+                        "inventoryBasis":  "Top-level registry/magicui TSX files; registry metadata and demo mapping must be reconciled before final component count",
+                        "entries":  [
+                                        {
+                                            "id":  "magicui/android",
+                                            "sourcePath":  "apps/www/registry/magicui/android.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/animated-beam",
+                                            "sourcePath":  "apps/www/registry/magicui/animated-beam.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/animated-circular-progress-bar",
+                                            "sourcePath":  "apps/www/registry/magicui/animated-circular-progress-bar.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/animated-gradient-text",
+                                            "sourcePath":  "apps/www/registry/magicui/animated-gradient-text.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/animated-grid-pattern",
+                                            "sourcePath":  "apps/www/registry/magicui/animated-grid-pattern.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/animated-list",
+                                            "sourcePath":  "apps/www/registry/magicui/animated-list.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/animated-shiny-text",
+                                            "sourcePath":  "apps/www/registry/magicui/animated-shiny-text.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/animated-subscribe-button",
+                                            "sourcePath":  "apps/www/registry/magicui/animated-subscribe-button.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/animated-theme-toggler",
+                                            "sourcePath":  "apps/www/registry/magicui/animated-theme-toggler.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/aurora-text",
+                                            "sourcePath":  "apps/www/registry/magicui/aurora-text.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/avatar-circles",
+                                            "sourcePath":  "apps/www/registry/magicui/avatar-circles.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/backlight",
+                                            "sourcePath":  "apps/www/registry/magicui/backlight.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/bento-grid",
+                                            "sourcePath":  "apps/www/registry/magicui/bento-grid.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/blur-fade",
+                                            "sourcePath":  "apps/www/registry/magicui/blur-fade.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/border-beam",
+                                            "sourcePath":  "apps/www/registry/magicui/border-beam.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/client-tweet-card",
+                                            "sourcePath":  "apps/www/registry/magicui/client-tweet-card.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/code-comparison",
+                                            "sourcePath":  "apps/www/registry/magicui/code-comparison.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/comic-text",
+                                            "sourcePath":  "apps/www/registry/magicui/comic-text.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/confetti",
+                                            "sourcePath":  "apps/www/registry/magicui/confetti.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/cool-mode",
+                                            "sourcePath":  "apps/www/registry/magicui/cool-mode.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/dia-text-reveal",
+                                            "sourcePath":  "apps/www/registry/magicui/dia-text-reveal.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/dither-field",
+                                            "sourcePath":  "apps/www/registry/magicui/dither-field.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/dock",
+                                            "sourcePath":  "apps/www/registry/magicui/dock.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/dot-pattern",
+                                            "sourcePath":  "apps/www/registry/magicui/dot-pattern.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/dotted-map",
+                                            "sourcePath":  "apps/www/registry/magicui/dotted-map.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/file-tree",
+                                            "sourcePath":  "apps/www/registry/magicui/file-tree.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/flickering-grid",
+                                            "sourcePath":  "apps/www/registry/magicui/flickering-grid.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/floating-3d-particles",
+                                            "sourcePath":  "apps/www/registry/magicui/floating-3d-particles.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/glare-hover",
+                                            "sourcePath":  "apps/www/registry/magicui/glare-hover.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/globe",
+                                            "sourcePath":  "apps/www/registry/magicui/globe.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/glyph-matrix",
+                                            "sourcePath":  "apps/www/registry/magicui/glyph-matrix.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/grid-pattern",
+                                            "sourcePath":  "apps/www/registry/magicui/grid-pattern.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/hero-video-dialog",
+                                            "sourcePath":  "apps/www/registry/magicui/hero-video-dialog.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/hexagon-pattern",
+                                            "sourcePath":  "apps/www/registry/magicui/hexagon-pattern.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/highlighter",
+                                            "sourcePath":  "apps/www/registry/magicui/highlighter.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/hyper-text",
+                                            "sourcePath":  "apps/www/registry/magicui/hyper-text.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/icon-cloud",
+                                            "sourcePath":  "apps/www/registry/magicui/icon-cloud.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/interactive-grid-pattern",
+                                            "sourcePath":  "apps/www/registry/magicui/interactive-grid-pattern.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/interactive-hover-button",
+                                            "sourcePath":  "apps/www/registry/magicui/interactive-hover-button.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/iphone",
+                                            "sourcePath":  "apps/www/registry/magicui/iphone.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/kinetic-text",
+                                            "sourcePath":  "apps/www/registry/magicui/kinetic-text.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/lens",
+                                            "sourcePath":  "apps/www/registry/magicui/lens.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/light-rays",
+                                            "sourcePath":  "apps/www/registry/magicui/light-rays.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/line-shadow-text",
+                                            "sourcePath":  "apps/www/registry/magicui/line-shadow-text.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/magic-card",
+                                            "sourcePath":  "apps/www/registry/magicui/magic-card.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/marquee",
+                                            "sourcePath":  "apps/www/registry/magicui/marquee.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/meteors",
+                                            "sourcePath":  "apps/www/registry/magicui/meteors.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/morphing-text",
+                                            "sourcePath":  "apps/www/registry/magicui/morphing-text.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/neon-gradient-card",
+                                            "sourcePath":  "apps/www/registry/magicui/neon-gradient-card.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/noise-texture",
+                                            "sourcePath":  "apps/www/registry/magicui/noise-texture.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/number-ticker",
+                                            "sourcePath":  "apps/www/registry/magicui/number-ticker.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/orbiting-circles",
+                                            "sourcePath":  "apps/www/registry/magicui/orbiting-circles.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/particles",
+                                            "sourcePath":  "apps/www/registry/magicui/particles.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/pixel-image",
+                                            "sourcePath":  "apps/www/registry/magicui/pixel-image.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/pointer",
+                                            "sourcePath":  "apps/www/registry/magicui/pointer.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/progressive-blur",
+                                            "sourcePath":  "apps/www/registry/magicui/progressive-blur.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/pulsating-button",
+                                            "sourcePath":  "apps/www/registry/magicui/pulsating-button.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/rainbow-button",
+                                            "sourcePath":  "apps/www/registry/magicui/rainbow-button.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/retro-grid",
+                                            "sourcePath":  "apps/www/registry/magicui/retro-grid.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/ripple-button",
+                                            "sourcePath":  "apps/www/registry/magicui/ripple-button.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/ripple",
+                                            "sourcePath":  "apps/www/registry/magicui/ripple.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/safari",
+                                            "sourcePath":  "apps/www/registry/magicui/safari.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/scroll-based-velocity",
+                                            "sourcePath":  "apps/www/registry/magicui/scroll-based-velocity.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/scroll-progress",
+                                            "sourcePath":  "apps/www/registry/magicui/scroll-progress.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/shimmer-button",
+                                            "sourcePath":  "apps/www/registry/magicui/shimmer-button.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/shine-border",
+                                            "sourcePath":  "apps/www/registry/magicui/shine-border.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/shiny-button",
+                                            "sourcePath":  "apps/www/registry/magicui/shiny-button.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/smooth-cursor",
+                                            "sourcePath":  "apps/www/registry/magicui/smooth-cursor.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/sparkles-text",
+                                            "sourcePath":  "apps/www/registry/magicui/sparkles-text.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/spinning-text",
+                                            "sourcePath":  "apps/www/registry/magicui/spinning-text.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/striped-pattern",
+                                            "sourcePath":  "apps/www/registry/magicui/striped-pattern.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/terminal",
+                                            "sourcePath":  "apps/www/registry/magicui/terminal.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/text-3d-flip",
+                                            "sourcePath":  "apps/www/registry/magicui/text-3d-flip.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/text-animate",
+                                            "sourcePath":  "apps/www/registry/magicui/text-animate.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/text-reveal",
+                                            "sourcePath":  "apps/www/registry/magicui/text-reveal.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/tweet-card",
+                                            "sourcePath":  "apps/www/registry/magicui/tweet-card.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/typing-animation",
+                                            "sourcePath":  "apps/www/registry/magicui/typing-animation.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/video-text",
+                                            "sourcePath":  "apps/www/registry/magicui/video-text.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/warp-background",
+                                            "sourcePath":  "apps/www/registry/magicui/warp-background.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        },
+                                        {
+                                            "id":  "magicui/word-rotate",
+                                            "sourcePath":  "apps/www/registry/magicui/word-rotate.tsx",
+                                            "status":  "pending",
+                                            "reason":  "Not integrated or runtime-verified yet"
+                                        }
+                                    ]
+                    },
+                    {
+                        "id":  "react-bits",
+                        "repo":  "https://github.com/DavidHDev/react-bits",
+                        "commit":  "4dc7b5b7772e1217c8fb8d2a7aa074302180e5b4",
+                        "license":  "MIT + Commons Clause",
+                        "inventoryBasis":  "ts-default TSX candidates, not deduplicated public component count",
+                        "entries":  [
+                                        {
+                                            "sourcePath":  "src/ts-default/Animations/AnimatedContent/AnimatedContent.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Animations/BlobCursor/BlobCursor.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Animations/ClickSpark/ClickSpark.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Animations/Crosshair/Crosshair.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Animations/CrystalizedBall/CrystalizedBall.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Animations/Cubes/Cubes.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Animations/CursorGrid/CursorGrid.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Animations/DitherVeil/DitherVeil.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Animations/ElasticMesh/ElasticMesh.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Animations/ElectricBorder/ElectricBorder.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Animations/ElectricLogo/ElectricLogo.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Animations/FadeContent/FadeContent.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Animations/GhostCursor/GhostCursor.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Animations/GlareHover/GlareHover.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Animations/GlowCursor/GlowCursor.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Animations/GradualBlur/GradualBlur.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Animations/HalftoneReveal/HalftoneReveal.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Animations/ImageTrail/ImageTrail.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Animations/LaserFlow/LaserFlow.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Animations/LogoLoop/LogoLoop.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Animations/Magnet/Magnet.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Animations/MetaBalls/MetaBalls.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Animations/MetallicPaint/MetallicPaint.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Animations/Noise/Noise.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Animations/OrbitImages/OrbitImages.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Animations/PixelSwap/PixelSwap.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Animations/PixelTrail/PixelTrail.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Animations/PixelTransition/PixelTransition.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Animations/Ribbons/Ribbons.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Animations/RippleDistortion/RippleDistortion.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Animations/ScrollExpand/ScrollExpand.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Animations/ShapeBlur/ShapeBlur.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Animations/SplashCursor/SplashCursor.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Animations/StarBorder/StarBorder.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Animations/StickerPeel/StickerPeel.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Animations/Strands/Strands.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Animations/SwarmCursor/SwarmCursor.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Animations/TargetCursor/TargetCursor.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/AcidSquares/AcidSquares.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/AeroShards/AeroShards.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/Antigravity/Antigravity.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/Aurora/Aurora.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/Balatro/Balatro.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/Ballpit/Ballpit.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/Beams/Beams.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/CRTWarp/CRTWarp.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/ColorBends/ColorBends.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/DarkVeil/DarkVeil.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/Dither/Dither.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/DotField/DotField.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/DotGrid/DotGrid.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/EvilEye/EvilEye.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/FaultyTerminal/FaultyTerminal.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/Ferrofluid/Ferrofluid.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/FloatingLines/FloatingLines.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/FluxLines/FluxLines.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/Galaxy/Galaxy.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/GhostFibers/GhostFibers.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/GradientASCII/GradientASCII.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/GradientBlinds/GradientBlinds.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/GradientWaves/GradientWaves.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/Grainient/Grainient.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/GridDistortion/GridDistortion.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/GridMotion/GridMotion.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/GridScan/GridScan.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/Hyperspeed/Hyperspeed.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/Iridescence/Iridescence.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/LetterGlitch/LetterGlitch.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/LightPillar/LightPillar.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/LightRays/LightRays.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/LightTunnel/LightTunnel.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/Lightfall/Lightfall.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/Lightning/Lightning.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/LineWaves/LineWaves.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/LiquidChrome/LiquidChrome.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/LiquidEther/LiquidEther.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/MagicRings/MagicRings.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/MagnetLines/MagnetLines.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/MicroSlats/MicroSlats.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/MoltenMetal/MoltenMetal.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/Orb/Orb.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/Particles/Particles.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/PatternWaves/PatternWaves.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/PixelBlast/PixelBlast.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/PixelSnow/PixelSnow.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/Plasma/Plasma.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/PlasmaWave/PlasmaWave.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/Prism/Prism.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/PrismaticBurst/PrismaticBurst.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/Radar/Radar.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/RippleGrid/RippleGrid.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/Scanner/Scanner.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/ShapeGrid/ShapeGrid.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/ShapeWaves/ShapeWaves.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/SideRays/SideRays.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/Silk/Silk.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/SlicedWaves/SlicedWaves.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/SoftAurora/SoftAurora.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/Threads/Threads.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/Topography/Topography.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/Waves/Waves.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Backgrounds/WebThreads/WebThreads.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Components/AccordionGallery/AccordionGallery.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Components/AnimatedList/AnimatedList.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Components/BorderGlow/BorderGlow.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Components/BounceCards/BounceCards.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Components/BubbleMenu/BubbleMenu.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Components/CardNav/CardNav.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Components/CardSwap/CardSwap.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Components/Carousel/Carousel.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Components/ChromaGrid/ChromaGrid.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Components/CircularCarousel/CircularCarousel.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Components/CircularGallery/CircularGallery.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Components/Counter/Counter.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Components/CurvedInput/CurvedInput.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Components/DecayCard/DecayCard.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Components/DepthCarousel/DepthCarousel.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Components/Dock/Dock.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Components/DomeGallery/DomeGallery.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Components/DriftWall/DriftWall.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Components/ElasticSlider/ElasticSlider.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Components/FlexCarousel/FlexCarousel.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Components/FlowingMenu/FlowingMenu.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Components/FluidGlass/FluidGlass.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Components/FlyingPosters/FlyingPosters.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Components/Folder/Folder.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Components/GlassIcons/GlassIcons.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Components/GlassSurface/GlassSurface.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Components/GooeyNav/GooeyNav.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Components/HoloCard/HoloCard.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Components/InfiniteMenu/InfiniteMenu.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Components/InfiniteSpiral/InfiniteSpiral.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Components/Lanyard/Lanyard.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Components/LineSidebar/LineSidebar.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Components/MagicBento/MagicBento.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Components/Masonry/Masonry.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Components/ModelViewer/ModelViewer.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Components/MorphSlider/MorphSlider.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Components/OptionWheel/OptionWheel.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Components/PillNav/PillNav.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Components/PixelCard/PixelCard.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Components/ProfileCard/ProfileCard.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Components/ReflectiveCard/ReflectiveCard.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Components/ScrollStack/ScrollStack.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Components/SpecularButton/SpecularButton.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Components/SpotlightCard/SpotlightCard.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Components/Stack/Stack.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Components/StaggeredMenu/StaggeredMenu.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Components/Stepper/Stepper.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Components/TiltedCard/TiltedCard.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Micro/BellToggle/BellToggle.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Micro/BranchedMenu/BranchedMenu.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Micro/CallChip/CallChip.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Micro/CodeSlots/CodeSlots.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Micro/CometDial/CometDial.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Micro/DodgeField/DodgeField.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Micro/FlipCard/FlipCard.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Micro/FlyingButton/FlyingButton.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Micro/FolderFloat/FolderFloat.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Micro/FuseButton/FuseButton.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Micro/GlideSelect/GlideSelect.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Micro/HoldButton/HoldButton.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Micro/JellyRadio/JellyRadio.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Micro/LatticeLoader/LatticeLoader.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Micro/PaperCrumple/PaperCrumple.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Micro/PeekRating/PeekRating.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Micro/PromptBar/PromptBar.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Micro/PulseHeart/PulseHeart.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Micro/RefineFrame/RefineFrame.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Micro/RubberSegment/RubberSegment.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Micro/ScrubField/ScrubField.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Micro/Shredder/Shredder.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Micro/SlideCommit/SlideCommit.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Micro/SlingButton/SlingButton.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Micro/SloshGauge/SloshGauge.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Micro/SpringCheck/SpringCheck.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Micro/SquishSwitch/SquishSwitch.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Micro/StatusMark/StatusMark.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Micro/SwipeRow/SwipeRow.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Micro/SwipeToast/SwipeToast.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Micro/TearTicket/TearTicket.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Micro/ThoughtLine/ThoughtLine.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Micro/VoicePill/VoicePill.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Micro/WakeSlider/WakeSlider.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/Micro/WarmTooltip/WarmTooltip.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/TextAnimations/ASCIIText/ASCIIText.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/TextAnimations/BlurText/BlurText.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/TextAnimations/CircularText/CircularText.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/TextAnimations/CountUp/CountUp.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/TextAnimations/CurvedLoop/CurvedLoop.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/TextAnimations/DecryptedText/DecryptedText.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/TextAnimations/DepthText/DepthText.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/TextAnimations/EchoText/EchoText.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/TextAnimations/FallingText/FallingText.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/TextAnimations/FoldText/FoldText.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/TextAnimations/FuzzyText/FuzzyText.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/TextAnimations/GlitchText/GlitchText.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/TextAnimations/GradientText/GradientText.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/TextAnimations/MaskedHeading/MaskedHeading.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/TextAnimations/ParticleText/ParticleText.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/TextAnimations/RotatingText/RotatingText.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/TextAnimations/ScrambledText/ScrambledText.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/TextAnimations/ScrollFloat/ScrollFloat.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/TextAnimations/ScrollReveal/ScrollReveal.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/TextAnimations/ScrollVelocity/ScrollVelocity.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/TextAnimations/ShinyText/ShinyText.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/TextAnimations/Shuffle/Shuffle.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/TextAnimations/SplitFlapText/SplitFlapText.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/TextAnimations/SplitText/SplitText.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/TextAnimations/StrokeText/StrokeText.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/TextAnimations/TechText/TechText.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/TextAnimations/TextCursor/TextCursor.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/TextAnimations/TextLoop/TextLoop.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/TextAnimations/TextPressure/TextPressure.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/TextAnimations/TextType/TextType.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/TextAnimations/TrueFocus/TrueFocus.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/TextAnimations/VariableProximity/VariableProximity.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        },
+                                        {
+                                            "sourcePath":  "src/ts-default/TextAnimations/WarpText/WarpText.tsx",
+                                            "status":  "license-review",
+                                            "reason":  "MIT + Commons Clause: component redistribution restriction; do not vendor before resolution"
+                                        }
+                                    ]
+                    }
+                ],
+    "existingComponents":  36
+}

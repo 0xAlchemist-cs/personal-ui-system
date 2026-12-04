@@ -1,0 +1,6 @@
+{
+  "recoveredWithoutUnmount": true,
+  "sameCanvas": true,
+  "actualParticlesAfterRetry": true,
+  "busyClearedAfterRejection": true
+}

@@ -3,7 +3,7 @@
 > vitest run
 
 
- RUN  v5.0.5 C:/Users/Lenovo/.codex/visualizations/2026/10/22/01a16433-a0fc-7a63-8b66-f7d302ad1593/p02-t5/showcase/app
+ RUN  v5.0.5 <workspace>/showcase/app
 
 
  Test Files  3 passed (3)

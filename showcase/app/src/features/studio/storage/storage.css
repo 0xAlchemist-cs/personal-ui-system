@@ -1,0 +1,28 @@
+.sl-library { max-width:1100px; margin:auto; padding:32px; color:var(--pui-color-text); }
+.sl-library header { margin-bottom:32px; }
+.sl-eyebrow { color:var(--pui-color-accent); font-size:12px; letter-spacing:.1em; font-weight:600; }
+.sl-library h1 { font-size:36px; margin:12px 0; letter-spacing:-.03em; }
+.sl-library h2 { font-size:20px; margin:0 0 16px; }
+.sl-library h3 { font-size:16px; margin:0 0 4px; overflow-wrap:anywhere; }
+.sl-library section { padding-block:24px; border-top:1px solid var(--pui-color-border); }
+.sl-library p { max-width:65em; line-height:1.7; }
+.sl-create { display:grid; gap:8px; max-width:420px; margin-bottom:24px; }
+.sl-start { display:grid; gap:20px; }
+.sl-file { display:grid; gap:8px; justify-items:start; }
+.sl-file input { max-width:100%; }
+.sl-file input::file-selector-button { margin-inline-end:8px; padding:6px 10px; border:1px solid var(--pui-color-border); border-radius:6px; background:var(--pui-color-surface); color:inherit; font:inherit; cursor:pointer; }
+.sl-file input:disabled::file-selector-button { cursor:default; }
+.sl-inline,.sl-session-bar { display:flex; flex-wrap:wrap; align-items:center; gap:8px; }
+.sl-example { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:16px; padding:16px 20px; background:var(--pui-color-surface); border:1px solid var(--pui-color-border); border-radius:12px; }
+.sl-example h2 { margin:0 0 4px; }
+.sl-example p { margin:0; color:var(--pui-color-muted); }
+.sl-projects,.sl-favorites { list-style:none; margin:0; padding:0; }
+.sl-projects li,.sl-favorites li { display:flex; flex-wrap:wrap; justify-content:space-between; gap:16px; padding:20px 0; border-bottom:1px solid var(--pui-color-border); }
+.sl-projects li>div:first-child { flex:1 1 200px; }
+.sl-error { color:var(--pui-color-error,#b42318); padding:12px 0; }
+.sl-summary { display:grid; grid-template-columns:auto 1fr; gap:12px 24px; }
+.sl-summary dd { margin:0; }
+.sl-session { padding:24px; }
+.sl-session-bar { padding-bottom:16px; margin-bottom:24px; border-bottom:1px solid var(--pui-color-border); }
+.sl-session-bar strong { margin-right:auto; }
+@media(max-width:540px) { .sl-library,.sl-session { padding:16px; } .sa-shell .sl-library .sl-projects [data-slot=button] { min-height:44px; } }

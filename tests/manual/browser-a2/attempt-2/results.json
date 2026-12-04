@@ -1,12 +1,12 @@
 {
   "config": {
     "argv": [
-      "D:\\Node.js\\node.exe",
-      "C:\\Users\\Lenovo\\.codex\\visualizations\\2026\\10\\22\\01a16433-a0fc-7a63-8b66-f7d302ad1593\\p02-t5\\showcase\\app\\node_modules\\@playwright\\test\\cli.js",
+      "<node-install>/node.exe",
+      "<workspace>/showcase\\app\\node_modules\\@playwright\\test\\cli.js",
       "test"
     ],
-    "configFile": "C:\\Users\\Lenovo\\.codex\\visualizations\\2026\\10\\22\\01a16433-a0fc-7a63-8b66-f7d302ad1593\\p02-t5\\showcase\\app\\playwright.config.ts",
-    "rootDir": "C:/Users/Lenovo/.codex/visualizations/2026/10/22/01a16433-a0fc-7a63-8b66-f7d302ad1593/p02-t5/showcase/app/e2e",
+    "configFile": "<workspace>/showcase\\app\\playwright.config.ts",
+    "rootDir": "<workspace>/showcase/app/e2e",
     "failOnFlakyTests": false,
     "forbidOnly": false,
     "fullyParallel": false,
@@ -26,7 +26,7 @@
     "preserveOutput": "always",
     "projects": [
       {
-        "outputDir": "C:/Users/Lenovo/.codex/visualizations/2026/10/22/01a16433-a0fc-7a63-8b66-f7d302ad1593/p02-t5/showcase/app/test-results/artifacts",
+        "outputDir": "<workspace>/showcase/app/test-results/artifacts",
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
@@ -38,7 +38,7 @@
         },
         "id": "desktop",
         "name": "desktop",
-        "testDir": "C:/Users/Lenovo/.codex/visualizations/2026/10/22/01a16433-a0fc-7a63-8b66-f7d302ad1593/p02-t5/showcase/app/e2e",
+        "testDir": "<workspace>/showcase/app/e2e",
         "testIgnore": [
           "**/navigation.spec.ts"
         ],
@@ -48,7 +48,7 @@
         "timeout": 30000
       },
       {
-        "outputDir": "C:/Users/Lenovo/.codex/visualizations/2026/10/22/01a16433-a0fc-7a63-8b66-f7d302ad1593/p02-t5/showcase/app/test-results/artifacts",
+        "outputDir": "<workspace>/showcase/app/test-results/artifacts",
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
@@ -60,7 +60,7 @@
         },
         "id": "tablet",
         "name": "tablet",
-        "testDir": "C:/Users/Lenovo/.codex/visualizations/2026/10/22/01a16433-a0fc-7a63-8b66-f7d302ad1593/p02-t5/showcase/app/e2e",
+        "testDir": "<workspace>/showcase/app/e2e",
         "testIgnore": [],
         "testMatch": [
           "**/*.@(spec|test).?(c|m)[jt]s?(x)"
@@ -68,7 +68,7 @@
         "timeout": 30000
       },
       {
-        "outputDir": "C:/Users/Lenovo/.codex/visualizations/2026/10/22/01a16433-a0fc-7a63-8b66-f7d302ad1593/p02-t5/showcase/app/test-results/artifacts",
+        "outputDir": "<workspace>/showcase/app/test-results/artifacts",
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
@@ -80,7 +80,7 @@
         },
         "id": "mobile",
         "name": "mobile",
-        "testDir": "C:/Users/Lenovo/.codex/visualizations/2026/10/22/01a16433-a0fc-7a63-8b66-f7d302ad1593/p02-t5/showcase/app/e2e",
+        "testDir": "<workspace>/showcase/app/e2e",
         "testIgnore": [],
         "testMatch": [
           "**/*.@(spec|test).?(c|m)[jt]s?(x)"
@@ -500,9 +500,9 @@
                   "duration": 13262,
                   "error": {
                     "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeInViewport\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('button', { name: '编辑演示成员30', exact: true })\nExpected: in viewport\nReceived: viewport ratio 0.13333334028720856\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeInViewport\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('button', { name: '编辑演示成员30', exact: true })\u001b[22m\n\u001b[2m    23 × locator resolved to <button type=\"button\" aria-label=\"编辑演示成员30\" class=\"ant-btn css-eofgey css-var-_r_0_ ant-btn-link ant-btn-color-link ant-btn-variant-link\">…</button>\u001b[22m\n\u001b[2m       - unexpected value \"viewport ratio 0.13333334028720856\"\u001b[22m\n",
-                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeInViewport\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('button', { name: '编辑演示成员30', exact: true })\nExpected: in viewport\nReceived: viewport ratio 0.13333334028720856\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeInViewport\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('button', { name: '编辑演示成员30', exact: true })\u001b[22m\n\u001b[2m    23 × locator resolved to <button type=\"button\" aria-label=\"编辑演示成员30\" class=\"ant-btn css-eofgey css-var-_r_0_ ant-btn-link ant-btn-color-link ant-btn-variant-link\">…</button>\u001b[22m\n\u001b[2m       - unexpected value \"viewport ratio 0.13333334028720856\"\u001b[22m\n\n    at C:\\Users\\Lenovo\\.codex\\visualizations\\2026\\10\\22\\01a16433-a0fc-7a63-8b66-f7d302ad1593\\p02-t5\\showcase\\app\\e2e\\navigation.spec.ts:33:22",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeInViewport\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('button', { name: '编辑演示成员30', exact: true })\nExpected: in viewport\nReceived: viewport ratio 0.13333334028720856\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeInViewport\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('button', { name: '编辑演示成员30', exact: true })\u001b[22m\n\u001b[2m    23 × locator resolved to <button type=\"button\" aria-label=\"编辑演示成员30\" class=\"ant-btn css-eofgey css-var-_r_0_ ant-btn-link ant-btn-color-link ant-btn-variant-link\">…</button>\u001b[22m\n\u001b[2m       - unexpected value \"viewport ratio 0.13333334028720856\"\u001b[22m\n\n    at <workspace>/showcase\\app\\e2e\\navigation.spec.ts:33:22",
                     "location": {
-                      "file": "C:\\Users\\Lenovo\\.codex\\visualizations\\2026\\10\\22\\01a16433-a0fc-7a63-8b66-f7d302ad1593\\p02-t5\\showcase\\app\\e2e\\navigation.spec.ts",
+                      "file": "<workspace>/showcase\\app\\e2e\\navigation.spec.ts",
                       "column": 22,
                       "line": 33
                     },
@@ -511,11 +511,11 @@
                   "errors": [
                     {
                       "location": {
-                        "file": "C:\\Users\\Lenovo\\.codex\\visualizations\\2026\\10\\22\\01a16433-a0fc-7a63-8b66-f7d302ad1593\\p02-t5\\showcase\\app\\e2e\\navigation.spec.ts",
+                        "file": "<workspace>/showcase\\app\\e2e\\navigation.spec.ts",
                         "column": 22,
                         "line": 33
                       },
-                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeInViewport\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('button', { name: '编辑演示成员30', exact: true })\nExpected: in viewport\nReceived: viewport ratio 0.13333334028720856\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeInViewport\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('button', { name: '编辑演示成员30', exact: true })\u001b[22m\n\u001b[2m    23 × locator resolved to <button type=\"button\" aria-label=\"编辑演示成员30\" class=\"ant-btn css-eofgey css-var-_r_0_ ant-btn-link ant-btn-color-link ant-btn-variant-link\">…</button>\u001b[22m\n\u001b[2m       - unexpected value \"viewport ratio 0.13333334028720856\"\u001b[22m\n\n\n  31 |   await edit.focus();\n  32 |   await expect(edit).toBeFocused();\n> 33 |   await expect(edit).toBeInViewport({ ratio: 1 });\n     |                      ^\n  34 |   await expectHorizontallyContained(edit);\n  35 |   await page.keyboard.press('Enter');\n  36 |   const modal = page.getByRole('dialog', { name: '编辑成员', exact: true });\n    at C:\\Users\\Lenovo\\.codex\\visualizations\\2026\\10\\22\\01a16433-a0fc-7a63-8b66-f7d302ad1593\\p02-t5\\showcase\\app\\e2e\\navigation.spec.ts:33:22"
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeInViewport\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('button', { name: '编辑演示成员30', exact: true })\nExpected: in viewport\nReceived: viewport ratio 0.13333334028720856\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeInViewport\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('button', { name: '编辑演示成员30', exact: true })\u001b[22m\n\u001b[2m    23 × locator resolved to <button type=\"button\" aria-label=\"编辑演示成员30\" class=\"ant-btn css-eofgey css-var-_r_0_ ant-btn-link ant-btn-color-link ant-btn-variant-link\">…</button>\u001b[22m\n\u001b[2m       - unexpected value \"viewport ratio 0.13333334028720856\"\u001b[22m\n\n\n  31 |   await edit.focus();\n  32 |   await expect(edit).toBeFocused();\n> 33 |   await expect(edit).toBeInViewport({ ratio: 1 });\n     |                      ^\n  34 |   await expectHorizontallyContained(edit);\n  35 |   await page.keyboard.press('Enter');\n  36 |   const modal = page.getByRole('dialog', { name: '编辑成员', exact: true });\n    at <workspace>/showcase\\app\\e2e\\navigation.spec.ts:33:22"
                     }
                   ],
                   "stdout": [],
@@ -527,21 +527,21 @@
                     {
                       "name": "screenshot",
                       "contentType": "image/png",
-                      "path": "C:\\Users\\Lenovo\\.codex\\visualizations\\2026\\10\\22\\01a16433-a0fc-7a63-8b66-f7d302ad1593\\p02-t5\\showcase\\app\\test-results\\artifacts\\navigation-narrow-navigati-bcc94-ts-local-keyboard-scrolling-tablet\\test-failed-1.png"
+                      "path": "<workspace>/showcase\\app\\test-results\\artifacts\\navigation-narrow-navigati-bcc94-ts-local-keyboard-scrolling-tablet\\test-failed-1.png"
                     },
                     {
                       "name": "error-context",
                       "contentType": "text/markdown",
-                      "path": "C:\\Users\\Lenovo\\.codex\\visualizations\\2026\\10\\22\\01a16433-a0fc-7a63-8b66-f7d302ad1593\\p02-t5\\showcase\\app\\test-results\\artifacts\\navigation-narrow-navigati-bcc94-ts-local-keyboard-scrolling-tablet\\error-context.md"
+                      "path": "<workspace>/showcase\\app\\test-results\\artifacts\\navigation-narrow-navigati-bcc94-ts-local-keyboard-scrolling-tablet\\error-context.md"
                     },
                     {
                       "name": "trace",
                       "contentType": "application/zip",
-                      "path": "C:\\Users\\Lenovo\\.codex\\visualizations\\2026\\10\\22\\01a16433-a0fc-7a63-8b66-f7d302ad1593\\p02-t5\\showcase\\app\\test-results\\artifacts\\navigation-narrow-navigati-bcc94-ts-local-keyboard-scrolling-tablet\\trace.zip"
+                      "path": "<workspace>/showcase\\app\\test-results\\artifacts\\navigation-narrow-navigati-bcc94-ts-local-keyboard-scrolling-tablet\\trace.zip"
                     }
                   ],
                   "errorLocation": {
-                    "file": "C:\\Users\\Lenovo\\.codex\\visualizations\\2026\\10\\22\\01a16433-a0fc-7a63-8b66-f7d302ad1593\\p02-t5\\showcase\\app\\e2e\\navigation.spec.ts",
+                    "file": "<workspace>/showcase\\app\\e2e\\navigation.spec.ts",
                     "column": 22,
                     "line": 33
                   }

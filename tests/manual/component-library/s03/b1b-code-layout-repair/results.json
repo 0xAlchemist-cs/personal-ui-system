@@ -1,0 +1,76 @@
+[
+  {
+    "id": "magicui/code-comparison",
+    "check": "code-highlight",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {
+          "realShiki": true,
+          "themes": [
+            "github-light",
+            "github-dark"
+          ],
+          "wasmAndLanguagesLocal": true,
+          "hoverFocus": {
+            "before": "blur(1.52px)",
+            "after": "none"
+          }
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0,
+          "particleContainer": false
+        },
+        "screenshot": "code-comparison-no-preference.png",
+        "capturedAt": "2026-11-06T11:03:51.579Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {
+          "realShiki": true,
+          "themes": [
+            "github-light",
+            "github-dark"
+          ],
+          "wasmAndLanguagesLocal": true,
+          "hoverFocus": {
+            "before": "blur(1.52px)",
+            "after": "none"
+          }
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0,
+          "particleContainer": false
+        },
+        "screenshot": "code-comparison-reduce.png",
+        "capturedAt": "2026-11-06T11:03:52.735Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      }
+    ]
+  }
+]

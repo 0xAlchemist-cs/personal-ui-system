@@ -1,0 +1,237 @@
+{
+  "kind": "personal-ui-studio",
+  "schemaVersion": "1.0",
+  "id": "studio-sample-editorial",
+  "title": "内容首页",
+  "purpose": "团队设计刊物的内容入口：查看刊物介绍、按标题展开阅读摘要，并认识编辑团队。",
+  "targetStack": {
+    "framework": "React + Vite",
+    "language": "TypeScript",
+    "ui": "Ant Design"
+  },
+  "presetId": "developer-editorial",
+  "cart": [
+    {
+      "id": "editorial-hero-source",
+      "componentId": "magicui/grid-pattern",
+      "variantId": "default",
+      "props": {
+        "title": "界面实践手记",
+        "description": "一份关于组件、交互与可访问性的团队刊物。每篇围绕一个具体的设计判断。",
+        "spacing": 32
+      }
+    },
+    {
+      "id": "editorial-articles-source",
+      "componentId": "ArticleList",
+      "variantId": "default",
+      "props": {
+        "title": "第 01 期 · 最新文章",
+        "article1Title": "表格里，先让异常露出来",
+        "article1Summary": "先显示待处理和失败状态，再提供排序与筛选，让用户知道从哪一行开始。",
+        "article2Title": "让空状态告诉人下一步",
+        "article2Summary": "空白页先解释为什么是空的，再给一个能改变现状的动作。",
+        "article3Title": "键盘焦点也是界面的一部分",
+        "article3Summary": "弹层关闭后，把焦点交还给触发按钮；键盘用户才能接着原来的路径走。"
+      }
+    },
+    {
+      "id": "editorial-author-source",
+      "componentId": "AuthorProfile",
+      "variantId": "default",
+      "props": {
+        "title": "编辑部",
+        "description": "我们记录真实项目里做过的选择、踩过的坑和重做后的结果。"
+      }
+    }
+  ],
+  "pagePlan": {
+    "pages": [
+      {
+        "id": "content-home",
+        "title": "内容首页",
+        "kind": "listing"
+      }
+    ],
+    "assignments": {
+      "content-home": [
+        "editorial-hero-source",
+        "editorial-articles-source",
+        "editorial-author-source"
+      ]
+    }
+  },
+  "planConfirmed": true,
+  "candidates": [],
+  "generationHistory": [],
+  "workingDoc": {
+    "id": "editorial-doc",
+    "revision": 0,
+    "presetId": "developer-editorial",
+    "sourceCart": [
+      {
+        "id": "editorial-hero-source",
+        "componentId": "magicui/grid-pattern",
+        "variantId": "default",
+        "props": {
+          "title": "界面实践手记",
+          "description": "一份关于组件、交互与可访问性的团队刊物。每篇围绕一个具体的设计判断。",
+          "spacing": 32
+        }
+      },
+      {
+        "id": "editorial-articles-source",
+        "componentId": "ArticleList",
+        "variantId": "default",
+        "props": {
+          "title": "第 01 期 · 最新文章",
+          "article1Title": "表格里，先让异常露出来",
+          "article1Summary": "先显示待处理和失败状态，再提供排序与筛选，让用户知道从哪一行开始。",
+          "article2Title": "让空状态告诉人下一步",
+          "article2Summary": "空白页先解释为什么是空的，再给一个能改变现状的动作。",
+          "article3Title": "键盘焦点也是界面的一部分",
+          "article3Summary": "弹层关闭后，把焦点交还给触发按钮；键盘用户才能接着原来的路径走。"
+        }
+      },
+      {
+        "id": "editorial-author-source",
+        "componentId": "AuthorProfile",
+        "variantId": "default",
+        "props": {
+          "title": "编辑部",
+          "description": "我们记录真实项目里做过的选择、踩过的坑和重做后的结果。"
+        }
+      }
+    ],
+    "pages": [
+      {
+        "id": "content-home",
+        "title": "内容首页",
+        "kind": "listing",
+        "rootNodeId": "editorial-page"
+      }
+    ],
+    "nodes": {
+      "editorial-hero": {
+        "id": "editorial-hero",
+        "componentId": "magicui/grid-pattern",
+        "sourceCartId": "editorial-hero-source",
+        "props": {
+          "title": "界面实践手记",
+          "description": "一份关于组件、交互与可访问性的团队刊物。每篇围绕一个具体的设计判断。",
+          "spacing": 32
+        },
+        "children": [],
+        "style": {
+          "widthMode": "fill",
+          "background": {
+            "kind": "hex",
+            "value": "#111c30"
+          },
+          "radius": 10
+        },
+        "overrides": {}
+      },
+      "editorial-articles": {
+        "id": "editorial-articles",
+        "componentId": "ArticleList",
+        "sourceCartId": "editorial-articles-source",
+        "props": {
+          "title": "第 01 期 · 最新文章",
+          "article1Title": "表格里，先让异常露出来",
+          "article1Summary": "先显示待处理和失败状态，再提供排序与筛选，让用户知道从哪一行开始。",
+          "article2Title": "让空状态告诉人下一步",
+          "article2Summary": "空白页先解释为什么是空的，再给一个能改变现状的动作。",
+          "article3Title": "键盘焦点也是界面的一部分",
+          "article3Summary": "弹层关闭后，把焦点交还给触发按钮；键盘用户才能接着原来的路径走。"
+        },
+        "children": [],
+        "style": {
+          "widthMode": "fill",
+          "background": {
+            "kind": "hex",
+            "value": "#111c30"
+          },
+          "radius": 10,
+          "padding": 26
+        },
+        "overrides": {
+          "mobile": {
+            "padding": 15
+          }
+        }
+      },
+      "editorial-author": {
+        "id": "editorial-author",
+        "componentId": "AuthorProfile",
+        "sourceCartId": "editorial-author-source",
+        "props": {
+          "title": "编辑部",
+          "description": "我们记录真实项目里做过的选择、踩过的坑和重做后的结果。"
+        },
+        "children": [],
+        "style": {
+          "widthMode": "fill",
+          "background": {
+            "kind": "hex",
+            "value": "#111c30"
+          },
+          "radius": 10,
+          "padding": 26
+        },
+        "overrides": {
+          "mobile": {
+            "padding": 15
+          }
+        }
+      },
+      "editorial-content": {
+        "id": "editorial-content",
+        "componentId": "layout.column",
+        "sourceCartId": null,
+        "props": {},
+        "children": [
+          "editorial-hero",
+          "editorial-articles",
+          "editorial-author"
+        ],
+        "style": {
+          "widthMode": "fixed",
+          "width": 1008,
+          "gap": 18
+        },
+        "overrides": {
+          "mobile": {
+            "gap": 12
+          }
+        }
+      },
+      "editorial-page": {
+        "id": "editorial-page",
+        "componentId": "layout.column",
+        "sourceCartId": null,
+        "props": {},
+        "children": [
+          "editorial-content"
+        ],
+        "style": {
+          "widthMode": "fill",
+          "padding": 44,
+          "background": {
+            "kind": "hex",
+            "value": "#0b1220"
+          }
+        },
+        "overrides": {
+          "tablet": {
+            "padding": 24
+          },
+          "mobile": {
+            "padding": 12
+          }
+        }
+      }
+    }
+  },
+  "sourceVariantId": null
+}

@@ -1,0 +1,134 @@
+[
+  {
+    "id": "magicui/dither-field",
+    "modes": [
+      {
+        "reducedMotion": "no-preference",
+        "observation": {
+          "pointer": [
+            383,
+            131,
+            0.82328200340271
+          ],
+          "before": [
+            {
+              "type": "webgl2",
+              "draws": 62,
+              "visibleDraws": 31,
+              "rgbActive": 563,
+              "rgbSum": 258339,
+              "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+            }
+          ],
+          "after": [
+            {
+              "draws": 84,
+              "visibleDraws": 42,
+              "rgbActive": 570,
+              "rgbSum": 260175
+            }
+          ],
+          "pattern": "waves",
+          "realContextRebuild": true,
+          "unmountGPU": [
+            {
+              "lost": true,
+              "errors": [],
+              "programs": 0,
+              "buffers": 0,
+              "textures": 0,
+              "framebuffers": 0
+            },
+            {
+              "lost": true,
+              "errors": [],
+              "programs": 0,
+              "buffers": 0,
+              "textures": 0,
+              "framebuffers": 0
+            }
+          ]
+        },
+        "runningBefore": {
+          "raf": 1,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "dither-field-no-preference.png",
+        "capturedAt": "2026-11-07T01:48:00.327Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      },
+      {
+        "reducedMotion": "reduce",
+        "observation": {
+          "before": [
+            {
+              "type": "webgl2",
+              "draws": 6,
+              "visibleDraws": 3,
+              "rgbActive": 549,
+              "rgbSum": 252471,
+              "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+            }
+          ],
+          "after": [
+            {
+              "draws": 6,
+              "visibleDraws": 3,
+              "rgbActive": 549,
+              "rgbSum": 252471
+            }
+          ],
+          "pattern": "waves",
+          "realContextRebuild": true,
+          "unmountGPU": [
+            {
+              "lost": true,
+              "errors": [],
+              "programs": 0,
+              "buffers": 0,
+              "textures": 0,
+              "framebuffers": 0
+            },
+            {
+              "lost": true,
+              "errors": [],
+              "programs": 0,
+              "buffers": 0,
+              "textures": 0,
+              "framebuffers": 0
+            }
+          ]
+        },
+        "runningBefore": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "runningAfter": {
+          "raf": 0,
+          "intervals": 0
+        },
+        "screenshot": "dither-field-reduce.png",
+        "capturedAt": "2026-11-07T01:48:02.590Z",
+        "stage": {
+          "x": 0,
+          "y": 106.1875,
+          "width": 960,
+          "height": 599.8125
+        },
+        "errors": [],
+        "externalRequests": []
+      }
+    ]
+  }
+]

@@ -131,7 +131,7 @@
     "verifyCommand": "git bundle verify <t3-consumer-validated.bundle>",
     "verifyExitCode": 0,
     "verifyStdout": "The bundle contains these 5 refs:\nd16a8e8be90161dca1361b43703fafabba2ecd26 refs/heads/codex/p03-t2\na349428854e7cf203ee29d0211ef8a7572bdff10 refs/heads/codex/p03-t3\na349428854e7cf203ee29d0211ef8a7572bdff10 refs/heads/main\na349428854e7cf203ee29d0211ef8a7572bdff10 HEAD\na349428854e7cf203ee29d0211ef8a7572bdff10 worktrees/p03-t3-consumer/HEAD\nThe bundle records a complete history.\nThe bundle uses this hash algorithm: sha1\n",
-    "verifyStderr": "C:/Users/Lenovo/.codex/visualizations/2026/10/22/01a16433-a0fc-7a63-8b66-f7d302ad1593/p02-t5/tests/manual/consumer-pilot/t3-consumer-validated.bundle is okay\n",
+    "verifyStderr": "<workspace>/tests/manual/consumer-pilot/t3-consumer-validated.bundle is okay\n",
     "refs": [
       "d16a8e8be90161dca1361b43703fafabba2ecd26 refs/heads/codex/p03-t2",
       "a349428854e7cf203ee29d0211ef8a7572bdff10 refs/heads/codex/p03-t3",

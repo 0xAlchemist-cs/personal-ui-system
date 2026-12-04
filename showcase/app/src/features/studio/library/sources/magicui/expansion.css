@@ -1,0 +1,74 @@
+/* Fixed registry-ui.ts animations, Magic UI 37ce829 / MIT. Subpage only. */
+@theme inline {
+  --animate-background-position-spin: background-position-spin 3000ms infinite alternate;
+  @keyframes background-position-spin {
+    0% { background-position: top center; }
+    100% { background-position: bottom center; }
+  }
+  --animate-meteor: meteor 5s linear infinite;
+  @keyframes meteor {
+    0% { transform: rotate(var(--angle)) translateX(0); opacity: 1; }
+    70% { opacity: 1; }
+    100% { transform: rotate(var(--angle)) translateX(-500px); opacity: 0; }
+  }
+  --animate-ripple: ripple var(--duration,2s) ease calc(var(--i, 0)*.2s) infinite;
+  @keyframes ripple {
+    0%, 100% { transform: translate(-50%, -50%) scale(1); }
+    50% { transform: translate(-50%, -50%) scale(0.9); }
+  }
+  --animate-shimmer-slide: shimmer-slide var(--speed) ease-in-out infinite alternate;
+  --animate-spin-around: spin-around calc(var(--speed) * 2) infinite linear;
+  @keyframes shimmer-slide {
+    to { transform: translate(calc(100cqw - 100%), 0); }
+  }
+  @keyframes spin-around {
+    0% { transform: translateZ(0) rotate(0); }
+    15%, 35% { transform: translateZ(0) rotate(90deg); }
+    65%, 85% { transform: translateZ(0) rotate(270deg); }
+    100% { transform: translateZ(0) rotate(360deg); }
+  }
+  --animate-pulse: pulse var(--duration) ease-out infinite;
+  --animate-pulse-ripple: pulse-ripple var(--duration) cubic-bezier(0.16, 1, 0.3, 1) infinite;
+  @keyframes pulse {
+    0%, 100% { box-shadow: 0 0 0 0 var(--pulse-color, oklch(from var(--bg) l c h / 0.5)); }
+    50% { box-shadow: 0 0 0 var(--distance) var(--pulse-color, oklch(from var(--bg) l c h / 0.5)); }
+  }
+  @keyframes pulse-ripple {
+    0% { box-shadow: 0 0 0 0 oklch(from var(--pulse-color, var(--bg)) l c h / 1); }
+    100% { box-shadow: 0 0 0 var(--distance) oklch(from var(--pulse-color, var(--bg)) l c h / 0); }
+  }
+  --animate-rippling: rippling var(--duration) ease-out;
+  @keyframes rippling {
+    0% { opacity: 1; }
+    100% { transform: scale(2); opacity: 0; }
+  }
+  --animate-gradient: gradient 8s linear infinite;
+  @keyframes gradient {
+    to { background-position: var(--bg-size, 300%) 0; }
+  }
+  --animate-shiny-text: shiny-text 8s infinite;
+  @keyframes shiny-text {
+    0%, 90%, 100% { background-position: calc(-100% - var(--shiny-width)) 0; }
+    30%, 60% { background-position: calc(100% + var(--shiny-width)) 0; }
+  }
+  --animate-shine: shine var(--duration) infinite linear;
+  @keyframes shine {
+    0% { background-position: 0% 0%; }
+    50% { background-position: 100% 100%; }
+    to { background-position: 0% 0%; }
+  }
+  --animate-rainbow: rainbow var(--speed, 2s) infinite linear;
+  @keyframes rainbow {
+    0% { background-position: 0%; }
+    100% { background-position: 200%; }
+  }
+}
+.s03-demo { --color-1: oklch(66.2% 0.225 25.9); --color-2: oklch(60.4% 0.26 302); --color-3: oklch(69.6% 0.165 251); --color-4: oklch(80.2% 0.134 225); --color-5: oklch(90.7% 0.231 133); }
+.s03-demo { width: 100%; max-width: 760px; margin: auto; min-height: 360px; display: grid; place-items: center; position: relative; isolation: isolate; --foreground: var(--effect-foreground); --background: var(--effect-background); }
+.s03-pattern { position: relative; width: 100%; height: 360px; overflow: hidden; border: 1px solid var(--effect-border); border-radius: 20px; display: grid; place-items: center; }
+.s03-pattern > h2 { position: relative; z-index: 20; font-size: clamp(28px, 5vw, 48px); line-height: 1.2; text-align: center; pointer-events: none; }
+.s03-button-demo { display: grid; justify-items: center; gap: 28px; }
+.s03-card { width: min(340px, 90%); min-height: 260px; padding: 36px; position: relative; border-radius: 20px; border: 1px solid var(--effect-border); display: grid; align-content: center; gap: 20px; }
+.s03-card h2 { font-size: 36px; line-height: 1.15; }
+.s03-badge { padding: 12px 24px; border-radius: 99px; border: 1px solid var(--effect-border); font-size: 24px; }
+@media (prefers-reduced-motion: reduce) { .s03-demo *, .s03-demo *::before, .s03-demo *::after { animation: none !important; transition-duration: 0s !important; } }

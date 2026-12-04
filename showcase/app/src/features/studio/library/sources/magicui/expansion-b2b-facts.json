@@ -1,0 +1,592 @@
+[
+  {
+    "id": "magicui/scroll-progress",
+    "title": "Scroll Progress",
+    "purpose": "顶部进度条跟随预览子文档真实阅读滚动。",
+    "category": "navigation",
+    "cover": "/library-covers/magicui-s03/scroll-progress.png",
+    "tags": [
+      "Scroll Progress",
+      "顶部进度条跟随预览子文档真实阅读滚动。"
+    ],
+    "files": [
+      "apps/www/registry/magicui/scroll-progress.tsx",
+      "apps/www/registry/example/scroll-progress-demo.tsx",
+      "apps/www/lib/utils.ts"
+    ],
+    "dependencies": [
+      {
+        "name": "react 19.3.1 / react-dom 19.3.1",
+        "usage": "当前独立客户端预览，保留目标框架。"
+      },
+      {
+        "name": "motion 12.23.12",
+        "usage": "实际motion/react闭包与生命周期。"
+      },
+      {
+        "name": "clsx 2.1.1 / tailwind-merge 3.3.1",
+        "usage": "局部cn。"
+      },
+      {
+        "name": "Tailwind 4.1.13",
+        "usage": "仅子文档；本批无新增registry动画CSS，编译来源所需类。"
+      }
+    ],
+    "parameters": [
+      {
+        "name": "className",
+        "meaning": "局部定位与高度",
+        "example": "'h-1'"
+      }
+    ],
+    "sampleUsage": "import { ScrollProgress } from '../../vendor/magicui/scroll-progress';\nexport default function ScrollProgressDemo() {\n  return <section data-effect=\"scroll-progress\" className=\"w-full self-start\"><ScrollProgress className=\"h-1\" /><div className=\"mx-auto max-w-lg space-y-12 py-10\">{['向下阅读','看见进度','继续探索','抵达终点'].map((text,i) => <article key={text} className=\"flex h-96 flex-col justify-center rounded-2xl border p-8\"><p className=\"text-sm\">本地阅读示例 · 0{i+1}</p><h2 className=\"mt-4 text-4xl font-semibold\">{text}</h2><p className=\"mt-6\">滚动的是预览子文档，不是宿主图库；顶部进度跟随真实滚动。</p></article>)}</div></section>;\n}\n",
+    "constraints": [
+      "使用上游useScroll读取整个iframe文档，不是嵌套容器；长阅读示例产生真实滚动，reduce仍保留直接滚动反馈。",
+      "真实本地适配：showcase/app/src/features/studio/library/sources/magicui/scroll-progress-demo.tsx；按复制位置调整相对import。",
+      "保留MIT；先读目标锁与已有组件，不安装latest、不迁移框架。",
+      "仅预览/Prompt，不支持本工作台购物车或画布。"
+    ]
+  },
+  {
+    "id": "magicui/dot-pattern",
+    "title": "Dot Pattern",
+    "purpose": "按SVG圆点间距铺满容器，可渐明渐暗发光。",
+    "category": "background",
+    "cover": "/library-covers/magicui-s03/dot-pattern.png",
+    "tags": [
+      "Dot Pattern",
+      "按SVG圆点间距铺满容器，可渐明渐暗发光。"
+    ],
+    "files": [
+      "apps/www/registry/magicui/dot-pattern.tsx",
+      "apps/www/registry/example/dot-pattern-demo.tsx",
+      "apps/www/lib/utils.ts"
+    ],
+    "dependencies": [
+      {
+        "name": "react 19.3.1 / react-dom 19.3.1",
+        "usage": "当前独立客户端预览，保留目标框架。"
+      },
+      {
+        "name": "motion 12.23.12",
+        "usage": "实际motion/react闭包与生命周期。"
+      },
+      {
+        "name": "clsx 2.1.1 / tailwind-merge 3.3.1",
+        "usage": "局部cn。"
+      },
+      {
+        "name": "Tailwind 4.1.13",
+        "usage": "仅子文档；本批无新增registry动画CSS，编译来源所需类。"
+      }
+    ],
+    "parameters": [
+      {
+        "name": "width / height",
+        "meaning": "圆点间隔像素",
+        "example": "28"
+      },
+      {
+        "name": "cr",
+        "meaning": "圆点半径",
+        "example": "2.5"
+      },
+      {
+        "name": "glow",
+        "meaning": "是否真实motion发光",
+        "example": "true"
+      }
+    ],
+    "sampleUsage": "import { DotPattern } from '../../vendor/magicui/dot-pattern';\nimport { useReducedMotion } from './use-reduced-motion';\nexport default function DotPatternDemo() {\n  const reduce=useReducedMotion();\n  return <section data-effect=\"dot-pattern\" className=\"relative flex h-[440px] w-full max-w-3xl items-center justify-center overflow-hidden rounded-2xl border\"><DotPattern width={28} height={28} cr={2.5} glow={!reduce} className=\"text-violet-500\" /><div className=\"relative rounded-xl bg-background/85 p-8 text-center\"><h2 className=\"text-4xl font-semibold\">A field of ideas</h2><p className=\"mt-4\">{reduce?'静态圆点布局':'真实SVG圆点渐明渐暗'}</p></div></section>;\n}\n",
+    "constraints": [
+      "reduce glow=false保留静态圆点；尺寸变化重算几何与随机时长，卸载清理首帧/resize监听。",
+      "真实本地适配：showcase/app/src/features/studio/library/sources/magicui/dot-pattern-demo.tsx；按复制位置调整相对import。",
+      "保留MIT；先读目标锁与已有组件，不安装latest、不迁移框架。",
+      "仅预览/Prompt，不支持本工作台购物车或画布。"
+    ]
+  },
+  {
+    "id": "magicui/border-beam",
+    "title": "Border Beam",
+    "purpose": "渐变光束沿真实CSS offset-path绕卡片边框运行。",
+    "category": "cards",
+    "cover": "/library-covers/magicui-s03/border-beam.png",
+    "tags": [
+      "Border Beam",
+      "渐变光束沿真实CSS offset-path绕卡片边框运行。"
+    ],
+    "files": [
+      "apps/www/registry/magicui/border-beam.tsx",
+      "apps/www/registry/example/border-beam-demo.tsx",
+      "apps/www/lib/utils.ts"
+    ],
+    "dependencies": [
+      {
+        "name": "react 19.3.1 / react-dom 19.3.1",
+        "usage": "当前独立客户端预览，保留目标框架。"
+      },
+      {
+        "name": "motion 12.23.12",
+        "usage": "实际motion/react闭包与生命周期。"
+      },
+      {
+        "name": "clsx 2.1.1 / tailwind-merge 3.3.1",
+        "usage": "局部cn。"
+      },
+      {
+        "name": "Tailwind 4.1.13",
+        "usage": "仅子文档；本批无新增registry动画CSS，编译来源所需类。"
+      }
+    ],
+    "parameters": [
+      {
+        "name": "size",
+        "meaning": "光束像素",
+        "example": "100"
+      },
+      {
+        "name": "duration",
+        "meaning": "绕行秒数",
+        "example": "4"
+      },
+      {
+        "name": "borderWidth",
+        "meaning": "边框宽度像素",
+        "example": "2"
+      },
+      {
+        "name": "colorFrom / colorTo",
+        "meaning": "渐变两端",
+        "example": "'#f59e0b' / '#8b5cf6'"
+      }
+    ],
+    "sampleUsage": "import { useState } from 'react';\nimport { BorderBeam } from '../../vendor/magicui/border-beam';\nimport { useReducedMotion } from './use-reduced-motion';\nexport default function BorderBeamDemo() {\n  const reduce=useReducedMotion(),[count,setCount]=useState(0);\n  return <section data-effect=\"border-beam\" className=\"relative w-full max-w-md overflow-hidden rounded-2xl border p-10 text-center\"><h2 className=\"text-3xl font-semibold\">Focus on the edge</h2><p className=\"my-6\">沿真实CSS offset-path绕行的渐变边框光束</p><button className=\"rounded-lg border px-5 py-3\" onClick={()=>setCount(v=>v+1)}>确认 {count}</button><BorderBeam size={100} duration={4} borderWidth={2} colorFrom=\"#f59e0b\" colorTo=\"#8b5cf6\" {...(reduce?{transition:{repeat:0,duration:0}}:{})}/></section>;\n}\n",
+    "constraints": [
+      "reduce使用transition repeat=0/duration=0保留静态边框姿态；卡片按钮为本地计数，不复制登录业务。",
+      "真实本地适配：showcase/app/src/features/studio/library/sources/magicui/border-beam-demo.tsx；按复制位置调整相对import。",
+      "保留MIT；先读目标锁与已有组件，不安装latest、不迁移框架。",
+      "仅预览/Prompt，不支持本工作台购物车或画布。"
+    ]
+  },
+  {
+    "id": "magicui/light-rays",
+    "title": "Light Rays",
+    "purpose": "motion光束从容器顶部舒展，保留原始环境光底色。",
+    "category": "background",
+    "cover": "/library-covers/magicui-s03/light-rays.png",
+    "tags": [
+      "Light Rays",
+      "motion光束从容器顶部舒展，保留原始环境光底色。"
+    ],
+    "files": [
+      "apps/www/registry/magicui/light-rays.tsx",
+      "apps/www/registry/example/light-rays-demo.tsx",
+      "apps/www/lib/utils.ts"
+    ],
+    "dependencies": [
+      {
+        "name": "react 19.3.1 / react-dom 19.3.1",
+        "usage": "当前独立客户端预览，保留目标框架。"
+      },
+      {
+        "name": "motion 12.23.12",
+        "usage": "实际motion/react闭包与生命周期。"
+      },
+      {
+        "name": "clsx 2.1.1 / tailwind-merge 3.3.1",
+        "usage": "局部cn。"
+      },
+      {
+        "name": "Tailwind 4.1.13",
+        "usage": "仅子文档；本批无新增registry动画CSS，编译来源所需类。"
+      }
+    ],
+    "parameters": [
+      {
+        "name": "count",
+        "meaning": "光束数",
+        "example": "6"
+      },
+      {
+        "name": "color",
+        "meaning": "光束颜色",
+        "example": "'rgba(160, 210, 255, 0.65)'"
+      },
+      {
+        "name": "blur",
+        "meaning": "模糊像素",
+        "example": "18"
+      },
+      {
+        "name": "speed",
+        "meaning": "基准周期秒数；每根光束含随机系数",
+        "example": "3"
+      },
+      {
+        "name": "length",
+        "meaning": "光束长度",
+        "example": "'450px'"
+      }
+    ],
+    "sampleUsage": "import { LightRays } from '../../vendor/magicui/light-rays';\nimport { useReducedMotion } from './use-reduced-motion';\nexport default function LightRaysDemo() {\n  const reduce=useReducedMotion();\n  return <section data-effect=\"light-rays\" className=\"relative flex h-[440px] w-full max-w-3xl items-center justify-center overflow-hidden rounded-2xl bg-slate-950 text-white\"><LightRays count={reduce?0:6} color=\"rgba(160, 210, 255, 0.65)\" blur={18} speed={3} length=\"450px\"/><div className=\"relative z-10 p-8 text-center\"><p className=\"text-sm tracking-widest\">AMBIENT LIGHT</p><h2 className=\"mt-5 text-5xl font-semibold\">A softer horizon</h2><p className=\"mt-6\">{reduce?'保留上游静态环境光，不创建光束循环':'真实motion光束从顶部舒展'}</p></div></section>;\n}\n",
+    "constraints": [
+      "reduce count=0不创建循环光束，仍显示上游静态环境光。随机延迟可能令首帧较暗，应观察完整周期。",
+      "真实本地适配：showcase/app/src/features/studio/library/sources/magicui/light-rays-demo.tsx；按复制位置调整相对import。",
+      "保留MIT；先读目标锁与已有组件，不安装latest、不迁移框架。",
+      "仅预览/Prompt，不支持本工作台购物车或画布。"
+    ]
+  },
+  {
+    "id": "magicui/warp-background",
+    "title": "Warp Background",
+    "purpose": "透视网格四侧运行彩色光束，中心内容独立可读。",
+    "category": "background",
+    "cover": "/library-covers/magicui-s03/warp-background.png",
+    "tags": [
+      "Warp Background",
+      "透视网格四侧运行彩色光束，中心内容独立可读。"
+    ],
+    "files": [
+      "apps/www/registry/magicui/warp-background.tsx",
+      "apps/www/registry/example/warp-background-demo.tsx",
+      "apps/www/lib/utils.ts"
+    ],
+    "dependencies": [
+      {
+        "name": "react 19.3.1 / react-dom 19.3.1",
+        "usage": "当前独立客户端预览，保留目标框架。"
+      },
+      {
+        "name": "motion 12.23.12",
+        "usage": "实际motion/react闭包与生命周期。"
+      },
+      {
+        "name": "clsx 2.1.1 / tailwind-merge 3.3.1",
+        "usage": "局部cn。"
+      },
+      {
+        "name": "Tailwind 4.1.13",
+        "usage": "仅子文档；本批无新增registry动画CSS，编译来源所需类。"
+      }
+    ],
+    "parameters": [
+      {
+        "name": "perspective",
+        "meaning": "透视像素",
+        "example": "120"
+      },
+      {
+        "name": "beamsPerSide",
+        "meaning": "每侧光束数",
+        "example": "3"
+      },
+      {
+        "name": "beamSize",
+        "meaning": "光束宽度及侧面网格单元百分比",
+        "example": "5"
+      },
+      {
+        "name": "beamDuration",
+        "meaning": "光束运行秒数",
+        "example": "2"
+      },
+      {
+        "name": "beamDelayMax",
+        "meaning": "最大延迟秒数",
+        "example": "0.5"
+      }
+    ],
+    "sampleUsage": "import { WarpBackground } from '../../vendor/magicui/warp-background';\nimport { useReducedMotion } from './use-reduced-motion';\nexport default function WarpBackgroundDemo() {\n  const reduce=useReducedMotion();\n  return <section data-effect=\"warp-background\" className=\"w-full max-w-3xl\"><WarpBackground className=\"flex h-[440px] items-center justify-center p-8\" perspective={120} beamsPerSide={reduce?0:3} beamSize={5} beamDuration={2} beamDelayMax={0.5} gridColor=\"rgba(139,92,246,0.25)\"><div className=\"rounded-2xl border bg-background/95 p-8 text-center\"><p className=\"text-sm\">FOUR SIDES · ONE VIEW</p><h2 className=\"mt-4 text-4xl font-semibold\">Through the grid</h2><p className=\"mt-5\">{reduce?'静态透视网格':'四侧真实motion光束'}</p></div></WarpBackground></section>;\n}\n",
+    "constraints": [
+      "纯CSS3D/motion而非WebGL；reduce beamsPerSide=0保留透视网格；不加载上游站点卡片或远程媒体。",
+      "真实本地适配：showcase/app/src/features/studio/library/sources/magicui/warp-background-demo.tsx；按复制位置调整相对import。",
+      "保留MIT；先读目标锁与已有组件，不安装latest、不迁移框架。",
+      "仅预览/Prompt，不支持本工作台购物车或画布。"
+    ]
+  },
+  {
+    "id": "magicui/pointer",
+    "title": "Pointer",
+    "purpose": "仅卡片悬停区域用真实Pointer显示局部自定义指针。",
+    "category": "interaction",
+    "cover": "/library-covers/magicui-s03/pointer.png",
+    "tags": [
+      "Pointer",
+      "仅卡片悬停区域用真实Pointer显示局部自定义指针。"
+    ],
+    "files": [
+      "apps/www/registry/magicui/pointer.tsx",
+      "apps/www/registry/example/pointer-demo-1.tsx",
+      "apps/www/lib/utils.ts"
+    ],
+    "dependencies": [
+      {
+        "name": "react 19.3.1 / react-dom 19.3.1",
+        "usage": "当前独立客户端预览，保留目标框架。"
+      },
+      {
+        "name": "motion 12.23.12",
+        "usage": "实际motion/react闭包与生命周期。"
+      },
+      {
+        "name": "clsx 2.1.1 / tailwind-merge 3.3.1",
+        "usage": "局部cn。"
+      },
+      {
+        "name": "Tailwind 4.1.13",
+        "usage": "仅子文档；本批无新增registry动画CSS，编译来源所需类。"
+      }
+    ],
+    "parameters": [
+      {
+        "name": "children",
+        "meaning": "自定义指针",
+        "example": "<span>EXPLORE ↗</span>"
+      },
+      {
+        "name": "style",
+        "meaning": "可覆盖指针样式",
+        "example": "{}"
+      }
+    ],
+    "sampleUsage": "import { useState } from 'react';\nimport { Pointer } from '../../vendor/magicui/pointer';\nimport { useReducedMotion } from './use-reduced-motion';\nexport default function PointerDemo() {\n  const reduce=useReducedMotion(),[count,setCount]=useState(0);\n  return <section data-effect=\"pointer\" className=\"relative flex h-80 w-full max-w-xl flex-col items-center justify-center rounded-2xl border\"><h2 className=\"text-3xl font-semibold\">Your local pointer</h2><p className=\"my-6\">{reduce?'减少动态效果：保留原生指针':'在卡片内移动；离开后恢复原生指针'}</p><button className=\"rounded-lg border px-5 py-3\" onClick={()=>setCount(v=>v+1)}>键盘也可确认 {count}</button>{!reduce&&<Pointer><span data-cursor=\"pointer\" className=\"rounded-full bg-violet-600 px-3 py-2 text-sm text-white\">EXPLORE ↗</span></Pointer>}</section>;\n}\n",
+    "constraints": [
+      "上游cleanup把父层inline cursor清成空串，原先inline值会丢失；本库保存/恢复为本地补丁。在原effect取得parentElement后先保存const previousCursor = parentElement?.style.cursor ?? \"\"；设置parentElement.style.cursor = \"none\"前保留此值，cleanup回写parentElement.style.cursor = previousCursor，并移除同一mousemove/mouseenter/mouseleave回调。离开时隐藏自定义指针，原生指针在父层外正常；卸载恢复父层原值。reduce不挂载Pointer、保留原生指针；按钮仍可键盘确认。完整patch随文提供。",
+      "真实本地适配：showcase/app/src/features/studio/library/sources/magicui/pointer-demo.tsx；按复制位置调整相对import。",
+      "保留MIT；先读目标锁与已有组件，不安装latest、不迁移框架。",
+      "仅预览/Prompt，不支持本工作台购物车或画布。"
+    ]
+  },
+  {
+    "id": "magicui/lens",
+    "title": "Lens",
+    "purpose": "对原创山景使用真实遮罩与缩放镜片，支持按钮固定中央。",
+    "category": "media",
+    "cover": "/library-covers/magicui-s03/lens.png",
+    "tags": [
+      "Lens",
+      "对原创山景使用真实遮罩与缩放镜片，支持按钮固定中央。"
+    ],
+    "files": [
+      "apps/www/registry/magicui/lens.tsx",
+      "apps/www/registry/example/lens-demo.tsx"
+    ],
+    "dependencies": [
+      {
+        "name": "react 19.3.1 / react-dom 19.3.1",
+        "usage": "当前独立客户端预览，保留目标框架。"
+      },
+      {
+        "name": "motion 12.23.12",
+        "usage": "实际motion/react闭包与生命周期。"
+      },
+      {
+        "name": "Tailwind 4.1.13",
+        "usage": "仅子文档；本批无新增registry动画CSS，编译来源所需类。"
+      }
+    ],
+    "parameters": [
+      {
+        "name": "zoomFactor",
+        "meaning": "放大倍数",
+        "example": "2"
+      },
+      {
+        "name": "lensSize",
+        "meaning": "镜片直径像素",
+        "example": "150"
+      },
+      {
+        "name": "position",
+        "meaning": "固定镜片坐标",
+        "example": "{ x: 280, y: 160 }"
+      },
+      {
+        "name": "isStatic",
+        "meaning": "固定模式",
+        "example": "false"
+      },
+      {
+        "name": "duration",
+        "meaning": "过渡秒数",
+        "example": "0.15"
+      }
+    ],
+    "sampleUsage": "import { useState } from 'react';\nimport { Lens } from '../../vendor/magicui/lens';\nimport { useReducedMotion } from './use-reduced-motion';\nimport landscape from './assets/studio-landscape.svg';\nexport default function LensDemo() {\n  const reduce=useReducedMotion(),[pinned,setPinned]=useState(false);\n  return <section data-effect=\"lens\" className=\"w-full max-w-xl text-center\"><Lens zoomFactor={2} lensSize={150} isStatic={reduce||pinned} position={{x:280,y:160}} duration={reduce?0:0.15} ariaLabel=\"本地景观放大镜\"><img className=\"w-full\" src={landscape} alt=\"原创几何山景，悬停放大\"/></Lens><button className=\"mt-6 rounded-lg border px-5 py-3\" onClick={()=>setPinned(v=>!v)}>{pinned?'取消固定放大':'固定中央放大'}</button><p className=\"mt-4 text-sm\">{reduce?'减少动态效果：固定中央镜片':'悬停跟随指针；按钮可键盘固定镜片'}</p></section>;\n}\n",
+    "constraints": [
+      "用原创本地图替换上游Unsplash；reduce固定中央且duration=0。悬停跟随是指针交互，键盘通过固定按钮查看，不伪造键盘移动。",
+      "真实本地适配：showcase/app/src/features/studio/library/sources/magicui/lens-demo.tsx；按复制位置调整相对import。",
+      "保留MIT；先读目标锁与已有组件，不安装latest、不迁移框架。",
+      "仅预览/Prompt，不支持本工作台购物车或画布。"
+    ]
+  },
+  {
+    "id": "magicui/smooth-cursor",
+    "title": "Smooth Cursor",
+    "purpose": "真实spring跟随鼠标位置、速度方向与缩放，副作用局限iframe。",
+    "category": "interaction",
+    "cover": "/library-covers/magicui-s03/smooth-cursor.png",
+    "tags": [
+      "Smooth Cursor",
+      "真实spring跟随鼠标位置、速度方向与缩放，副作用局限iframe。"
+    ],
+    "files": [
+      "apps/www/registry/magicui/smooth-cursor.tsx",
+      "apps/www/registry/example/smooth-cursor-demo.tsx"
+    ],
+    "dependencies": [
+      {
+        "name": "react 19.3.1 / react-dom 19.3.1",
+        "usage": "当前独立客户端预览，保留目标框架。"
+      },
+      {
+        "name": "motion 12.23.12",
+        "usage": "实际motion/react闭包与生命周期。"
+      },
+      {
+        "name": "Tailwind 4.1.13",
+        "usage": "仅子文档；本批无新增registry动画CSS，编译来源所需类。"
+      }
+    ],
+    "parameters": [
+      {
+        "name": "springConfig",
+        "meaning": "位置弹簧参数",
+        "example": "{ damping: 45, stiffness: 400, mass: 1, restDelta: 0.001 }"
+      },
+      {
+        "name": "cursor",
+        "meaning": "可替换指针",
+        "example": "undefined（默认上游SVG）"
+      }
+    ],
+    "sampleUsage": "import { useState } from 'react';\nimport { SmoothCursor } from '../../vendor/magicui/smooth-cursor';\nimport { useReducedMotion } from './use-reduced-motion';\nexport default function SmoothCursorDemo() {\n  const reduce=useReducedMotion(),[count,setCount]=useState(0);\n  return <section data-effect=\"smooth-cursor\" className=\"flex h-80 w-full max-w-xl flex-col items-center justify-center rounded-2xl border\"><h2 className=\"text-3xl font-semibold\">Follow the motion</h2><p className=\"my-6\">{reduce?'减少动态效果：保留原生指针':'移动鼠标观察真实spring位置、方向与缩放'}</p><button className=\"rounded-lg border px-5 py-3\" onClick={()=>setCount(v=>v+1)}>确认 {count}</button>{!reduce&&<SmoothCursor springConfig={{damping:45,stiffness:400,mass:1,restDelta:0.001}}/>}</section>;\n}\n",
+    "constraints": [
+      "上游卸载硬编码document.body.style.cursor = \"auto\"，不是恢复项目原值；本库恢复原值是本地补丁。在原pointer effect隐藏前保存const previousCursor = document.body.style.cursor；再设document.body.style.cursor = \"none\"；原cleanup内先移除pointermove监听，再回写document.body.style.cursor = previousCursor，同时cancelAnimationFrame并clearTimeout原句柄。保留上游fine/hover非触屏门槛；demo reduce不挂载自定义游标。随文patch保留这些实际生命周期接法，不需目标项目实现本工作台。",
+      "真实本地适配：showcase/app/src/features/studio/library/sources/magicui/smooth-cursor-demo.tsx；按复制位置调整相对import。",
+      "保留MIT；先读目标锁与已有组件，不安装latest、不迁移框架。",
+      "仅预览/Prompt，不支持本工作台购物车或画布。"
+    ]
+  },
+  {
+    "id": "magicui/animated-list",
+    "title": "Animated List",
+    "purpose": "真实AnimatedList按序插入三条本地示例通知。",
+    "category": "data",
+    "cover": "/library-covers/magicui-s03/animated-list.png",
+    "tags": [
+      "Animated List",
+      "真实AnimatedList按序插入三条本地示例通知。"
+    ],
+    "files": [
+      "apps/www/registry/magicui/animated-list.tsx",
+      "apps/www/registry/example/animated-list-demo.tsx",
+      "apps/www/lib/utils.ts"
+    ],
+    "dependencies": [
+      {
+        "name": "react 19.3.1 / react-dom 19.3.1",
+        "usage": "当前独立客户端预览，保留目标框架。"
+      },
+      {
+        "name": "motion 12.23.12",
+        "usage": "实际motion/react闭包与生命周期。"
+      },
+      {
+        "name": "clsx 2.1.1 / tailwind-merge 3.3.1",
+        "usage": "局部cn。"
+      },
+      {
+        "name": "Tailwind 4.1.13",
+        "usage": "仅子文档；本批无新增registry动画CSS，编译来源所需类。"
+      }
+    ],
+    "parameters": [
+      {
+        "name": "delay",
+        "meaning": "条目插入间隔毫秒",
+        "example": "900"
+      },
+      {
+        "name": "children",
+        "meaning": "本地通知数组",
+        "example": "['草图已整理','组件已连接','预览已准备']"
+      }
+    ],
+    "sampleUsage": "import { useState } from 'react';\nimport { AnimatedList } from '../../vendor/magicui/animated-list';\nimport { useReducedMotion } from './use-reduced-motion';\nconst messages=['草图已整理','组件已连接','预览已准备'];\nexport default function AnimatedListDemo() {\n  const reduce=useReducedMotion(),[iteration,setIteration]=useState(0);\n  const cards=messages.map((text,i)=><article key={text} data-list-card className=\"flex items-center gap-4 rounded-2xl border bg-background p-6\"><span className=\"flex size-10 items-center justify-center rounded-xl bg-violet-600 text-white\">0{i+1}</span><div><h2 className=\"font-semibold\">{text}</h2><p className=\"mt-1 text-sm\">本地演示通知 · 非联网事件</p></div></article>);\n  return <section data-effect=\"animated-list\" className=\"w-full max-w-md\">{reduce?<div className=\"space-y-4\">{cards}</div>:<AnimatedList key={iteration} delay={900}>{cards}</AnimatedList>}<button className=\"mt-6 rounded-lg border px-5 py-3\" onClick={()=>setIteration(v=>v+1)}>重播通知序列</button></section>;\n}\n",
+    "constraints": [
+      "三条均为明确演示数据，不是假联网事件；上游原列表到末项停止。reduce直接全部呈现，不创建序列timer；按钮重挂局部组件重播。",
+      "真实本地适配：showcase/app/src/features/studio/library/sources/magicui/animated-list-demo.tsx；按复制位置调整相对import。",
+      "保留MIT；先读目标锁与已有组件，不安装latest、不迁移框架。",
+      "仅预览/Prompt，不支持本工作台购物车或画布。"
+    ]
+  },
+  {
+    "id": "magicui/animated-grid-pattern",
+    "title": "Animated Grid Pattern",
+    "purpose": "网格方块渐明渐暗并真实随机换位。",
+    "category": "background",
+    "cover": "/library-covers/magicui-s03/animated-grid-pattern.png",
+    "tags": [
+      "Animated Grid Pattern",
+      "网格方块渐明渐暗并真实随机换位。"
+    ],
+    "files": [
+      "apps/www/registry/magicui/animated-grid-pattern.tsx",
+      "apps/www/registry/example/animated-grid-pattern-demo.tsx",
+      "apps/www/lib/utils.ts"
+    ],
+    "dependencies": [
+      {
+        "name": "react 19.3.1 / react-dom 19.3.1",
+        "usage": "当前独立客户端预览，保留目标框架。"
+      },
+      {
+        "name": "motion 12.23.12",
+        "usage": "实际motion/react闭包与生命周期。"
+      },
+      {
+        "name": "clsx 2.1.1 / tailwind-merge 3.3.1",
+        "usage": "局部cn。"
+      },
+      {
+        "name": "Tailwind 4.1.13",
+        "usage": "仅子文档；本批无新增registry动画CSS，编译来源所需类。"
+      }
+    ],
+    "parameters": [
+      {
+        "name": "width / height",
+        "meaning": "网格像素",
+        "example": "36"
+      },
+      {
+        "name": "numSquares",
+        "meaning": "活动方块数",
+        "example": "24"
+      },
+      {
+        "name": "maxOpacity",
+        "meaning": "最亮透明度",
+        "example": "0.45"
+      },
+      {
+        "name": "duration",
+        "meaning": "单次渐变秒数",
+        "example": "1.3"
+      },
+      {
+        "name": "repeatDelay",
+        "meaning": "往返停顿秒数",
+        "example": "0.3"
+      }
+    ],
+    "sampleUsage": "import { AnimatedGridPattern } from '../../vendor/magicui/animated-grid-pattern';\nexport default function AnimatedGridPatternDemo() {\n  return <section data-effect=\"animated-grid-pattern\" className=\"relative flex h-[440px] w-full max-w-3xl items-center justify-center overflow-hidden rounded-2xl border\"><AnimatedGridPattern width={36} height={36} numSquares={24} maxOpacity={0.45} duration={1.3} repeatDelay={0.3} className=\"text-violet-500\"/><div className=\"relative rounded-2xl bg-background/90 p-8 text-center\"><p className=\"text-sm tracking-widest\">STRUCTURE IN MOTION</p><h2 className=\"mt-4 text-4xl font-semibold\">An evolving grid</h2></div></section>;\n}\n",
+    "constraints": [
+      "固定37ce829上游无reduce分支；本库静态化为本地补丁，不是上游既有能力。导入motion/react的useReducedMotion并在组件体调用const reduce = useReducedMotion()；motion可能返回null，当前组件只把true当reduce。motion.rect设initial={{ opacity: reduce ? maxOpacity : 0 }}，animate仍为maxOpacity；transition用duration: reduce ? 0 : duration、repeat: reduce ? 0 : 1、delay: reduce ? 0 : index * 0.1；onAnimationComplete={reduce ? undefined : () => updateSquarePosition(id)}，这样reduce不再完成后换位。尺寸ResizeObserver照常读取，卸载断开。完整可应用补丁随文本提供。",
+      "真实本地适配：showcase/app/src/features/studio/library/sources/magicui/animated-grid-pattern-demo.tsx；按复制位置调整相对import。",
+      "保留MIT；先读目标锁与已有组件，不安装latest、不迁移框架。",
+      "仅预览/Prompt，不支持本工作台购物车或画布。"
+    ]
+  }
+]

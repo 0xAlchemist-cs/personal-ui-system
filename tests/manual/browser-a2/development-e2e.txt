@@ -68,8 +68,8 @@ Running 11 tests using 1 worker
       25 |   for (const [index, name] of names.entries()) {
       26 |     await expect(rows.nth(index).getByRole('cell').first()).toHaveText(name);
       27 |   }
-        at expectMemberNames (C:\Users\Lenovo\.codex\visualizations\2026\10\22\01a16433-a0fc-7a63-8b66-f7d302ad1593\p02-t5\showcase\app\e2e\fixtures.ts:24:22)
-        at C:\Users\Lenovo\.codex\visualizations\2026\10\22\01a16433-a0fc-7a63-8b66-f7d302ad1593\p02-t5\showcase\app\e2e\members.spec.ts:34:9
+        at expectMemberNames (<workspace>/showcase\app\e2e\fixtures.ts:24:22)
+        at <workspace>/showcase\app\e2e\members.spec.ts:34:9
 
     attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
     test-results\artifacts\members-filter-paginate-an-3f096-set-clearing-preserves-sort-desktop\test-failed-1.png
@@ -106,7 +106,7 @@ Running 11 tests using 1 worker
       67 |   await expectHorizontallyContained(dialog);
       68 |   await expect(save).toBeEnabled();
       69 |   await name.fill(' ');
-        at C:\Users\Lenovo\.codex\visualizations\2026\10\22\01a16433-a0fc-7a63-8b66-f7d302ad1593\p02-t5\showcase\app\e2e\members.spec.ts:66:22
+        at <workspace>/showcase\app\e2e\members.spec.ts:66:22
 
     attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
     test-results\artifacts\members-validate-and-cance-08c20-and-restore-data-on-refresh-desktop\test-failed-1.png
@@ -138,7 +138,7 @@ Running 11 tests using 1 worker
       117 |   const save = dialog.getByRole('button', { name: /^保\s*存$/ });
       118 |   await expect(save).toBeEnabled();
       119 |   await save.click();
-        at C:\Users\Lenovo\.codex\visualizations\2026\10\22\01a16433-a0fc-7a63-8b66-f7d302ad1593\p02-t5\showcase\app\e2e\members.spec.ts:116:66
+        at <workspace>/showcase\app\e2e\members.spec.ts:116:66
 
     attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
     test-results\artifacts\members-editing-the-sole-m-48137-the-updated-record-on-clear-desktop\test-failed-1.png
@@ -179,8 +179,8 @@ Running 11 tests using 1 worker
       25 |   for (const [index, name] of names.entries()) {
       26 |     await expect(rows.nth(index).getByRole('cell').first()).toHaveText(name);
       27 |   }
-        at expectMemberNames (C:\Users\Lenovo\.codex\visualizations\2026\10\22\01a16433-a0fc-7a63-8b66-f7d302ad1593\p02-t5\showcase\app\e2e\fixtures.ts:24:22)
-        at C:\Users\Lenovo\.codex\visualizations\2026\10\22\01a16433-a0fc-7a63-8b66-f7d302ad1593\p02-t5\showcase\app\e2e\members.spec.ts:34:9
+        at expectMemberNames (<workspace>/showcase\app\e2e\fixtures.ts:24:22)
+        at <workspace>/showcase\app\e2e\members.spec.ts:34:9
 
     attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
     test-results\artifacts\members-filter-paginate-an-3f096-set-clearing-preserves-sort-tablet\test-failed-1.png
@@ -217,7 +217,7 @@ Running 11 tests using 1 worker
       67 |   await expectHorizontallyContained(dialog);
       68 |   await expect(save).toBeEnabled();
       69 |   await name.fill(' ');
-        at C:\Users\Lenovo\.codex\visualizations\2026\10\22\01a16433-a0fc-7a63-8b66-f7d302ad1593\p02-t5\showcase\app\e2e\members.spec.ts:66:22
+        at <workspace>/showcase\app\e2e\members.spec.ts:66:22
 
     attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
     test-results\artifacts\members-validate-and-cance-08c20-and-restore-data-on-refresh-tablet\test-failed-1.png
@@ -249,7 +249,7 @@ Running 11 tests using 1 worker
       117 |   const save = dialog.getByRole('button', { name: /^保\s*存$/ });
       118 |   await expect(save).toBeEnabled();
       119 |   await save.click();
-        at C:\Users\Lenovo\.codex\visualizations\2026\10\22\01a16433-a0fc-7a63-8b66-f7d302ad1593\p02-t5\showcase\app\e2e\members.spec.ts:116:66
+        at <workspace>/showcase\app\e2e\members.spec.ts:116:66
 
     attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
     test-results\artifacts\members-editing-the-sole-m-48137-the-updated-record-on-clear-tablet\test-failed-1.png
@@ -286,7 +286,7 @@ Running 11 tests using 1 worker
       38 |   await expectHorizontallyContained(modal);
       39 |   await page.keyboard.press('Escape');
       40 |   await expect(modal).toBeHidden();
-        at C:\Users\Lenovo\.codex\visualizations\2026\10\22\01a16433-a0fc-7a63-8b66-f7d302ad1593\p02-t5\showcase\app\e2e\navigation.spec.ts:37:73
+        at <workspace>/showcase\app\e2e\navigation.spec.ts:37:73
 
     attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
     test-results\artifacts\navigation-narrow-navigati-bcc94-ts-local-keyboard-scrolling-tablet\test-failed-1.png
@@ -327,8 +327,8 @@ Running 11 tests using 1 worker
       25 |   for (const [index, name] of names.entries()) {
       26 |     await expect(rows.nth(index).getByRole('cell').first()).toHaveText(name);
       27 |   }
-        at expectMemberNames (C:\Users\Lenovo\.codex\visualizations\2026\10\22\01a16433-a0fc-7a63-8b66-f7d302ad1593\p02-t5\showcase\app\e2e\fixtures.ts:24:22)
-        at C:\Users\Lenovo\.codex\visualizations\2026\10\22\01a16433-a0fc-7a63-8b66-f7d302ad1593\p02-t5\showcase\app\e2e\members.spec.ts:34:9
+        at expectMemberNames (<workspace>/showcase\app\e2e\fixtures.ts:24:22)
+        at <workspace>/showcase\app\e2e\members.spec.ts:34:9
 
     attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
     test-results\artifacts\members-filter-paginate-an-3f096-set-clearing-preserves-sort-mobile\test-failed-1.png
@@ -365,7 +365,7 @@ Running 11 tests using 1 worker
       67 |   await expectHorizontallyContained(dialog);
       68 |   await expect(save).toBeEnabled();
       69 |   await name.fill(' ');
-        at C:\Users\Lenovo\.codex\visualizations\2026\10\22\01a16433-a0fc-7a63-8b66-f7d302ad1593\p02-t5\showcase\app\e2e\members.spec.ts:66:22
+        at <workspace>/showcase\app\e2e\members.spec.ts:66:22
 
     attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
     test-results\artifacts\members-validate-and-cance-08c20-and-restore-data-on-refresh-mobile\test-failed-1.png
@@ -397,7 +397,7 @@ Running 11 tests using 1 worker
       117 |   const save = dialog.getByRole('button', { name: /^保\s*存$/ });
       118 |   await expect(save).toBeEnabled();
       119 |   await save.click();
-        at C:\Users\Lenovo\.codex\visualizations\2026\10\22\01a16433-a0fc-7a63-8b66-f7d302ad1593\p02-t5\showcase\app\e2e\members.spec.ts:116:66
+        at <workspace>/showcase\app\e2e\members.spec.ts:116:66
 
     attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
     test-results\artifacts\members-editing-the-sole-m-48137-the-updated-record-on-clear-mobile\test-failed-1.png
@@ -434,7 +434,7 @@ Running 11 tests using 1 worker
       38 |   await expectHorizontallyContained(modal);
       39 |   await page.keyboard.press('Escape');
       40 |   await expect(modal).toBeHidden();
-        at C:\Users\Lenovo\.codex\visualizations\2026\10\22\01a16433-a0fc-7a63-8b66-f7d302ad1593\p02-t5\showcase\app\e2e\navigation.spec.ts:37:73
+        at <workspace>/showcase\app\e2e\navigation.spec.ts:37:73
 
     attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
     test-results\artifacts\navigation-narrow-navigati-bcc94-ts-local-keyboard-scrolling-mobile\test-failed-1.png

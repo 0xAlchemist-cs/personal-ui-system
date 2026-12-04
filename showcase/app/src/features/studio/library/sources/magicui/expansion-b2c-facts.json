@@ -1,0 +1,643 @@
+[
+  {
+    "id": "magicui/hero-video-dialog",
+    "title": "Hero Video Dialog",
+    "purpose": "点击真实缩略图，在iframe内打开上游视频弹层与本地原创短片。",
+    "category": "media",
+    "cover": "/library-covers/magicui-s03/hero-video-dialog.png",
+    "tags": [
+      "Hero Video Dialog",
+      "点击真实缩略图，在iframe内打开上游视频弹层与本地原创短片。"
+    ],
+    "files": [
+      "apps/www/registry/magicui/hero-video-dialog.tsx",
+      "apps/www/registry/example/hero-video-dialog-demo.tsx",
+      "apps/www/lib/utils.ts"
+    ],
+    "dependencies": [
+      {
+        "name": "react 19.3.1 / react-dom 19.3.1",
+        "usage": "当前独立客户端预览，保留目标框架。"
+      },
+      {
+        "name": "motion 12.23.12",
+        "usage": "实际motion/react闭包与生命周期。"
+      },
+      {
+        "name": "clsx 2.1.1 / tailwind-merge 3.3.1",
+        "usage": "局部cn。"
+      },
+      {
+        "name": "Tailwind 4.1.13",
+        "usage": "仅子文档；本批无新增registry动画CSS，编译来源所需类。"
+      },
+      {
+        "name": "lucide-react 0.544.0",
+        "usage": "Actual fixed local implementation closure; keep upstream licenses."
+      }
+    ],
+    "parameters": [
+      {
+        "name": "videoSrc",
+        "meaning": "同源原创WebM",
+        "example": "studio-light-loop.webm"
+      },
+      {
+        "name": "thumbnailSrc",
+        "meaning": "原创缩略图",
+        "example": "studio-landscape.svg"
+      },
+      {
+        "name": "animationStyle",
+        "meaning": "入场样式",
+        "example": "'from-center'"
+      },
+      {
+        "name": "thumbnailAlt",
+        "meaning": "替代文字",
+        "example": "'播放本地原创动态光场'"
+      }
+    ],
+    "sampleUsage": "import { HeroVideoDialog } from '../../vendor/magicui/hero-video-dialog';\nimport { useReducedMotion } from './use-reduced-motion';\nimport thumbnail from './assets/studio-landscape.svg';\nimport video from './assets/studio-light-loop.webm';\nexport default function HeroVideoDialogDemo() {\n const reduce=useReducedMotion();\n return <section data-effect=\"hero-video-dialog\" className=\"w-full max-w-2xl text-center\"><HeroVideoDialog animationStyle={reduce?'fade':'from-center'} videoSrc={video} thumbnailSrc={thumbnail} thumbnailAlt=\"播放本地原创动态光场\"/><p className=\"mt-6\">本地原创短片 · 无外部播放器或跟踪请求</p></section>;\n}\n",
+    "constraints": [
+      "fade仅是上游animationStyle变体；reduce零时长、开关焦点与同源iframe Escape均是本地适配，不是固定上游自带。随文hero-video-dialog.patch提供目标项目自身关闭合同：isVideoOpen控制弹层，triggerRef保存触发按钮、closeRef在打开effect聚焦关闭按钮，cleanup返回triggerRef；window keydown和同源mediaDocument keydown的Escape都直接setIsVideoOpen(false)，监听在关闭/卸载移除。外遮罩与内motion面板reduce时initial=false、transition={duration:0}，保留静态终态。目标使用自己的弹层/键盘合同，无需本工作台消息协议。跨源媒体无法读contentDocument，其Escape需媒体方配合，许可/CSP/自动播放限制未解决；不暗示任意跨源媒体已可控。视频和封面替换为许可明确的本地素材。",
+      "真实本地适配：showcase/app/src/features/studio/library/sources/magicui/hero-video-dialog-demo.tsx；按复制位置调整相对import。",
+      "保留MIT；先读目标锁与已有组件，不安装latest、不迁移框架。",
+      "仅预览/Prompt，不支持本工作台购物车或画布。"
+    ]
+  },
+  {
+    "id": "magicui/dock",
+    "title": "Dock",
+    "purpose": "按鼠标距离真实spring放大工具图标，按钮提供本地选择。",
+    "category": "navigation",
+    "cover": "/library-covers/magicui-s03/dock.png",
+    "tags": [
+      "Dock",
+      "按鼠标距离真实spring放大工具图标，按钮提供本地选择。"
+    ],
+    "files": [
+      "apps/www/registry/magicui/dock.tsx",
+      "apps/www/registry/example/dock-demo.tsx",
+      "apps/www/lib/utils.ts"
+    ],
+    "dependencies": [
+      {
+        "name": "react 19.3.1 / react-dom 19.3.1",
+        "usage": "当前独立客户端预览，保留目标框架。"
+      },
+      {
+        "name": "motion 12.23.12",
+        "usage": "实际motion/react闭包与生命周期。"
+      },
+      {
+        "name": "clsx 2.1.1 / tailwind-merge 3.3.1",
+        "usage": "局部cn。"
+      },
+      {
+        "name": "Tailwind 4.1.13",
+        "usage": "仅子文档；本批无新增registry动画CSS，编译来源所需类。"
+      },
+      {
+        "name": "class-variance-authority 0.7.1",
+        "usage": "Actual fixed local implementation closure; keep upstream licenses."
+      },
+      {
+        "name": "lucide-react 0.544.0",
+        "usage": "Actual fixed local implementation closure; keep upstream licenses."
+      }
+    ],
+    "parameters": [
+      {
+        "name": "iconSize",
+        "meaning": "基准像素",
+        "example": "44"
+      },
+      {
+        "name": "iconMagnification",
+        "meaning": "最大像素",
+        "example": "72"
+      },
+      {
+        "name": "iconDistance",
+        "meaning": "距离像素",
+        "example": "140"
+      },
+      {
+        "name": "disableMagnification",
+        "meaning": "reduce停放大",
+        "example": "true"
+      }
+    ],
+    "sampleUsage": "import { useState } from 'react';\nimport { Home, Pencil, Calendar, Mail } from 'lucide-react';\nimport { Dock, DockIcon } from '../../vendor/magicui/dock';\nimport { useReducedMotion } from './use-reduced-motion';\nconst items=[{label:'首页',Icon:Home},{label:'笔记',Icon:Pencil},{label:'日历',Icon:Calendar},{label:'消息',Icon:Mail}];\nexport default function DockDemo() {\n const reduce=useReducedMotion(),[selected,setSelected]=useState('首页');\n return <section data-effect=\"dock\" className=\"text-center\"><h2 className=\"text-5xl font-semibold\">A place for your tools</h2><Dock iconSize={44} iconMagnification={72} iconDistance={140} disableMagnification={reduce}>{items.map(({label,Icon})=><DockIcon key={label} className=\"bg-violet-100 text-violet-950\"><button className=\"flex size-8 items-center justify-center rounded-full\" aria-label={label} onClick={()=>setSelected(label)}><Icon className=\"size-5\"/></button></DockIcon>)}</Dock><p className=\"mt-8\" aria-live=\"polite\">当前选择：{selected} · 本地操作</p></section>;\n}\n",
+    "constraints": [
+      "不复制Next Link或社交商标，使用已锁lucide与原生按钮。reduce固定大小；键盘可选择但不冒充鼠标跟踪。",
+      "真实本地适配：showcase/app/src/features/studio/library/sources/magicui/dock-demo.tsx；按复制位置调整相对import。",
+      "保留MIT；先读目标锁与已有组件，不安装latest、不迁移框架。",
+      "仅预览/Prompt，不支持本工作台购物车或画布。"
+    ]
+  },
+  {
+    "id": "magicui/animated-beam",
+    "title": "Animated Beam",
+    "purpose": "测量两端DOM位置，绘制真实曲线与移动渐变连接光束。",
+    "category": "background",
+    "cover": "/library-covers/magicui-s03/animated-beam.png",
+    "tags": [
+      "Animated Beam",
+      "测量两端DOM位置，绘制真实曲线与移动渐变连接光束。"
+    ],
+    "files": [
+      "apps/www/registry/magicui/animated-beam.tsx",
+      "apps/www/registry/example/animated-beam-unidirectional.tsx",
+      "apps/www/lib/utils.ts"
+    ],
+    "dependencies": [
+      {
+        "name": "react 19.3.1 / react-dom 19.3.1",
+        "usage": "当前独立客户端预览，保留目标框架。"
+      },
+      {
+        "name": "motion 12.23.12",
+        "usage": "实际motion/react闭包与生命周期。"
+      },
+      {
+        "name": "clsx 2.1.1 / tailwind-merge 3.3.1",
+        "usage": "局部cn。"
+      },
+      {
+        "name": "Tailwind 4.1.13",
+        "usage": "仅子文档；本批无新增registry动画CSS，编译来源所需类。"
+      }
+    ],
+    "parameters": [
+      {
+        "name": "containerRef / fromRef / toRef",
+        "meaning": "真实DOM引用",
+        "example": "useRef<HTMLDivElement>(null)"
+      },
+      {
+        "name": "curvature",
+        "meaning": "曲率像素",
+        "example": "70"
+      },
+      {
+        "name": "duration",
+        "meaning": "周期秒",
+        "example": "2"
+      },
+      {
+        "name": "pathWidth",
+        "meaning": "线宽",
+        "example": "3"
+      },
+      {
+        "name": "repeat",
+        "meaning": "normal无限/reduce停止",
+        "example": "Infinity / 0"
+      }
+    ],
+    "sampleUsage": "import { useRef } from 'react';\nimport { AnimatedBeam } from '../../vendor/magicui/animated-beam';\nimport { useReducedMotion } from './use-reduced-motion';\nexport default function AnimatedBeamDemo() {\n const containerRef=useRef<HTMLDivElement>(null),fromRef=useRef<HTMLDivElement>(null),toRef=useRef<HTMLDivElement>(null),reduce=useReducedMotion();\n return <section data-effect=\"animated-beam\" className=\"w-full max-w-xl text-center\"><h2 className=\"text-3xl font-semibold\">Connect the dots</h2><div ref={containerRef} className=\"relative mt-10 flex h-56 items-center justify-between px-12\"><div ref={fromRef} className=\"relative z-10 flex size-20 items-center justify-center rounded-full border bg-background font-semibold\">想法</div><div ref={toRef} className=\"relative z-10 flex size-20 items-center justify-center rounded-full border bg-background font-semibold\">界面</div><AnimatedBeam containerRef={containerRef} fromRef={fromRef} toRef={toRef} curvature={70} duration={reduce?0:2} repeat={reduce?0:Infinity} pathWidth={3} gradientStartColor=\"#f59e0b\" gradientStopColor=\"#8b5cf6\"/></div><p>真实测量两端元素，SVG曲线跟随尺寸</p></section>;\n}\n",
+    "constraints": [
+      "只是SVG连接视觉，不代表真实网络请求。reduce duration=0/repeat=0保留静态路径；ResizeObserver卸载断开。",
+      "真实本地适配：showcase/app/src/features/studio/library/sources/magicui/animated-beam-demo.tsx；按复制位置调整相对import。",
+      "保留MIT；先读目标锁与已有组件，不安装latest、不迁移框架。",
+      "仅预览/Prompt，不支持本工作台购物车或画布。"
+    ]
+  },
+  {
+    "id": "magicui/highlighter",
+    "title": "Highlighter",
+    "purpose": "用真实rough-notation SVG笔触为文字添加下划线和高亮。",
+    "category": "text",
+    "cover": "/library-covers/magicui-s03/highlighter.png",
+    "tags": [
+      "Highlighter",
+      "用真实rough-notation SVG笔触为文字添加下划线和高亮。"
+    ],
+    "files": [
+      "apps/www/registry/magicui/highlighter.tsx",
+      "apps/www/registry/example/highlighter-demo.tsx"
+    ],
+    "dependencies": [
+      {
+        "name": "react 19.3.1 / react-dom 19.3.1",
+        "usage": "当前独立客户端预览，保留目标框架。"
+      },
+      {
+        "name": "motion 12.23.12",
+        "usage": "实际motion/react闭包与生命周期。"
+      },
+      {
+        "name": "Tailwind 4.1.13",
+        "usage": "仅子文档；本批无新增registry动画CSS，编译来源所需类。"
+      },
+      {
+        "name": "rough-notation 0.5.1",
+        "usage": "Actual fixed local implementation closure; keep upstream licenses."
+      }
+    ],
+    "parameters": [
+      {
+        "name": "action",
+        "meaning": "标注模式",
+        "example": "'underline' / 'highlight'"
+      },
+      {
+        "name": "color",
+        "meaning": "笔触色",
+        "example": "'#f59e0b' / '#c4b5fd'"
+      },
+      {
+        "name": "strokeWidth",
+        "meaning": "下划线宽",
+        "example": "3"
+      },
+      {
+        "name": "animationDuration",
+        "meaning": "绘制毫秒",
+        "example": "900"
+      },
+      {
+        "name": "multiline",
+        "meaning": "允许多行",
+        "example": "true"
+      }
+    ],
+    "sampleUsage": "import { useState } from 'react';\nimport { Highlighter } from '../../vendor/magicui/highlighter';\nimport { useReducedMotion } from './use-reduced-motion';\nexport default function HighlighterDemo() {\n const reduce=useReducedMotion(),[iteration,setIteration]=useState(0);\n return <section data-effect=\"highlighter\" className=\"max-w-xl text-center\"><p key={iteration} className=\"text-4xl leading-loose\">把<Highlighter action=\"underline\" color=\"#f59e0b\" strokeWidth={3} animationDuration={reduce?0:900}>重要的事</Highlighter><br/>用<Highlighter action=\"highlight\" color=\"#c4b5fd\" animationDuration={reduce?0:900}>真实笔触</Highlighter>标记。</p><button className=\"mt-8 rounded-lg border px-5 py-3\" onClick={()=>setIteration(v=>v+1)}>重绘标记</button></section>;\n}\n",
+    "constraints": [
+      "依赖固定rough-notation0.5.1 MIT；reduce绘制0毫秒，保留最终笔触，重绘只重挂局部标注。卸载移除SVG与ResizeObserver。",
+      "真实本地适配：showcase/app/src/features/studio/library/sources/magicui/highlighter-demo.tsx；按复制位置调整相对import。",
+      "保留MIT；先读目标锁与已有组件，不安装latest、不迁移框架。",
+      "仅预览/Prompt，不支持本工作台购物车或画布。"
+    ]
+  },
+  {
+    "id": "magicui/terminal",
+    "title": "Terminal",
+    "purpose": "保留真实Terminal序列与输入动画，展示明确的本地演示输出。",
+    "category": "data",
+    "cover": "/library-covers/magicui-s03/terminal.png",
+    "tags": [
+      "Terminal",
+      "保留真实Terminal序列与输入动画，展示明确的本地演示输出。"
+    ],
+    "files": [
+      "apps/www/registry/magicui/terminal.tsx",
+      "apps/www/registry/example/terminal-demo.tsx",
+      "apps/www/lib/utils.ts"
+    ],
+    "dependencies": [
+      {
+        "name": "react 19.3.1 / react-dom 19.3.1",
+        "usage": "当前独立客户端预览，保留目标框架。"
+      },
+      {
+        "name": "motion 12.23.12",
+        "usage": "实际motion/react闭包与生命周期。"
+      },
+      {
+        "name": "clsx 2.1.1 / tailwind-merge 3.3.1",
+        "usage": "局部cn。"
+      },
+      {
+        "name": "Tailwind 4.1.13",
+        "usage": "仅子文档；本批无新增registry动画CSS，编译来源所需类。"
+      }
+    ],
+    "parameters": [
+      {
+        "name": "sequence",
+        "meaning": "按序执行子动画",
+        "example": "true"
+      },
+      {
+        "name": "startOnView",
+        "meaning": "进入视口才开始",
+        "example": "false"
+      },
+      {
+        "name": "TypingAnimation.duration",
+        "meaning": "字符毫秒",
+        "example": "75"
+      }
+    ],
+    "sampleUsage": "import { useState } from 'react';\nimport { Terminal, TypingAnimation, AnimatedSpan } from '../../vendor/magicui/terminal';\nimport { useReducedMotion } from './use-reduced-motion';\nexport default function TerminalDemo() {\n const reduce=useReducedMotion(),[iteration,setIteration]=useState(0);\n return <section data-effect=\"terminal\" className=\"w-full max-w-lg\"><Terminal key={iteration} sequence={!reduce} startOnView={false}>{reduce?[<span key=\"command\">&gt; preview --local</span>,<span key=\"result\">✓ 本地示例已准备</span>,<span key=\"notice\">未执行任何shell命令</span>]:[<TypingAnimation key=\"command\" duration={75}>&gt; preview --local</TypingAnimation>,<AnimatedSpan key=\"result\" className=\"text-emerald-600\">✓ 本地示例已准备</AnimatedSpan>,<TypingAnimation key=\"notice\" duration={75}>未执行任何shell命令</TypingAnimation>]}</Terminal><button className=\"mt-6 rounded-lg border px-5 py-3\" onClick={()=>setIteration(v=>v+1)}>重播终端演示</button></section>;\n}\n",
+    "constraints": [
+      "preview --local是演示文字，不执行shell或安装操作。reduce sequence=false直接呈现完整静态输出；不照搬上游latest安装文案。",
+      "真实本地适配：showcase/app/src/features/studio/library/sources/magicui/terminal-demo.tsx；按复制位置调整相对import。",
+      "保留MIT；先读目标锁与已有组件，不安装latest、不迁移框架。",
+      "仅预览/Prompt，不支持本工作台购物车或画布。"
+    ]
+  },
+  {
+    "id": "magicui/sparkles-text",
+    "title": "Sparkles Text",
+    "purpose": "用真实随机SVG星芒围绕标题闪烁并更新生命周期。",
+    "category": "text",
+    "cover": "/library-covers/magicui-s03/sparkles-text.png",
+    "tags": [
+      "Sparkles Text",
+      "用真实随机SVG星芒围绕标题闪烁并更新生命周期。"
+    ],
+    "files": [
+      "apps/www/registry/magicui/sparkles-text.tsx",
+      "apps/www/registry/example/sparkles-text-demo.tsx",
+      "apps/www/lib/utils.ts"
+    ],
+    "dependencies": [
+      {
+        "name": "react 19.3.1 / react-dom 19.3.1",
+        "usage": "当前独立客户端预览，保留目标框架。"
+      },
+      {
+        "name": "motion 12.23.12",
+        "usage": "实际motion/react闭包与生命周期。"
+      },
+      {
+        "name": "clsx 2.1.1 / tailwind-merge 3.3.1",
+        "usage": "局部cn。"
+      },
+      {
+        "name": "Tailwind 4.1.13",
+        "usage": "仅子文档；本批无新增registry动画CSS，编译来源所需类。"
+      }
+    ],
+    "parameters": [
+      {
+        "name": "children",
+        "meaning": "标题",
+        "example": "'Make it shine'"
+      },
+      {
+        "name": "sparklesCount",
+        "meaning": "星芒数",
+        "example": "12"
+      },
+      {
+        "name": "colors",
+        "meaning": "两种星芒颜色",
+        "example": "{ first: '#8b5cf6', second: '#ec4899' }"
+      }
+    ],
+    "sampleUsage": "import { SparklesText } from '../../vendor/magicui/sparkles-text';\nimport { useReducedMotion } from './use-reduced-motion';\nexport default function SparklesTextDemo() {\n const reduce=useReducedMotion();\n return <section data-effect=\"sparkles-text\" className=\"text-center\"><SparklesText sparklesCount={reduce?0:12} colors={{first:'#8b5cf6',second:'#ec4899'}}>Make it shine</SparklesText><p className=\"mt-8\">{reduce?'减少动态效果：保留完整标题':'真实SVG星芒随机生成与更新'}</p></section>;\n}\n",
+    "constraints": [
+      "上游sparklesCount=0仍创建100ms空转interval；本库提前返回是本地补丁，不是只传0就自动停更。在原effect保留generateStar/initializeStars/updateStars后，把调度尾段改为const frame = requestAnimationFrame(initializeStars); if (sparklesCount === 0) return () => cancelAnimationFrame(frame); const interval = setInterval(updateStars, 100); return () => { cancelAnimationFrame(frame); clearInterval(interval); }; 依赖仍为[colors.first, colors.second, sparklesCount]。reduce传0后只完成初始化静态帧，不创建interval；完整可应用diff随文。",
+      "真实本地适配：showcase/app/src/features/studio/library/sources/magicui/sparkles-text-demo.tsx；按复制位置调整相对import。",
+      "保留MIT；先读目标锁与已有组件，不安装latest、不迁移框架。",
+      "仅预览/Prompt，不支持本工作台购物车或画布。"
+    ]
+  },
+  {
+    "id": "magicui/text-animate",
+    "title": "Text Animate",
+    "purpose": "用真实逐字blurInUp变体呈现英文短句，可重播。",
+    "category": "text",
+    "cover": "/library-covers/magicui-s03/text-animate.png",
+    "tags": [
+      "Text Animate",
+      "用真实逐字blurInUp变体呈现英文短句，可重播。"
+    ],
+    "files": [
+      "apps/www/registry/magicui/text-animate.tsx",
+      "apps/www/registry/example/text-animate-demo.tsx",
+      "apps/www/lib/utils.ts"
+    ],
+    "dependencies": [
+      {
+        "name": "react 19.3.1 / react-dom 19.3.1",
+        "usage": "当前独立客户端预览，保留目标框架。"
+      },
+      {
+        "name": "motion 12.23.12",
+        "usage": "实际motion/react闭包与生命周期。"
+      },
+      {
+        "name": "clsx 2.1.1 / tailwind-merge 3.3.1",
+        "usage": "局部cn。"
+      },
+      {
+        "name": "Tailwind 4.1.13",
+        "usage": "仅子文档；本批无新增registry动画CSS，编译来源所需类。"
+      }
+    ],
+    "parameters": [
+      {
+        "name": "animation",
+        "meaning": "上游变体",
+        "example": "'blurInUp'"
+      },
+      {
+        "name": "by",
+        "meaning": "拆分单位",
+        "example": "'character'"
+      },
+      {
+        "name": "duration",
+        "meaning": "错峰跨度秒",
+        "example": "1.2"
+      },
+      {
+        "name": "startOnView",
+        "meaning": "滚入触发",
+        "example": "false"
+      },
+      {
+        "name": "once",
+        "meaning": "只播一次",
+        "example": "true"
+      }
+    ],
+    "sampleUsage": "import { useState } from 'react';\nimport { TextAnimate } from '../../vendor/magicui/text-animate';\nimport { useReducedMotion } from './use-reduced-motion';\nexport default function TextAnimateDemo() {\n const reduce=useReducedMotion(),[iteration,setIteration]=useState(0);\n return <section data-effect=\"text-animate\" className=\"text-center\"><div className=\"text-5xl font-semibold\">{reduce?<p>Ideas into interfaces</p>:<TextAnimate key={iteration} animation=\"blurInUp\" by=\"character\" duration={1.2} startOnView={false} once>Ideas into interfaces</TextAnimate>}</div><button className=\"mt-8 rounded-lg border px-5 py-3\" onClick={()=>setIteration(v=>v+1)}>重播逐字显现</button></section>;\n}\n",
+    "constraints": [
+      "reduce呈现完整静态文本，不创建逐字动画；normal保留上游sr-only与aria-label。组合emoji需自行确认UTF-16分段效果。",
+      "真实本地适配：showcase/app/src/features/studio/library/sources/magicui/text-animate-demo.tsx；按复制位置调整相对import。",
+      "保留MIT；先读目标锁与已有组件，不安装latest、不迁移框架。",
+      "仅预览/Prompt，不支持本工作台购物车或画布。"
+    ]
+  },
+  {
+    "id": "magicui/text-reveal",
+    "title": "Text Reveal",
+    "purpose": "按真实滚动进度逐词揭示中文短句。",
+    "category": "text",
+    "cover": "/library-covers/magicui-s03/text-reveal.png",
+    "tags": [
+      "Text Reveal",
+      "按真实滚动进度逐词揭示中文短句。"
+    ],
+    "files": [
+      "apps/www/registry/magicui/text-reveal.tsx",
+      "apps/www/registry/example/text-reveal-demo.tsx",
+      "apps/www/lib/utils.ts"
+    ],
+    "dependencies": [
+      {
+        "name": "react 19.3.1 / react-dom 19.3.1",
+        "usage": "当前独立客户端预览，保留目标框架。"
+      },
+      {
+        "name": "motion 12.23.12",
+        "usage": "实际motion/react闭包与生命周期。"
+      },
+      {
+        "name": "clsx 2.1.1 / tailwind-merge 3.3.1",
+        "usage": "局部cn。"
+      },
+      {
+        "name": "Tailwind 4.1.13",
+        "usage": "仅子文档；本批无新增registry动画CSS，编译来源所需类。"
+      }
+    ],
+    "parameters": [
+      {
+        "name": "children",
+        "meaning": "空格分词的文本",
+        "example": "'每一步 都让 想法 更加 清晰'"
+      },
+      {
+        "name": "className",
+        "meaning": "可覆盖长区块类",
+        "example": "undefined"
+      }
+    ],
+    "sampleUsage": "import { TextReveal } from '../../vendor/magicui/text-reveal';\nimport { useReducedMotion } from './use-reduced-motion';\nexport default function TextRevealDemo() {\n const reduce=useReducedMotion();\n return <section data-effect=\"text-reveal\" className=\"w-full self-start\">{reduce?<p className=\"mx-auto max-w-xl p-12 text-4xl font-bold\">每一步 都让 想法 更加 清晰</p>:<TextReveal>每一步 都让 想法 更加 清晰</TextReveal>}<p className=\"py-12 text-center\">真实滚动揭示 · 不替换宿主滚动</p></section>;\n}\n",
+    "constraints": [
+      "本库锁定组合React19.3.1、motion12.23.12与长滚动场景实测前词回淡，采用本地JS clamp补丁；未在独立环境证明所有Motion12版本都有该根因。替换Word内原useTransform(progress, range, [0,1])为const opacity = useTransform(() => Math.max(0, Math.min(1, (progress.get() - range[0]) / (range[1] - range[0]))))；range[1] > range[0]，本例每词start=i/words.length、end=start+1/words.length，非空words才能构造该区间。完整patch随文。保留空格分词，目标页面需真实长滚动容器；demo reduce直接完整文字，不强迫滚动才能读。",
+      "真实本地适配：showcase/app/src/features/studio/library/sources/magicui/text-reveal-demo.tsx；按复制位置调整相对import。",
+      "保留MIT；先读目标锁与已有组件，不安装latest、不迁移框架。",
+      "仅预览/Prompt，不支持本工作台购物车或画布。"
+    ]
+  },
+  {
+    "id": "magicui/dia-text-reveal",
+    "title": "Dia Text Reveal",
+    "purpose": "真实motion彩色梯度带扫过文字，最终留下完整标题。",
+    "category": "text",
+    "cover": "/library-covers/magicui-s03/dia-text-reveal.png",
+    "tags": [
+      "Dia Text Reveal",
+      "真实motion彩色梯度带扫过文字，最终留下完整标题。"
+    ],
+    "files": [
+      "apps/www/registry/magicui/dia-text-reveal.tsx",
+      "apps/www/registry/example/dia-text-reveal-demo.tsx",
+      "apps/www/lib/utils.ts"
+    ],
+    "dependencies": [
+      {
+        "name": "react 19.3.1 / react-dom 19.3.1",
+        "usage": "当前独立客户端预览，保留目标框架。"
+      },
+      {
+        "name": "motion 12.23.12",
+        "usage": "实际motion/react闭包与生命周期。"
+      },
+      {
+        "name": "clsx 2.1.1 / tailwind-merge 3.3.1",
+        "usage": "局部cn。"
+      },
+      {
+        "name": "Tailwind 4.1.13",
+        "usage": "仅子文档；本批无新增registry动画CSS，编译来源所需类。"
+      }
+    ],
+    "parameters": [
+      {
+        "name": "text",
+        "meaning": "揭示文本",
+        "example": "'Reveal the idea'"
+      },
+      {
+        "name": "colors",
+        "meaning": "色带数组",
+        "example": "['#A97CF8','#F38CB8','#FDCC92']"
+      },
+      {
+        "name": "duration",
+        "meaning": "扫过秒数",
+        "example": "2"
+      },
+      {
+        "name": "textColor",
+        "meaning": "局部文字颜色变量",
+        "example": "'var(--effect-foreground)'"
+      },
+      {
+        "name": "startOnView",
+        "meaning": "等待入视口",
+        "example": "false"
+      },
+      {
+        "name": "repeat",
+        "meaning": "重复",
+        "example": "false"
+      }
+    ],
+    "sampleUsage": "import { useState } from 'react';\nimport { DiaTextReveal } from '../../vendor/magicui/dia-text-reveal';\nexport default function DiaTextRevealDemo() {\n const [iteration,setIteration]=useState(0);\n return <section data-effect=\"dia-text-reveal\" className=\"text-center\"><div className=\"text-5xl font-semibold\"><DiaTextReveal key={iteration} text=\"Reveal the idea\" colors={['#A97CF8','#F38CB8','#FDCC92']} duration={2} textColor=\"var(--effect-foreground)\" startOnView={false}/></div><button className=\"mt-8 rounded-lg border px-5 py-3\" onClick={()=>setIteration(v=>v+1)}>重播彩带揭示</button></section>;\n}\n",
+    "constraints": [
+      "示例startOnView=false需本地补丁：上游effect直接依赖isInView，首次入视口变化可能清理已开始的动画，默认once=true再阻止播放。本库在组件体定义const shouldPlay = !startOnView || isInView；播放effect内先处理prefersReducedMotion，再if (!shouldPlay) return；保留once/hasPlayedRef门槛、playRef调用及stopRef/clearTimeout清理；effect依赖改为[shouldPlay, once, prefersReducedMotion, sweepPos]，不要再直接依赖isInView/startOnView。完整统一diff随文提供。颜色var(--effect-foreground)是本地示例变量，目标须定义自己的前景色变量或传具体色值；上游原生reduce静态文字保留。本例只验证单句与key重挂重播，不承诺多文本轮换。",
+      "真实本地适配：showcase/app/src/features/studio/library/sources/magicui/dia-text-reveal-demo.tsx；按复制位置调整相对import。",
+      "保留MIT；先读目标锁与已有组件，不安装latest、不迁移框架。",
+      "仅预览/Prompt，不支持本工作台购物车或画布。"
+    ]
+  },
+  {
+    "id": "magicui/scroll-based-velocity",
+    "title": "Scroll Based Velocity",
+    "purpose": "真实双行反向循环文字根据滚动速度改变移动方向与速率。",
+    "category": "text",
+    "cover": "/library-covers/magicui-s03/scroll-based-velocity.png",
+    "tags": [
+      "Scroll Based Velocity",
+      "真实双行反向循环文字根据滚动速度改变移动方向与速率。"
+    ],
+    "files": [
+      "apps/www/registry/magicui/scroll-based-velocity.tsx",
+      "apps/www/registry/example/scroll-based-velocity-demo.tsx",
+      "apps/www/lib/utils.ts"
+    ],
+    "dependencies": [
+      {
+        "name": "react 19.3.1 / react-dom 19.3.1",
+        "usage": "当前独立客户端预览，保留目标框架。"
+      },
+      {
+        "name": "motion 12.23.12",
+        "usage": "实际motion/react闭包与生命周期。"
+      },
+      {
+        "name": "clsx 2.1.1 / tailwind-merge 3.3.1",
+        "usage": "局部cn。"
+      },
+      {
+        "name": "Tailwind 4.1.13",
+        "usage": "仅子文档；本批无新增registry动画CSS，编译来源所需类。"
+      }
+    ],
+    "parameters": [
+      {
+        "name": "baseVelocity",
+        "meaning": "基础百分比每秒",
+        "example": "16"
+      },
+      {
+        "name": "direction",
+        "meaning": "两行相反方向",
+        "example": "1 / -1"
+      },
+      {
+        "name": "scrollReactivity",
+        "meaning": "响应滚动速度",
+        "example": "true"
+      }
+    ],
+    "sampleUsage": "import { ScrollVelocityContainer, ScrollVelocityRow } from '../../vendor/magicui/scroll-based-velocity';\nimport { useReducedMotion } from './use-reduced-motion';\nexport default function ScrollBasedVelocityDemo() {\n const reduce=useReducedMotion();\n return <section data-effect=\"scroll-based-velocity\" className=\"w-full min-w-0 max-w-full self-start overflow-hidden\"><div className=\"flex h-[480px] flex-col items-center justify-center gap-8 overflow-hidden\"><h2 className=\"text-center text-sm tracking-widest\">SCROLL TO CHANGE THE PACE</h2>{reduce?<p className=\"text-4xl font-semibold\">Design · Build · Share</p>:<ScrollVelocityContainer className=\"text-5xl font-semibold\"><ScrollVelocityRow baseVelocity={16} direction={1}><span className=\"px-6\">Design · Build · Share</span></ScrollVelocityRow><ScrollVelocityRow baseVelocity={16} direction={-1}><span className=\"px-6\">Ideas into interfaces</span></ScrollVelocityRow></ScrollVelocityContainer>}</div><div className=\"mx-auto flex h-[1000px] max-w-lg flex-col justify-center rounded-2xl border p-10\"><h2 className=\"text-3xl font-semibold\">继续滚动</h2><p className=\"mt-6\">移动速度会影响上方文字的方向与速度；减少动态效果时保留静态文字。</p></div></section>;\n}\n",
+    "constraints": [
+      "上游reduce只降低反应但仍跑RAF；本地reduce不挂载循环，显示完整静态行。normal通过真实长iframe文档产生速度，不模拟滚动返回值。",
+      "真实本地适配：showcase/app/src/features/studio/library/sources/magicui/scroll-based-velocity-demo.tsx；按复制位置调整相对import。",
+      "保留MIT；先读目标锁与已有组件，不安装latest、不迁移框架。",
+      "仅预览/Prompt，不支持本工作台购物车或画布。"
+    ]
+  }
+]
