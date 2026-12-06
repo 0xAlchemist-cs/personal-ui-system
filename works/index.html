@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>作品选集 · Personal UI System</title>
+<style>
+  :root { color-scheme: light; background: #f4f0e7; color: #211d18; font-family: system-ui, "Microsoft YaHei", sans-serif; }
+  * { box-sizing: border-box; }
+  body { max-width: 1040px; margin: 0 auto; padding: 28px clamp(18px,5vw,58px) 54px; }
+  header { padding-top: 10px; border-top: 3px solid; margin-bottom: 32px; }
+  .imprint, .number { font: 700 .76rem/1.4 ui-monospace, monospace; letter-spacing: .16em; color: #803b29; text-transform: uppercase; }
+  h1, h2 { font-family: "Songti SC", "Noto Serif SC", SimSun, serif; }
+  h1 { margin: .22em 0 .18em; font-size: clamp(2.55rem, 8vw, 5rem); letter-spacing: -.055em; line-height: 1.12; }
+  header p { margin: .55em 0; }
+  .contents { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); column-gap: 28px; row-gap: 26px; }
+  article { border-top: 1px solid #bfb5a6; padding-top: 14px; }
+  .plate { display:block; overflow:hidden; background: #e8e1d2; }
+  .plate img { display:block; width:100%; aspect-ratio:8/5; object-fit:contain; }
+  h2 { margin:.65em 0 .18em; font-size:clamp(1.35rem, 3.2vw, 1.85rem); }
+  h2 span { vertical-align: middle; margin-right: .55em; }
+  article p { margin:.25em 0; color:#50463a; line-height:1.55; }
+  a { color:#803b29; text-underline-offset:.25em; }
+  a:focus-visible { outline: 2px solid #803b29; outline-offset: 4px; }
+  .open { display:inline-flex; align-items:center; min-height:44px; font-weight:650; }
+  footer { margin-top:32px; padding-top:16px; border-top:1px solid #bfb5a6; color:#50463a; font-size:.9rem; }
+  @media (max-width:620px) { .contents { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<header>
+  <p class="imprint">Personal UI System / Selected works</p>
+  <h1>作品选集</h1>
+  <p>阅读、回忆、日影与停顿。四件作品，点开即可体验。</p>
+</header>
+<main class="contents" aria-label="四件作品">
+  <article>
+    <div class="plate"><img src="ui-notes/screens/r1-index-1440.png" alt="暖纸版刊物索引，两篇文章同权"></div>
+    <h2><span class="number">01</span>界面实践手记</h2>
+    <p>读一篇，再从原条目回来。</p>
+    <a class="open" href="ui-notes/index.html" aria-label="打开界面实践手记">打开作品 ↗</a>
+  </article>
+  <article>
+    <div class="plate"><img src="memory-darkroom/screens/desktop-opening.png" alt="75% 的主观估计与实际作答 sword"></div>
+    <h2><span class="number">02</span>记忆显影室</h2>
+    <p>保留 A，换一张 B，查回两次作答。</p>
+    <a class="open" href="memory-darkroom/index.html" aria-label="打开记忆显影室">打开作品 ↗</a>
+  </article>
+  <article>
+    <div class="plate"><img src="moving-shade/screens/desktop.png" alt="18 时的建筑投影印面"></div>
+    <h2><span class="number">03</span>会移动的阴凉</h2>
+    <p>固定脚下的点，在 13:00 和 18:00 之间换印。</p>
+    <a class="open" href="moving-shade/index.html" aria-label="打开会移动的阴凉">打开作品 ↗</a>
+  </article>
+  <article>
+    <div class="plate"><img src="pause-has-shape/evidence/desktop-fold.png" alt="折白定稿，三段字之间夹有两处可操作空白"></div>
+    <h2><span class="number">04</span>停顿有形</h2>
+    <p>按住一处空白，把改过的谱交给另一个人。</p>
+    <a class="open" href="pause-has-shape/index.html" aria-label="打开停顿有形">打开作品 ↗</a>
+  </article>
+</main>
+<footer>作品在本机运行。查阅外部原始出处时才需要联网。</footer>
+</body>
+</html>

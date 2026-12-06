@@ -1,0 +1,8 @@
+Proof Serif Bold is a 134-code-point WOFF2 subset of Source Han Serif CN Bold
+2.003R, renamed for this edition. Original font copyright 2017–2024 Adobe,
+with Reserved Font Name “Source”. Licensed under SIL Open Font License 1.1;
+the upstream license text is included in OFL.txt.
+
+Original font:
+https://github.com/adobe-fonts/source-han-serif/releases/tag/2.003R
+https://raw.githubusercontent.com/adobe-fonts/source-han-serif/2.003R/SubsetOTF/CN/SourceHanSerifCN-Bold.otf

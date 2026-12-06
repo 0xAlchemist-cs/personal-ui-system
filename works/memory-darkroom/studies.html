@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>三张试版 · 记忆显影室</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#e9e9f0;color:#161622;font:16px/1.6 "Microsoft YaHei","PingFang SC",sans-serif}
+  main{max-width:1440px;margin:auto;padding:40px clamp(18px,4vw,64px)}
+  header{border-top:3px solid;padding-top:8px}
+  h1{font-size:clamp(36px,6vw,88px);line-height:1.1;margin:28px 0 12px;letter-spacing:-.06em}
+  h2{font-size:25px;margin:15px 0 4px}
+  p{margin:0 0 1em}
+  small,.mono{font:700 13px/1.4 Consolas,monospace;letter-spacing:.04em}
+  .plates{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:30px}
+  figure{margin:0;height:270px}
+  .over{background:#191825;color:#fff;padding:22px;display:grid;align-content:center;}
+  .over strong{font:800 clamp(52px,6.6vw,98px)/.84 "Arial Black",sans-serif;letter-spacing:-.08em}
+  .over strong+strong{color:#ff895f;margin:-.11em 0 .1em .1em}
+  .over small{margin-top:10px}
+  .plate{background:#e2d7ff;padding:24px 18px;display:grid;align-content:center;gap:18px;color:#191825}
+  .plate b{font-size:25px}
+  .plate .chips{display:grid;grid-template-columns:repeat(5,1fr);font:700 13px/1.15 Consolas,monospace}
+  .plate .chips span{padding:10px 0;text-align:center;border:1px solid #736391;margin:-1px 0 0 -1px}
+  .plate .chips span:nth-child(5){background:#191825;color:#fff}
+  .time{background:#ffc693;padding:20px 14px;display:grid;align-content:center;}
+  .time svg{width:100%;height:174px;margin:auto;display:block}
+  footer{border-top:1px solid;margin-top:16px;padding-top:8px}
+  @media(max-width:950px){.plates{grid-template-columns:1fr;gap:26px}.over strong{font-size:80px}.time svg{max-width:390px;margin:auto}}
+</style>
+<main>
+  <header><small>记忆显影室 / STUDIES 01—03</small></header>
+  <h1>同一词，三张试版</h1>
+  <p>NYU OMNI Release 1 · A 组 · <i lang="lt">kreida</i> 的实际记录。下列画幅只试叙事和编码。</p>
+  <div class="plates">
+    <article>
+      <figure class="over" aria-label="第4行的主观预估75%和实际作答sword局部套印">
+        <small>01 / 主观预估</small>
+        <strong>75%</strong>
+        <strong lang="en">sword</strong>
+        <small>02 / 实际作答 · #004</small>
+      </figure>
+      <h2>01　错位套印</h2>
+      <p>一句话不说，两个大字面先争夺同一块画布。下一幕翻面读目标 <span lang="en">chalk</span>，再看其他曝光。</p>
+    </article>
+    <article>
+      <figure class="plate" aria-label="第4和544行同为75%，一个未答对，一个答对；标本排版抽样">
+        <small>CONTACT STRIP / KREIDA</small>
+        <b>同为 75%，结果不同</b>
+        <div class="chips" aria-hidden="true"><span>×<br>42%</span><span>●<br>49%</span><span>×<br>50%</span><span>●<br>50%</span><span>×<br>75%</span><span>●<br>75%</span><span>×<br>82%</span><span>●<br>89%</span><span>×<br>100%</span><span>●<br>100%</span></div>
+        <small>× 未答对　● 答对<br>按估计排序 · 20 条中的相邻 10 条</small>
+      </figure>
+      <h2>02　接触印样</h2>
+      <p>每格都是可放大、可退回的一条原行；同估计值紧邻，保留答对与未答对两类形状。箭头键可逐张读。</p>
+    </article>
+    <article>
+      <figure class="time">
+        <svg viewBox="0 0 300 180" role="img" aria-label="三条实际记录定位于第五次学习到测试的分钟轴：第229行16.20分钟、第4行21.22分钟、第544行32.87分钟">
+          <path d="M18 144H278 M18 140v8 M83 140v8 M148 140v8 M213 140v8 M278 140v8" fill="none" stroke="#191825"/>
+          <path d="M34 144V100 M99 144V70 M250 144V43" fill="none" stroke="#191825" stroke-dasharray="3 3"/>
+          <circle cx="250" cy="43" r="5" fill="#191825"/>
+          <path d="M30 96l8 8m0-8l-8 8m65-38l8 8m0-8l-8 8" stroke="#191825" stroke-width="2"/>
+          <g fill="#191825" font-size="12" font-family="Consolas,monospace">
+            <text x="25" y="88">#229</text><text x="88" y="58">#004</text><text x="230" y="29">#544</text>
+            <text x="8" y="166">15</text><text x="74" y="166">20</text><text x="139" y="166">25</text><text x="205" y="166">30</text><text x="260" y="166">35m</text>
+          </g>
+        </svg>
+        <small>第五次学习 → 测试 / 3 条样本<br>竖向错开仅用于避让</small>
+      </figure>
+      <h2>03　间隔考古</h2>
+      <p>把记录放在同一把分钟尺上，在稀疏远端留下第 544 行。读者可以沿横轴追踪间隔，而非播放一段想象的记忆过程。</p>
+    </article>
+  </div>
+  <footer><a href="data/SOURCE.md">数据底本与口径</a></footer>
+</main>
+</html>

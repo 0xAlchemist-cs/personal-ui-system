@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>一次独立复用，为什么先不发包 · 界面实践手记</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="shell running">
+    <p class="wordmark">界面实践手记</p>
+    <a class="return" href="index.html#a-snapshot"><span aria-hidden="true">←</span> 返回索引</a>
+  </header>
+  <main class="shell">
+    <article class="grid story">
+      <header class="story-head grid">
+        <p class="story-meta"><span class="folio">02</span><span>分发决策</span><time datetime="2026-10-24">2026.10.24</time></p>
+        <h1><span class="title-clause">一次独立复用，</span>为什么先不发包</h1>
+      </header>
+      <div class="prose">
+        <p class="lede">先沿用闭合快照，不发 npm 包。一个独立消费者用 16 项固定快照完成了安装、构建和页面验收；没有第二个消费者，也没有明确的发布目标。</p>
+
+        <section>
+          <h2>一次接入，走到了哪一步</h2>
+          <p>试点要回答的是：离开来源仓库，这个项目能不能独立站住？2026-10-24 的收口沿着三步核对。</p>
+          <dl class="record">
+            <div><dt>固定来源</dt><dd>只取系统 0.1.0（<code>1618484</code>）的 16 项文件。11 项原样保留，5 项局部改写；Token 值和两个主题模块的逻辑不变。</dd></div>
+            <div><dt>独立验收</dt><dd>在全新检出、空 <code>node_modules</code> 和独立 <code>.git</code> 下安装并构建，锁文件不变。再走三种视口的页面与键盘操作，包括错误、成功和禁用状态。</dd></div>
+            <div><dt>收口复核</dt><dd>对照上一轮留下的逐文件校验、日志和截图，确认 Gate 03 通过。这次复核没有重新安装、构建或运行浏览器。</dd></div>
+          </dl>
+          <p class="record-detail">五项改写是修历史链接、换预设入口、裁剪 Skill 范围，以及重定位两份测试的 JSON 导入。原始、语义、预设三份 JSON 随解析器和 Ant Design 适配器一同迁入，保留 68 个原始键、47 个语义键和 8 个预设覆盖。消费者另写了本地的 Provider、CSS 变量入口和页面样式。</p>
+          <p>原始验收留有七份成功命令日志和 14 张截图：375、768、1440px 三档视口查状态，原生 200% 缩放下 CSS 视口减半且无横溢。路径扫描覆盖 33 个跟踪文件和 157 条锁文件条目，没有路径指回本机来源。</p>
+        </section>
+
+        <section>
+          <h2>为什么是快照，不是包</h2>
+          <p>快照的手动成本很具体：每次接入都要选栈、选预设、挑最小文件集，再核对链接裁剪和局部覆盖，记录来源对象和哈希。打包看起来能省掉一些步骤，但只有一个独立消费者时，还没有明确的 npm/Registry 发布目标。</p>
+          <p>代码已在 GitHub 公开并采用 MIT 授权。此次决定继续用闭合快照，不新增公共包、Registry 或自建 MCP。解析器、适配器和契约测试已有一次复用证据，留在原处作为候选，不自动移入公共目录或标记为已批准。</p>
+          <p>复用指南写下了升级和回退路径：记下当前提交和清单，选定完整的目标提交，评估语义差异，通过干净安装与页面验收才采纳；失败就退回最后验收的提交。这次只记录流程，尚未演练升级回退。</p>
+        </section>
+
+        <section>
+          <h2>什么时候重开这个决定</h2>
+          <p>第二个实际接入，或者多次升级确认了同样的重复步骤，再评估最小的复制辅助；有明确的发布目标，再谈公共包。Showcase 是来源的验证场，不算第二个独立消费者。</p>
+          <p>这里成立的是一个消费者、一次固定复用、一条 React/Ant Design 接入路径。没有测过节省了多少工时，也没有验收跨框架兼容或生产服务。先不发包，是把重开分发决定的条件提前写下来。</p>
+        </section>
+
+        <aside class="reference" aria-labelledby="source-label">
+          <h2 id="source-label">原始记录</h2>
+          <p><a href="https://github.com/0xAlchemist-cs/personal-ui-system/blob/v0.1.0/docs/records/2026-10-24-p03-t4-closeout.md">P03-T4 · 消费者试点收口与演进决策 <span aria-hidden="true">↗</span></a><span class="online">需联网</span></p>
+        </aside>
+        <nav class="end-nav" aria-label="文末导航">
+          <a class="other" href="8px.html"><span class="nav-label">另一篇手记 · 01 <span aria-hidden="true">→</span></span><span class="other-title">键盘焦点到了，按钮却只露出 <span class="measure-token">8px</span></span></a>
+          <a class="return" href="index.html#a-snapshot"><span aria-hidden="true">←</span> 返回索引</a>
+        </nav>
+      </div>
+    </article>
+  </main>
+</body>
+</html>

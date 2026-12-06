@@ -1,5 +1,7 @@
 # Phase 05 RC3 — UI Studio 公开候选
 
+> 这是 Phase 05 发布前的候选档案。正式成果已随 [v0.1.0](https://github.com/0xAlchemist-cs/personal-ui-system/releases/tag/v0.1.0) 发布；文中的候选和待办描述当时的状态。
+
 这个分支是从已公开的 `main` 组装的源码快照。不包含本地 5193 项目库、历史诊断、缓存、构建产物或其他工作分支的提交历史。日常项目、已安装快捷方式及 5193 服务不随源码提交变化。
 
 ## 安装和验证

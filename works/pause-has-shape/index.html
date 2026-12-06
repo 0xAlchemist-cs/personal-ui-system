@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>停顿有形 · 折白</title>
+<link rel="stylesheet" href="impression.css">
+<link rel="stylesheet" href="work.css">
+<script src="score.js" defer></script>
+<script src="work.js" defer></script>
+</head>
+<body>
+<main class="folio">
+  <header class="mast">
+    <span class="imprint"><span class="imprint-mark" aria-hidden="true"></span> 停顿有形</span>
+    <span class="edition">排印试版 <span aria-hidden="true">/</span> 01</span>
+    <button class="sound" type="button" id="sound" aria-pressed="false"><span aria-hidden="true" class="sound-mark"></span> 声音<span id="sound-state">关</span></button>
+  </header>
+  <div class="spread">
+    <aside class="intro">
+      <p class="kicker"><i aria-hidden="true">✳</i> 一句话，两处可演奏的空白</p>
+      <h1>折白<span aria-hidden="true">。</span></h1>
+      <p class="invitation" id="gesture-hint">按住版上的空白，松手落下下一字。</p>
+      <div class="readings" aria-label="两种等长读法">
+        <p class="reading-label">把长顿放在 <span>两读均 <span id="pair-duration"></span> 秒</span></p>
+        <button id="reading-first" class="reading" type="button"><small>01</small><span>「风停了，」之后</span><span aria-hidden="true">▷</span></button>
+        <button id="reading-second" class="reading" type="button"><small>02</small><span>「动。」之前</span><span aria-hidden="true">▷</span></button>
+      </div>
+      <p class="keys"><kbd>空格</kbd> 按住演奏 <span aria-hidden="true">/</span> <a href="#score">直接填时值 ↓</a></p>
+    </aside>
+    <section class="plate" id="plate" aria-label="风停了，纸还在动。演奏版">
+      <div class="plate-top" aria-hidden="true"><span>字与空白</span><span><b>01</b> / 活版</span></div>
+      <div class="lines">
+        <div class="phrase phrase-wind" data-line="0" aria-hidden="true"></div>
+        <button class="gap" id="gap-0" type="button" aria-describedby="gesture-hint" aria-keyshortcuts="Space Enter">
+          <span class="gap-inner" aria-hidden="true"><span class="gap-index">I <small>按住</small></span><span class="gap-rule"></span><span class="gap-time"></span></span>
+        </button>
+        <div class="phrase phrase-paper" data-line="1" aria-hidden="true"></div>
+        <button class="gap" id="gap-1" type="button" aria-describedby="gesture-hint" aria-keyshortcuts="Space Enter">
+          <span class="gap-inner" aria-hidden="true"><span class="gap-index">II <small>按住</small></span><span class="gap-rule"></span><span class="gap-time"></span></span>
+        </button>
+        <div class="phrase phrase-move" data-line="2" aria-hidden="true"></div>
+      </div>
+      <footer class="plate-foot"><span id="plate-note">从上往下读，空白也占一拍。</span><button id="plate-stop" type="button" hidden>■ 停止</button><span aria-hidden="true">＋</span></footer>
+    </section>
+  </div>
+  <section class="score" id="score" aria-labelledby="score-title">
+    <div class="score-head">
+      <div><div class="kicker">留存 / 01</div><h2 id="score-title">留白谱 <small id="total"></small></h2></div>
+      <div class="actions">
+        <button class="plain-button" type="button" id="undo" disabled>撤销</button>
+        <button class="plain-button replay" type="button" id="replay"><span aria-hidden="true">▷</span> 复演此谱</button>
+        <button class="plain-button stop" type="button" id="stop" aria-keyshortcuts="Escape" disabled><span aria-hidden="true">■</span> 停止</button>
+      </div>
+    </div>
+    <div class="score-line" aria-label="句子和两处空白时值">
+      <span class="score-text"></span>
+      <div class="rest"><label for="rest-0"><b>I</b> 句逗后</label><div class="rest-control"><input id="rest-0" type="text" inputmode="decimal" required aria-describedby="score-rule"><span aria-hidden="true">s</span></div></div>
+      <span class="score-text"></span>
+      <div class="rest"><label for="rest-1"><b>II</b> 动字前</label><div class="rest-control"><input id="rest-1" type="text" inputmode="decimal" required aria-describedby="score-rule"><span aria-hidden="true">s</span></div></div>
+      <span class="score-text"></span>
+    </div>
+    <p id="score-rule">时值单位为秒。填 0.10–4.00，步长 0.05；按住的结果也按此刻度写谱。回车或离开输入框即落谱。</p>
+    <p id="status" class="status" role="status" aria-live="polite"></p>
+    <details class="exchange">
+      <summary>传接短谱</summary>
+      <p>把这行谱交给另一人。收到谱时，替换下方内容再点「收谱」。</p>
+      <div class="exchange-line">
+        <input type="text" id="code" aria-label="可复制或粘贴的短谱" spellcheck="false" autocomplete="off" maxlength="90">
+        <button class="plain-button" id="select" type="button">选中短谱</button>
+        <button class="plain-button" id="receive" type="button">收谱</button>
+      </div>
+      <p id="exchange-status" role="status"></p>
+    </details>
+  </section>
+  <footer class="colophon"><span>试版 01 · 折白</span><a href="studies.html">看两个试版 ↗</a></footer>
+</main>
+</body>
+</html>

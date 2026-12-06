@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="720" viewBox="0 0 1120 720" role="img">
+<rect width="100%" height="100%" fill="#efebe0"/>
+<style>text{font-family:Georgia,'Songti SC',SimSun,serif} .meta{font:14px Consolas,monospace;letter-spacing:2px}</style>
+
+<title>剖面 · A 点沿光线回到字模</title>
+<text x="50" y="57" class="meta" fill="#963320">STUDY 03 / SOLAR CUT</text>
+<text x="46" y="135" font-size="70" fill="#282521">沿一束光剖开街区</text>
+<line x1="180" y1="520" x2="831" y2="520" stroke="#282521"/>
+<rect x="741.76" y="347.42" width="78.26" height="172.58" fill="#d1cabb" stroke="#282521"/><rect x="512.47" y="252.45" width="112.28" height="267.55" fill="#9f3d29" stroke="#282521"/>
+<line x1="180" y1="520" x2="831" y2="208.34" stroke="#282521" stroke-dasharray="7 6" stroke-width="2"/>
+<circle cx="180" cy="520" r="8" fill="#282521"/>
+<circle cx="512.47" cy="360.83" r="8" fill="#efebe0" stroke="#282521" stroke-width="2"/>
+<text x="172" y="553" class="meta" fill="#282521">A</text>
+<text x="372.5" y="231" class="meta" fill="#963320">BIN 1022565 / 127.4 m</text>
+<text x="50" y="628" font-size="19" fill="#282521">平地立柱模型 · 横向距离与垂直高度等尺度；建筑交面取自 A 点通往太阳的地面方向。</text>
+<text x="50" y="668" class="meta" fill="#963320">2026-06-21 / 18:00 EDT / 高度角 25.6°</text></svg>

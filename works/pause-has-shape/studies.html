@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>停顿有形 · 两个试版</title>
+<link rel="stylesheet" href="impression.css">
+<link rel="stylesheet" href="work.css">
+<link rel="stylesheet" href="studies.css">
+<script src="score.js" defer></script>
+<script src="studies.js" defer></script>
+</head>
+<body>
+<main class="folio proofs">
+  <header class="mast"><span class="imprint"><span class="imprint-mark" aria-hidden="true"></span> 停顿有形</span><span class="edition">排印试版 / 01</span><a class="back" href="index.html">回折白 ↗</a></header>
+  <header class="proof-intro">
+    <div>
+      <p class="kicker">两案并置 / 无声切片</p>
+      <h1>两种空白</h1>
+      <p>在「纸」还没落下时，上一段留在纸上，还是退到暗处？</p>
+    </div>
+    <div class="proof-actions">
+      <button class="plain-button replay" id="both" type="button">▷ 同时试放</button>
+      <button class="plain-button" id="freeze" type="button">定格于 1.20 s</button>
+      <p id="proof-time" role="status">定格 / 1.20 s</p>
+    </div>
+  </header>
+  <div class="proof-grid">
+    <figure id="fold">
+      <figcaption><h2>折白</h2><span>01 / 拉开版上的距离</span></figcaption>
+      <div class="sample fold">
+        <div class="lab-track" aria-hidden="true"></div>
+        <div class="fold-line f0"></div><div class="fold-bracket b0"></div>
+        <div class="fold-line f1"></div><div class="fold-bracket b1"></div>
+        <div class="fold-line f2"></div>
+      </div>
+      <p class="proof-caption">写过的字不离版；空白有长度，松手后的字才落在纸上。</p>
+      <a class="proof-link" href="index.html">打开折白 ↗</a>
+    </figure>
+    <figure id="splice">
+      <figcaption><h2>暗片</h2><span>02 / 切开前后的画面</span></figcaption>
+      <div class="sample splice">
+        <div class="projector"><p id="projected"></p></div>
+        <div class="splice-tag"><span>01 / 片门</span><span id="frame-label"></span></div>
+      </div>
+      <p class="proof-caption">整段随切点更换；空白时画面全暗，静帧下的接触印记录暗格。</p>
+      <div class="contact" aria-label="暗片静态接触印"></div>
+    </figure>
+  </div>
+  <footer class="colophon"><span>风停了，纸还在动。</span><span id="fixed"></span></footer>
+</main>
+</body>
+</html>

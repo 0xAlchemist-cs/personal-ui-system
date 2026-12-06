@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#edecf2">
+  <title>记忆显影室｜同一个词的二十张底片</title>
+  <link rel="stylesheet" href="darkroom.css">
+  <script src="data/observations.js" defer></script>
+  <script src="darkroom.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">跳到作品</a>
+  <header class="mast wrap">
+    <a class="signature" href="#main"><i aria-hidden="true">◩</i><span>记忆显影室<small lang="en">MEMORY DARKROOM</small></span></a>
+    <nav aria-label="作品索引">
+      <a href="#sources">数据来源</a>
+      <a href="#sheet-title">同词印样</a>
+    </nav>
+  </header>
+
+  <main id="main" class="wrap" tabindex="-1">
+    <section class="opening" aria-labelledby="title">
+      <div class="cover-heading">
+        <div>
+          <p class="eyebrow"><span class="section-no">01</span> 单条记录 <span class="eyebrow-divider">/</span> <span class="latin" lang="en">SINGLE EXPOSURE</span></p>
+          <h1 id="title">记忆显影室<span aria-hidden="true">.</span></h1>
+        </div>
+        <p class="cover-lead">同一个词，二十张底片。<br>先看其中一张。</p>
+      </div>
+
+      <div class="exposure">
+        <div class="exposure-top">
+          <span><span class="prefix">提示词</span> <b lang="lt">kreida</b></span>
+          <a href="#entry" id="opening-evidence"><span>原 CSV</span> <b><i class="corner" aria-hidden="true"></i> #004 ↘</b></a>
+        </div>
+        <div class="exposure-image">
+          <div class="before">
+            <div class="frame-label"><span>主观估计</span><span class="latin" lang="en">EST.</span></div>
+            <span class="estimate" id="opening-estimate">75<span>%</span></span>
+            <div class="meter" aria-hidden="true">
+              <div class="meter-track"><i></i></div>
+              <div class="meter-labels"><span>0</span><span>25</span><span>50</span><span>75</span><span>100</span></div>
+            </div>
+            <p>估计稍后能回忆出配对词</p>
+          </div>
+          <div class="after">
+            <div class="frame-label"><span>实际作答</span><span class="latin" lang="en">RECALL</span></div>
+            <span class="response" id="opening-response" lang="en">sword</span>
+            <div class="verdict"><span class="glyph cross" aria-hidden="true"></span><span>未答对</span></div>
+            <p>目标词 <b lang="en" id="opening-answer">chalk</b></p>
+          </div>
+        </div>
+      </div>
+      <div class="opening-foot">
+        <p><span class="stamp">OMNI / A</span> 从第五次学习到测试约 <strong id="opening-lag">21.22</strong> 分钟</p>
+        <a class="primary" id="to-sheet" href="#sheet-title">看同词 20 条 <span aria-hidden="true">↓</span></a>
+      </div>
+    </section>
+
+    <section class="sheet" aria-labelledby="sheet-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow"><span class="section-no">02</span> 同词印样 <span class="eyebrow-divider">/</span> <span class="latin" lang="en">CONTACT SHEET</span></p>
+          <h2 id="sheet-title" tabindex="-1">同一词，两种结果</h2>
+        </div>
+        <p>A 组提示词 <b class="latin" lang="lt">kreida</b> 的全 <strong id="sheet-total">20</strong> 条。<br>每格是一条真实作答，按主观估计从低到高排。</p>
+      </div>
+      <div class="sheet-layout">
+        <div class="print-stack"><div class="print">
+          <div class="print-meta">
+            <div class="totals" aria-label="同词作答分布">
+              <span><i class="glyph disk" aria-hidden="true"></i> 答对 <strong id="right-count">11</strong></span>
+              <span><i class="glyph cross" aria-hidden="true"></i> 未答对 <strong id="wrong-count">9</strong></span>
+            </div>
+            <span class="print-key"><span>格内数字＝主观估计</span><span><i class="corner" aria-hidden="true"></i> 折角＝开篇</span></span>
+          </div>
+          <fieldset id="frames">
+            <legend class="sr-only">选择一条作答，方向键切换</legend>
+          </fieldset>
+          <div class="print-caption">
+            <div><p id="selection-summary"><b>#004</b> · sword · 未答对</p><p id="near-pair" hidden></p></div>
+            <div class="print-actions">
+              <a href="#entry" id="to-evidence">查原始作答 <span aria-hidden="true">↘</span></a>
+              <button class="text-button" type="button" id="start-compare">并列比较 <span aria-hidden="true">＋</span></button>
+            </div>
+          </div>
+          <noscript><p>启用 JavaScript 后可查看 20 条本地作答并暂存复查记录。</p></noscript>
+        </div>
+        <section class="compare" id="compare-panel" aria-labelledby="compare-title" hidden>
+          <header class="compare-header">
+            <div>
+              <p class="eyebrow"><span class="section-no">03</span> 并列取证 <span class="eyebrow-divider">/</span> <span class="latin" lang="en">TWO EXPOSURES</span></p>
+              <h3 id="compare-title" tabindex="-1">两张底片</h3>
+            </div>
+            <button type="button" class="text-button" id="close-compare">结束比较</button>
+          </header>
+          <p class="compare-note" id="compare-note"></p>
+          <div class="pair">
+            <div id="pair-a"></div>
+            <div id="pair-b"></div>
+          </div>
+          <button type="button" class="text-button compare-back" id="compare-back">回印样换一张 <span aria-hidden="true">↑</span></button>
+        </section>
+        </div>
+
+        <article class="evidence" aria-labelledby="entry">
+          <div class="evidence-top"><span>底片背面</span><span class="latin" lang="en">RECORD / <b id="evidence-number">004</b></span></div>
+          <h3 id="entry" tabindex="-1">原 CSV 第 4 行</h3>
+          <p class="edition">NYU OMNI · Release 1 · A 组 · 78d86be</p>
+          <dl class="record">
+            <div><dt>提示词</dt><dd id="evidence-cue" lang="lt">kreida</dd></div>
+            <div><dt>主观估计</dt><dd id="evidence-estimate">75%</dd></div>
+            <div class="original-response"><dt>原始作答</dt><dd id="evidence-response" lang="en">sword</dd></div>
+            <div><dt>目标词</dt><dd id="evidence-answer" lang="en">chalk</dd></div>
+            <div><dt>发布评分</dt><dd id="evidence-score">未答对（0）</dd></div>
+            <div><dt>第五次学习到测试</dt><dd id="evidence-lag">约 21.22 分钟</dd></div>
+          </dl>
+          <a id="row-source" class="row-source" href="#sources">原 CSV（联网） <span aria-hidden="true">↗</span></a>
+          <button class="text-button evidence-back" type="button" id="evidence-back">回到这张底片 <span aria-hidden="true">↑</span></button>
+        </article>
+      </div>
+    </section>
+
+    <footer class="sources" aria-labelledby="sources">
+      <h2 id="sources" tabindex="-1">数据来源</h2>
+      <div>
+        <p><b>NYU OMNI 行为数据 · Release 1</b><br>作品展示 A 组一个提示词的全 20 条记录。A 组共 20 人 × 45 个词对，共 900 条，其中 552 条答对。</p>
+        <p>格内百分比是参与者对稍后能否回忆的主观估计；圆点和叉形是研究发布的二元评分。并列对照的是两条观察；两者的差异不能说明原因。</p>
+        <p class="source-links"><a href="https://www.gureckislab.org/research/omni/" target="_blank" rel="noreferrer">NYU 研究组 ↗</a><a href="data/SOURCE.md">取样与字段说明</a><a href="data/LICENSE.txt">数据许可</a></p>
+        <p class="revision">固定 CSV 版本 <code id="source-version">78d86bea97dac1feff7b66d86a0e1de4172bebca</code></p>
+      </div>
+    </footer>
+    <p class="sr-only" id="announcement" role="status"></p>
+  </main>
+</body>
+</html>
