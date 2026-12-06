@@ -1,0 +1,1 @@
+https://data.cityofnewyork.us/resource/5zhs-2jue.json?$select=bin%2Cheight_roof%2Cground_elevation%2Cthe_geom&$where=intersects(the_geom%2C%20'POLYGON%20((-73.996%2040.748%2C%20-73.979%2040.748%2C%20-73.979%2040.763%2C%20-73.996%2040.763%2C%20-73.996%2040.748))')&$order=:id&$limit=4000

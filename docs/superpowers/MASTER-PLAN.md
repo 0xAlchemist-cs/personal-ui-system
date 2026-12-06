@@ -33,7 +33,7 @@
 ```text
 AGENTS.md                                       # AI 项目入口
 docs/README.md                                  # 文档分类索引
-docs/roadmap.md                                 # 四阶段路线与实际进度
+docs/roadmap.md                                 # 路线与实际进度
 docs/guides/                                    # 长期指南
 docs/records/                                   # 已发生的实施与验证记录
 docs/imports/personal-ui-system-plan-kit/         # 原始附件与来源清单
@@ -46,13 +46,13 @@ docs/superpowers/plans/
 
 **小 Prompt 放在所属阶段计划的末尾**，仅描述“本轮执行哪个任务、读哪里、写哪里、按什么证据完成”，不再粘贴整个计划。交付包中的追加材料已整合到 Showcase V1 计划尾部；原件留在来源档案，无需再次追加。这是一项文档操作，不等于实施 Phase 02。
 
-## 4. 四阶段与门槛
+## 4. 已有阶段及其门槛
 
 ### Phase 01 — 设计知识库（现有基础，不重复建设）
 
 证据与边界查看 [Phase 01 实施记录](../records/phase01-implementation.md)、[Phase 01 验证记录](../records/phase01-validation.md)。已建立规则、三个 `draft` 预设、JSON Token、UI Brief、第三方 Skill 接入记录；**未证明页面视觉质量**。
 
-### Phase 02 — Showcase V1（下一候选实施阶段，按用户任务启动）
+### Phase 02 — Showcase V1（首个完整工作台试点）
 
 **执行计划：** [Showcase V1](plans/2026-10-23-showcase-v1.md)，任务 1～5；不另开一份并行的 V1 功能计划。
 
@@ -78,9 +78,13 @@ docs/superpowers/plans/
 
 ### Phase 05 — UI Studio 稳定交付
 
-以日常 5193 版为基线，固定源码与锁文件，保持桌面入口及原项目库。用隔离浏览器验证 125 项浏览、49 项排版、三套样板、生成／对比／编辑／自由拼装、保存恢复与导出；用真实用户浏览器完成本机备份，再在空白库验证保留 ID 的恢复流程。对齐已有 Quality workflow，候选必须可独立克隆，并保留可复用的回退入口。详细运行与证据见[稳定交付记录](../records/ui-studio-phase05-release.md)。
+本阶段已随 [v0.1.0](https://github.com/0xAlchemist-cs/personal-ui-system/releases/tag/v0.1.0) 发布。原交付以日常 5193 版为基线，固定源码与锁文件，保持桌面入口及原项目库。用隔离浏览器验证 125 项浏览、49 项排版、三套样板、生成／对比／编辑／自由拼装、保存恢复与导出；用真实用户浏览器完成本机备份，再在空白库验证保留 ID 的恢复流程。对齐已有 Quality workflow，候选必须可独立克隆，并保留可复用的回退入口。详细运行与证据见[稳定交付记录](../records/ui-studio-phase05-release.md)。
 
 **出口门槛（Gate 05）：** 精确候选的本地和远端验收、真实项目库备份均有证据；不扩业务或组件范围，不擅自发布，完成后停止。
+
+### 后续：作品与设计判断由实际任务推进
+
+通过 [Skill](../../skills/personal-ui/SKILL.md) 找一条匹配的做法及反例，用可运行作品或目标页的实证核对。将观察、解释和业务边界留给下一个任务，不把作品数量、选稿或一次局部检查用作启动新阶段、发布或晋级公共资产的条件。已选作品与案例的候选状态见[路线图](../roadmap.md)。
 
 ## 5. 单任务执行协议
 
@@ -98,7 +102,7 @@ docs/superpowers/plans/
 
 ## 7. 现在怎么开始
 
-**当前执行入口：** 先看 [实际进度](../roadmap.md)，再按用户指定的阶段执行对应任务。Phase 05 的验收范围与停止条件见上文和[稳定交付记录](../records/ui-studio-phase05-release.md)。
+**当前执行入口：** 先看 [实际进度](../roadmap.md)，再按用户指定的阶段执行对应任务。设计取舍先走 [Skill](../../skills/personal-ui/SKILL.md)，需要复核发布基线时查 [Phase 05 交付记录](../records/ui-studio-phase05-release.md)。
 
 **总控入口 Prompt（每个新会话可直接使用）：**
 

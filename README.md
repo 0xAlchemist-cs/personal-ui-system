@@ -1,35 +1,24 @@
 # Personal UI System
 
-你的个人 AI 前端设计系统。一套设计能力，服务博客、管理后台和 Web App 等独立项目。
+让 AI 在真实界面里做更好的设计判断，再把可运行的作品、取舍和证据留给下一个项目。
 
-当前版本：**0.1.0 · 设计知识库、工作台与独立复用试点**。首版规格、单一主题通路、成员管理示范页、17 个 Story 及正式页面验收已完成，Gate 02 通过；覆盖范围和限制见 [验收报告](tests/manual/showcase-v1/review.md)。
+- **[看作品](works/README.md)**：四件作品有实屏和可离线运行的入口，解压即用。
+- **[查设计判断](docs/README.md#查设计判断)**：读和手头任务相符的做法、反例和原始证据。
+- **[接入 Skill](skills/personal-ui/SKILL.md)**：让 Agent 从目标项目的 AGENTS 按任务找到知识，不换框架、不接管运行环境。
 
-已补充五套组件体系的开发知识接入；按目标项目选用，见 [组件选型](components/README.md) 和 [工具接入记录](docs/guides/ui-tooling.md)。
+**v0.2.0 · From Design System to Creative System**：四件离线作品与可检索的设计判断。UI Studio 的稳定交付见 [v0.1.0](https://github.com/0xAlchemist-cs/personal-ui-system/releases/tag/v0.1.0)。原有工作台、Token、Brief、组件与既有质量流程保持原样。[路线与阶段边界](docs/roadmap.md) · [变更记录](CHANGELOG.md) · [MIT 与作品归属](works/README.md)
 
-公开仓库：[0xAlchemist-cs/personal-ui-system](https://github.com/0xAlchemist-cs/personal-ui-system) · 开源许可：[MIT](LICENSE)。
+## 做一个真实页面
 
-## 从这里开始
+1. 先读目标项目的 AGENTS、依赖和既有组件，再用本仓库的 [AGENTS](AGENTS.md) 与 [前端规范](prompts/frontend-development.md)。
+2. 看 [设计原则](design-system/principles.md)、选择 [风格预设](design-system/styles/README.md)，按 [Brief 约定](briefs/README.md) 描述任务、层级和状态。
+3. 用目标项目已有组件实现，按 [设计评审](prompts/design-review.md) 与 [视觉验收](prompts/visual-qa.md) 核对真实页面。知识可按 [复用策略](docs/guides/project-reuse.md) 做成有来源的闭合快照。
 
-本地日常使用：[UI Studio 项目库](http://127.0.0.1:5193/ui-studio/#/projects)。5193 停机或主入口产物丢失时，见 [Windows 恢复、备份与回退](docs/guides/ui-studio-local-recovery.md)。
+## 日常工作台
 
-UI Studio 可浏览 **125 项组件与动效**，其中 49 项可加入排版。先浏览真实预览和三个整页样板，再多选、比稿、编辑或自由拼装，最后导出 Prompt、项目 JSON、预览图和 ZIP。旧成员示范保留在 `#/examples/members`；安装与验收见 [Phase 05 稳定交付](docs/records/ui-studio-phase05-release.md)。
+直接打开 [本机 UI Studio 项目库](http://127.0.0.1:5193/ui-studio/#/projects)，或用已配置的 Windows 桌面快捷方式。Studio 可浏览 125 项组件和动效，其中 49 项可加入排版；可试三个整页样板，导出 Prompt、项目 JSON、预览图和 ZIP。旧成员示范仍在 `#/examples/members`，含 17 个 Story。安装和验证见 [Phase 05 交付](docs/records/ui-studio-phase05-release.md)，服务或入口产物丢失时查 [Windows 恢复与备份](docs/guides/ui-studio-local-recovery.md)。
 
-1. 阅读 [AGENTS.md](AGENTS.md) 和 [前端开发规范](prompts/frontend-development.md)。
-2. 根据页面类型选择 [风格预设](design-system/styles/README.md)，读取对应的设计规则和 Token。
-3. 复制 [UI Brief 示例](briefs/examples/user-management.yaml)，按 [Brief 约定](briefs/README.md) 描述真实需求。
-4. 开发时结合目标项目现有组件，完成后使用 [设计评审](prompts/design-review.md) 和 [视觉验收](prompts/visual-qa.md) 提示词。
-
-知识库本身无需根目录运行依赖。独立的 [showcase/app](showcase/app/README.md) 已提供成员管理示范页和 17 个 Story，启动、目录及检查命令见应用说明。顶层页面模板仍是设计规格，尚无公共组件包。
-
-Windows 本机可双击桌面的 **UI system** 打开工作台；换电脑或移动仓库后，按 [启动说明](showcase/app/README.md) 重新生成快捷方式。
-
-**阶段 04 质量轨道 A1～A3 已完成。** [A3 收口报告](docs/records/2026-10-24-p04-a3-quality-closeout.md) 核对已有证据，并将机器/人工职责、失败处理和 PR/候选交付要求统一到 [验收约定](tests/README.md)。真实 CI 的 39 项质量测试、78 项应用测试、类型/Lint、应用与 Storybook 构建及三视口 11 项浏览器检查通过；没有像素基线或平台强制分支保护。[质量工具](tools/quality/README.md) 与应用各自固定依赖，不要求消费者安装全部工具。
-
-**P04-B1 已完成，Gate 04 在当前记录范围通过。** [分发决策](docs/records/2026-10-24-p04-b1-distribution-decision.md) 确认仍只有一个明确消费者，没有包/Registry 发布目标；继续固定提交的闭合快照，新增分发工程为 **Not needed**，B2 不适用且未实施。消费者的 16 项快照文件未变；知识库 HEAD 有一份来源说明文档变化，不触发自动升级。Gate 03 与既有快照依据见 [T4](docs/records/2026-10-24-p03-t4-closeout.md)。
-
-当前计划没有必须继续实现的任务。出现第二个明确消费者或明确发布目标时，再重开 B1 选择最小方案；这次收口不等于已发布组件库、跨框架兼容保证或资产自动批准。
-
-完整规划见 [计划总纲](docs/superpowers/MASTER-PLAN.md)。所有计划、长期指南、历史验证记录与附件原件已按 [文档分类索引](docs/README.md) 归类，Phase 03/04 计划保留启动条件。
+知识、Skill 与四件作品无需根目录依赖。Showcase 依赖独立；顶层组件和模板仍是规格，不是发布组件包。[质量与验收约定](tests/README.md)记录各项检查的适用范围。
 
 ## 三套候选风格
 
@@ -71,14 +60,3 @@ Windows 本机可双击桌面的 **UI system** 打开工作台；换电脑或移
 - [第一阶段实施记录](docs/records/phase01-implementation.md)：知识库基础交付范围和检查方式。
 - [第一阶段验证记录](docs/records/phase01-validation.md)：2026-10-22 静态检查证据与未验证范围。
 - [文档索引](docs/README.md)：计划、指南、历史记录与来源档案。
-
-## 保存更新到 GitHub
-
-本地仓库的 `origin` 指向上述公开仓库，主分支为 `main`。修改文件后需要提交并推送，云端才会保存本次更新：
-
-```sh
-git status
-git add .
-git commit -m "docs: update personal UI knowledge"
-git push
-```

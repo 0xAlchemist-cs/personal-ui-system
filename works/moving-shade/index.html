@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3efdc">
+  <title>会移动的阴凉 · A Solar Press</title>
+  <link rel="stylesheet" href="press.css">
+  <script src="scene.js" defer></script>
+  <script src="press.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <span><b class="register" aria-hidden="true">✳</b> 街区印刷 <span class="slash">/</span> 01</span>
+    <span class="mast-title" lang="en">A SOLAR PRESS</span>
+    <span><span class="mast-city" lang="en">MIDTOWN, </span>NEW YORK</span>
+  </header>
+  <main class="exhibit">
+    <section class="press" aria-labelledby="title">
+      <div class="intro">
+        <p class="eyebrow"><span class="red">第一件</span> <span class="slash">/</span> 布莱恩特公园</p>
+        <h1 id="title">会移动的<span>阴凉</span></h1>
+        <p class="prologue">时间是印刷机。<br>建筑不动，影子重排。</p>
+      </div>
+
+      <figure class="impression">
+        <div class="plate-caption">
+          <span><b>印面</b><span class="slash"> / </span><span id="folio">06</span><small> / 06</small></span>
+          <span>2026.06.21 <small>模拟 · 纽约 EDT</small></span>
+        </div>
+        <div class="plate">
+          <svg id="art" viewBox="-349 -208 656 392" role="img" aria-labelledby="art-title art-desc">
+            <title id="art-title">布莱恩特公园 · 建筑与影子的印面</title>
+            <desc id="art-desc">北在上，实线是建筑轮廓，斜线深墨是已建模建筑投影，虚线是缺屋顶高度的建筑。巨型时刻数字是叠印。</desc>
+            <defs>
+              <pattern id="dust" patternUnits="userSpaceOnUse" width="7" height="7"><circle cx="2" cy="3" r=".45" fill="#7b6b39" opacity=".28"/></pattern>
+              <pattern id="cast-hatch" patternUnits="userSpaceOnUse" width="4.5" height="4.5" patternTransform="rotate(37)"><path d="M0 0V4.5" stroke="#e8e9ff" opacity=".26" stroke-width=".85"/></pattern>
+              <pattern id="clock-hatch" patternUnits="userSpaceOnUse" width="5.4" height="5.4"><path d="M0 1H5.4" stroke="#ffeab1" stroke-width="1.35"/></pattern>
+              <pattern id="unknown-hatch" patternUnits="userSpaceOnUse" width="4" height="4"><rect width="4" height="4" fill="#f0dba6"/><circle cx="2" cy="2" r=".85" fill="#a43624"/></pattern>
+              <path id="ink-shape" fill-rule="evenodd"/>
+              <clipPath id="ink-clip"><path id="ink-mask" clip-rule="evenodd"/></clipPath>
+            </defs>
+            <rect x="-349" y="-208" width="656" height="410" fill="url(#dust)"/>
+            <use href="#ink-shape" class="cast"/>
+            <use href="#ink-shape" class="cast-texture"/>
+            <g class="clock-outline" aria-hidden="true">
+              <text class="desktop-clock clock" x="-302" y="130" textLength="575" lengthAdjust="spacingAndGlyphs">18:00</text>
+              <text class="mobile-clock clock" x="-222" y="139" textLength="310" lengthAdjust="spacingAndGlyphs">18:00</text>
+            </g>
+            <g class="clock-print" clip-path="url(#ink-clip)" aria-hidden="true">
+              <g id="print-type">
+                <text class="desktop-clock clock" x="-302" y="130" textLength="575" lengthAdjust="spacingAndGlyphs">18:00</text>
+                <text class="mobile-clock clock" x="-222" y="139" textLength="310" lengthAdjust="spacingAndGlyphs">18:00</text>
+              </g>
+            </g>
+            <g id="footprints"></g>
+            <g id="unmodeled"></g>
+            <path id="specimen-leader" class="specimen-leader" d="M20 48 L12 73"/>
+            <g id="site-leaders"></g>
+          </svg>
+          <div class="crop" aria-hidden="true"></div>
+          <div class="plate-geography" aria-hidden="true">
+            <span>BRYANT<br>PARK</span>
+            <span class="north"><b>↑</b><span>N</span></span>
+          </div>
+          <button class="plot-point" data-site="0" type="button" aria-label="A · 园中" aria-pressed="true"><span>A</span></button>
+          <button class="plot-point" data-site="1" type="button" aria-label="B · 图书馆侧" aria-pressed="false"><span>B</span></button>
+          <button class="plot-point specimen" id="inspect-unknown" type="button" aria-label="查看缺屋顶高度的建筑"><span>?</span></button>
+          <div class="scale" aria-hidden="true"><span id="scale-bar"></span>50 m</div>
+        </div>
+        <figcaption>
+          <ul class="legend" aria-label="图例">
+            <li><i class="swatch outline" aria-hidden="true"></i>测绘轮廓</li>
+            <li><i class="swatch model" aria-hidden="true"></i>建筑投影<span class="parenthetic">（模型）</span></li>
+            <li><i class="swatch unknown" aria-hidden="true"></i>缺屋顶高度</li>
+          </ul>
+          <p>树木、地形、临时遮挡和天气未建模。留白不表示有日照。</p>
+        </figcaption>
+      </figure>
+
+      <section class="clockwork" aria-label="时刻印版">
+        <div class="clockwork-title"><b>拨动时刻</b><span>6 个时刻独立计算 · 换时不换地点</span></div>
+        <div class="stops" id="stops" role="group" aria-label="六个独立模拟时刻；也可用方向键切换"></div>
+      </section>
+
+      <section class="sample" aria-label="地面样点和遮挡证据">
+        <div class="sample-body" role="status" aria-live="polite" aria-atomic="true">
+          <p class="sample-meta"><span class="site-letter" id="site-letter">A</span><span id="site-name">园中</span><span class="slash">/</span><time id="read-time">18:00</time></p>
+          <p class="sample-result" id="sample-result">影子印到了这里。</p>
+          <p class="sample-source" id="sample-source">命中 1 栋已建模建筑</p>
+        </div>
+        <button class="trace-button" type="button" id="inspect-point"><span id="trace-label">沿光线找建筑</span><b aria-hidden="true">↗</b></button>
+        <p class="switch-hint">点印面上的 A 或 B，只换地点。</p>
+      </section>
+
+    </section>
+
+    <section class="field-note" aria-labelledby="field-title">
+      <div>
+        <p class="eyebrow red">留给现场 <span class="slash">/</span> FIELD NOTE</p>
+        <h2 id="field-title">去看一眼。</h2>
+      </div>
+      <div class="takeaway">
+        <p id="visit-line"></p>
+        <p class="field-meta" id="visit-position"></p>
+        <p class="field-meta">模型时段：6 月 21 日，纽约夏令时。快照获取：2026-12-06。</p>
+      </div>
+      <button type="button" class="context-button" id="open-method">数据底稿与模型边界 <b aria-hidden="true">↗</b></button>
+    </section>
+  </main>
+
+  <dialog id="evidence" aria-labelledby="ev-title">
+    <div class="evidence-sheet">
+      <header class="evidence-register">
+        <span class="eyebrow red" id="ev-kicker"></span>
+        <form method="dialog"><button class="return-button" autofocus>返回印面 <span aria-hidden="true">×</span></button></form>
+      </header>
+      <h2 id="ev-title"></h2>
+      <div id="ev-content"></div>
+      <details class="method" id="method">
+        <summary>数据底稿与模型边界</summary>
+        <dl>
+          <dt>测绘输入</dt>
+          <dd>NYC OTI · BUILDING（5zhs-2jue）。2026-12-06 获取，2,160 条轮廓；8 条缺有效高度。<code>height_roof</code> 是相对地面英尺，乘 0.3048 得米。模型没有使用 <code>ground_elevation</code>。</dd>
+          <dt>模型输出</dt>
+          <dd>2026-06-21，纽约夏令时（EDT，UTC−04:00）。用 NOAA 公式按样点 A 计算六个时刻的太阳位置。地面当作平面；轮廓以屋顶高度等高拉起。投影沿背阳方向扫过 <i>高度 ÷ tan(太阳高度角)</i>；反查时从样点朝太阳，光线低于屋顶且穿入轮廓就算命中。</dd>
+          <dt>覆盖与未知</dt>
+          <dd>纸面是取样中的局部。取样框经度 −73.996 至 −73.979，纬度 40.748 至 40.763。09:00 时两点的查验射线按样本最高屋顶计算已越界，裁片外结论不完备。其他时刻也无法排除裁片外、缺高、树木、地形、临时遮挡和天气；结果是模型，非当日实况。</dd>
+        </dl>
+        <div class="source-links">
+          <a href="inputs/footprints.json" target="_blank" rel="noopener">固定快照 ↗</a>
+          <a href="inputs/QUERY.txt" target="_blank" rel="noopener">取样查询 ↗</a>
+          <a href="https://data.cityofnewyork.us/City-Government/BUILDING/5zhs-2jue" target="_blank" rel="noopener">纽约市数据 ↗</a>
+          <a href="https://github.com/CityOfNewYork/nyc-geo-metadata/blob/main/Metadata/Metadata_BuildingFootprints.md" target="_blank" rel="noopener">官方字段 ↗</a>
+          <a href="https://gml.noaa.gov/grad/solcalc/solareqns.PDF" target="_blank" rel="noopener">太阳公式 ↗</a>
+        </div>
+      </details>
+    </div>
+  </dialog>
+</body>
+</html>

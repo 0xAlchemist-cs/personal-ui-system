@@ -1,0 +1,7 @@
+records=2160 positive_height=2152
+9:00  elevation=37.9 azimuth=90.3  hits=[]
+11:00  elevation=60.0 azimuth=116.2  hits=[]
+13:00  elevation=72.7 azimuth=182.1  hits=[]
+15:00  elevation=59.0 azimuth=245.5  hits=[]
+17:00  elevation=36.9 azimuth=270.6  hits=[]
+18:00  elevation=25.6 azimuth=279.8  hits=[('1022565', 127.4, 266.1)]

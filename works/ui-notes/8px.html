@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>键盘焦点到了，按钮却只露出 8px · 界面实践手记</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="shell running">
+    <p class="wordmark">界面实践手记</p>
+    <a class="return" href="index.html#a-8px"><span aria-hidden="true">←</span> 返回索引</a>
+  </header>
+  <main class="shell">
+    <article class="grid story">
+      <header class="story-head grid">
+        <p class="story-meta"><span class="folio">01</span><span>键盘操作</span><time datetime="2026-10-24">2026.10.24</time></p>
+        <h1><span class="title-clause">键盘焦点到了，</span>按钮却只露出 <span class="measure-token">8px</span></h1>
+      </header>
+      <div class="prose">
+        <p class="lede">把窗口缩到 768px 宽，让键盘焦点落到成员表格的「编辑」按钮上。焦点到了，却看不见「编辑」：60px 宽的按钮，只露出 8px。</p>
+        <figure class="figure">
+          <div class="proof">
+            <div class="figure-label"><span>图 1</span><span>可见比例示意</span><span class="figure-view">768px 视口</span></div>
+            <p class="big-measure">8<span> / 60<span class="unit"> px</span></span></p>
+            <svg class="scale" viewBox="0 0 400 24" preserveAspectRatio="none" role="img" aria-label="60px 宽的按钮中，可见的 8px 占左端，余下 52px 被裁切。">
+              <defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(38)"><path d="M0 0v6" stroke="#d4b98a" stroke-opacity=".65" stroke-width="1.3"/></pattern></defs>
+              <rect x=".5" y=".5" width="399" height="23" fill="url(#hatch)" stroke="#d4b98a"/>
+              <path d="M.5.5h53.2v23H.5z" fill="#f3ca87"/>
+              <path d="M53.7 0v24" stroke="#f3ca87" vector-effect="non-scaling-stroke"/>
+            </svg>
+            <p class="proof-key"><span>实色 · 可见 8px</span><span>斜线 · 裁切 52px</span></p>
+          </div>
+          <figcaption>实色和斜线的分界就是滚动区右缘。按 2026-10-24 的定量诊断绘制；原始截图见图&nbsp;2。</figcaption>
+        </figure>
+
+        <section>
+          <h2>两种失败</h2>
+          <p>2026-10-24，成员管理页补了一轮浏览器冒烟：11 条固定旅程，每条从新页面和同一批 30 条合成记录出发。覆盖筛选、分页与排序，编辑校验与保存，唯一匹配后的退出，以及窄屏下表格和抽屉里的键盘操作。浏览器工具只加进示范应用的开发依赖，React、Ant Design、Vite 都没升级。</p>
+          <p>第一轮 11 项全败，败因却在测试：状态选择器不支持测试假设的 Home 复位，必填星号也混进了输入框的可访问名称。改用 Enter 展开、方向键选状态，并按关联标签定位输入框。原有行数、错误、焦点和布局期望不变：预期 9 行的地方，没有改成错误显示的 6 行。</p>
+          <p>第二轮 10 项通过，剩下 1 项才是界面的问题。768px 下，770px 宽的表格装在 654px 宽的滚动区里。「编辑」在最后一列，原生获焦只把滚动区推到 40px；此时按钮左缘在 703px，滚动区右缘在 711px，相减就是可见的 8px。</p>
+        </section>
+
+        <section>
+          <h2>只滚动最近的距离</h2>
+          <p>按钮获焦时调用 <code>scrollIntoView()</code>，纵横两个方向都传 <code>nearest</code>：已完整可见就不动，不在就只滚够用的一段。再用 <code class="code-token">scroll-margin-inline</code> 留白，取原有的间距变量 <code class="code-token">--pui-space-inline</code>（8px）。不用改表格列结构，也不用把「操作」列固定住。</p>
+          <pre><code>button.scrollIntoView({
+  block: 'nearest',
+  inline: 'nearest'
+});</code></pre>
+          <p>在原构建上单独试 <code>nearest</code>，按钮完整可见，但右缘正好贴住滚动区。加上留白后，修复诊断在 768px 测到右侧余量 11px。这是按钮右缘到滚动区右缘的距离，不是露出量；CSS 间距变量和计算值仍都是 8px。375px 诊断量到 24px，当时表格已滚到最右端。</p>
+          <figure class="figure">
+            <div class="figure-label image-label"><span>图 2</span><span>获焦后的同位置裁切</span><span class="figure-view">768 × 1024px</span></div>
+            <div class="photo-grid">
+              <div>
+                <p class="photo-title">原生产构建 · 原生获焦</p>
+                <a href="media/focus-native-768.png"><img src="media/native-crop.png" width="356" height="135" alt="表格右端只看见编辑按钮的左侧蓝色焦点圈，按钮文字被遮住。"><span>查看原生获焦全图 <span aria-hidden="true">↗</span></span></a>
+                <p class="photo-data">可见 8 / 60px</p>
+              </div>
+              <div>
+                <p class="photo-title">修复源码 · 获焦滚动并留白</p>
+                <a href="media/focus-fixed-768.png"><img src="media/fixed-crop.png" width="356" height="135" alt="表格右端完整显示编辑按钮及蓝色焦点圈，按钮右侧仍有空隙。"><span>查看修复诊断全图 <span aria-hidden="true">↗</span></span></a>
+                <p class="photo-data">可见 60 / 60px · 右余 11px</p>
+              </div>
+            </div>
+            <figcaption>原生获焦图来自原生产构建，修复图来自 Vite dev。两图均截自 Chromium 151（DPR 1），裁切坐标相同。见<a href="media/focus-diagnostic.json">原构建诊断</a>与<a href="media/focus-fixed.json">修复诊断</a>；仅加 <code>nearest</code> 时可见 60px，右余 0px。</figcaption>
+          </figure>
+        </section>
+
+        <section>
+          <h2>成立到哪里为止</h2>
+          <p>最后在修复后的生产构建上，断言仍是「完整可见」（<code>toBeInViewport</code> 的比例 1）。11 条旅程 11/11 通过，每条跑两遍的 22/22 也通过，均零重试；同一实现提交在 GitHub CI 的 Ubuntu 24.04 两个干净 job 上同样成功。一次有限重复，不代表长期没有波动。</p>
+          <p>验收使用包内 Chromium 151、DPR 1、zh-CN、减弱动态效果及 30 条固定合成记录。导航测试直接聚焦入口、表格和按钮，没有走完整纯 Tab 路径；这一轮没有像素基线，也未覆盖多浏览器、真实移动设备和读屏器。</p>
+          <p>修复只在获焦时起作用。768px 下，「操作」列在未获焦时仍在可视范围外，鼠标用户仍要横向滚动；375px 下，原生获焦本来就能把表格滚到底，缺陷没有在那里出现。</p>
+        </section>
+
+        <aside class="reference" aria-labelledby="source-label">
+          <h2 id="source-label">原始记录</h2>
+          <p><a href="https://github.com/0xAlchemist-cs/personal-ui-system/blob/v0.1.0/docs/records/2026-10-24-p04-a2-browser-smoke.md">P04-A2 · 浏览器冒烟与焦点裁切修复 <span aria-hidden="true">↗</span></a><span class="online">需联网</span></p>
+        </aside>
+        <nav class="end-nav" aria-label="文末导航">
+          <a class="other" href="snapshot.html"><span class="nav-label">另一篇手记 · 02 <span aria-hidden="true">→</span></span><span class="other-title">一次独立复用，为什么先不发包</span></a>
+          <a class="return" href="index.html#a-8px"><span aria-hidden="true">←</span> 返回索引</a>
+        </nav>
+      </div>
+    </article>
+  </main>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>界面实践手记</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="shell cover">
+    <p class="running"><span lang="en">Interface Field Notes</span><span>两篇手记</span></p>
+    <div class="cover-line">
+      <h1>界面实践手记</h1>
+      <p>从实际界面出发，<br>记录设计判断与验证结果。</p>
+    </div>
+  </header>
+  <main class="shell" aria-labelledby="index-title">
+    <h2 id="index-title" class="index-label">文章索引</h2>
+    <ol class="ledger" role="list">
+      <li>
+        <a class="entry grid" id="a-8px" href="8px.html" aria-labelledby="entry-8px">
+          <div class="entry-meta"><span class="folio">01</span><span>键盘操作</span><time datetime="2026-10-24">2026.10.24</time></div>
+          <div class="entry-copy"><h3 id="entry-8px"><span class="title-clause">键盘焦点到了，</span>按钮却只露出 <span class="measure-token">8px</span></h3>
+            <p>768px 视口下，获焦的编辑按钮只露出 8px。就近滚入视区，仍要求完整可见。</p></div>
+          <span class="arrow" aria-hidden="true">→</span>
+        </a>
+      </li>
+      <li>
+        <a class="entry grid" id="a-snapshot" href="snapshot.html" aria-labelledby="entry-snapshot">
+          <div class="entry-meta"><span class="folio">02</span><span>分发决策</span><time datetime="2026-10-24">2026.10.24</time></div>
+          <div class="entry-copy"><h3 id="entry-snapshot"><span class="title-clause">一次独立复用，</span>为什么先不发包</h3>
+            <p>一个独立消费者用 16 项固定快照完成接入；没有第二个消费者，也没有明确的发布目标，于是先不发包。</p></div>
+          <span class="arrow" aria-hidden="true">→</span>
+        </a>
+      </li>
+    </ol>
+  </main>
+  <footer class="shell colophon"><span>案例来源</span> <span lang="en">Personal UI System</span></footer>
+</body>
+</html>

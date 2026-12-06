@@ -1,0 +1,6 @@
+停顿有形｜内嵌字体说明
+
+Zhebai Impression 是 Noto Serif SC VF 2.02 字体的定重（660）字形子集，用于这件作品的离线排印。
+原字体版权：© 2017–2023 Adobe。派生字体已改名，受随附 SIL Open Font License 1.1（OFL.txt）许可。
+参考来源：notofonts/noto-cjk，Serif。上游许可见 https://github.com/notofonts/noto-cjk/blob/main/Serif/LICENSE
+字体资源内嵌于 impression.css；纸纹和呈现用声音是作品本地生成，不依赖第三方媒体。

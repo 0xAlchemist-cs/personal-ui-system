@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>会移动的阴凉｜三张试版</title>
+<style>
+:root { color:#25255a; background:#f3efdc; font:16px/1.65 "Microsoft YaHei", "PingFang SC", sans-serif; }
+* { box-sizing:border-box; }
+body { width:min(1240px, 100% - 36px); margin:0 auto; }
+header { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:4px 24px; padding:20px 0; border-bottom:1px solid #8b825b; }
+h1, h2, p { margin:0; }
+h1,h2 { font-family:"SimSun","Songti SC",serif; }
+h1 { font-size:clamp(43px, 7vw, 88px); line-height:1.13; margin:28px 0 8px; }
+.kicker, .plate-no { font:700 13px/1.55 "Consolas",monospace; letter-spacing:.12em; color:#942d1d; }
+.plates { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px; margin:24px 0 38px; }
+article { padding-top:12px; border-top:1px solid #8b825b; }
+article:first-child { grid-column:1/-1; }
+img { width:100%; display:block; border:1px solid #8b825b; margin:10px 0 8px; }
+article:first-child img { width:min(100%, 860px); }
+h2 { font-size:clamp(22px,3vw,36px); line-height:1.25; }
+a { color:inherit; text-underline-offset:.2em; }
+a:focus-visible { outline:3px solid #942d1d; outline-offset:3px; }
+@media(max-width:700px){ .plates {grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header><span class="kicker">街区印刷 ／ A SOLAR PRESS</span><a href="index.html">返回可体验作品</a></header>
+<main>
+<h1>三张试版。</h1>
+<p>都从布莱恩特公园周边的建筑与同一天的太阳位置出发。点任一图可看原版。</p>
+<div class="plates">
+<article>
+<p class="plate-no">01</p><h2>一张纸，两道太阳</h2>
+<a href="plates/01-impression.svg"><img src="plates/01-impression.svg" alt="两张同取景的建筑投影印面，分别显示 13:00 和 18:00。"></a>
+<p>在同一取景里并置两个时刻，看投影怎样改变街区的图与底。</p>
+</article>
+<article>
+<p class="plate-no">02</p><h2>地面有六道纬线</h2>
+<a href="plates/02-transect.svg"><img src="plates/02-transect.svg" alt="把地面截线在六个离散时刻的建筑投影结果排成带状图。"></a>
+<p>每条带子是一个时刻，只读一段地面从这头到那头的变化。</p>
+</article>
+<article>
+<p class="plate-no">03</p><h2>沿一束光剖开街区</h2>
+<a href="plates/03-solar-cut.svg"><img src="plates/03-solar-cut.svg" alt="以建筑高度和光线倾角画出的二维剖面。"></a>
+<p>用高度和角度读一束光，找出它在哪栋建筑被挡住。</p>
+</article>
+</div>
+</main>
+</body>
+</html>
