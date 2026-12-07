@@ -1,8 +1,19 @@
 # 作品选集
 
-阅读、回忆、日影与停顿。四件作品各保留一个选定版本；试版用来复查选择。设计判断可从[案例索引](../docs/README.md#查设计判断)进入。
+从离线作品到有出处的交互案例。每个入口写明能体验什么；按任务找方法与反例，见[案例索引](../docs/README.md#查设计判断)。
 
-**先下载，再运行。** GitHub 展示本页和各作品的实屏，但不会执行 HTML 源码。选择当前分支的 **Code → Download ZIP**，完整解压；或从本地检出打开 [`works/index.html`](index.html)。不需要服务器、安装依赖或连接网络。作品里的外部原始出处另需联网。
+**先下载，再打开。** GitHub 不运行仓库里的 HTML。完整解压源码 ZIP，或从本地检出打开 [`works/index.html`](index.html)。浏览作品与图证无需服务器或依赖；打开馆方、论文和数据提供方的原始出处时要联网。
+
+## v0.3.0 · 何时改变表达，何时改变行动
+
+| 作品或案例 | GitHub 阅读 | 离线体验 |
+| --- | --- | --- |
+| 她身后的那块黑 | [两种排序与一次实时反例](behind-the-dark/README.md) | [文字证据展签](behind-the-dark/index.html)，原图与研究图使用出处链接 |
+| 日食那两小时 | [固定版、余差专题与数据出处](eclipse-two-hours/README.md) | [自由对读时间图](eclipse-two-hours/index.html) · [查看有向余差](eclipse-two-hours/representations/index.html) |
+| 看起来一样的两束光 | [滤片实验、CIE 原表与复算](same-looking-light/README.md) | [改变通带，查回 636 nm](same-looking-light/index.html) |
+| 能撤回的改稿台 | [实屏、实包与撤回边界](reversible-export/README.md) | [读合成项目的改稿证据](reversible-export/index.html)，候选不随 Studio 运行 |
+
+## v0.2.0 · 阅读、记忆、日影与停顿
 
 | 作品 | GitHub 展示与取舍 | 解压后可单独打开 |
 | --- | --- | --- |

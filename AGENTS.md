@@ -15,7 +15,7 @@
 
 ## 当前范围
 
-- [v0.1.0 已发布](https://github.com/0xAlchemist-cs/personal-ui-system/releases/tag/v0.1.0)。v0.2.0 收录离线作品、场景案例和 Skill 检索入口；不合入消费者原项目、不恢复 Phase 06 A/B、不改 Studio 运行与工作流。阶段实际状态见[路线图](docs/roadmap.md)。
+- [v0.1.0 已发布](https://github.com/0xAlchemist-cs/personal-ui-system/releases/tag/v0.1.0)。v0.2.0 收录离线作品和案例检索；v0.3.0 追加[生成式表达与可撤回交付案例](docs/releases/v0.3.0.md)。不合入消费者原项目、不恢复 Phase 06 A/B、不改 Studio 运行与工作流。阶段实际状态见[路线图](docs/roadmap.md)。
 
 - 设计知识库基础已建立，继续维护规范、参考来源、三套候选风格、Token、页面规格、UI Brief 和提示词。
 - 阶段 02 已完成 T0～T5，[正式验收](tests/manual/showcase-v1/review.md) 记录 Gate 02 证据；`showcase/app/` 有独立的 React/Vite/Ant Design 成员管理示范页和 17 个 Story。运行依赖仅在该应用内；顶层 `components/` 和 `templates/` 中的说明仍不是已发布组件或页面实现，尚无自动视觉回归基线。

@@ -11,10 +11,14 @@
 | 做好材料扫读或交给 Agent 实施 | [Library：冻结呈现与行为硬门槛](records/2026-12-05-p06-library-case.md) |
 | 让读者找文、看懂正文图证、读完回来 | [刊物：连续阅读](records/2026-12-06-p07-t4-design-learning.md#连续阅读先解决选文和理解再选择气质) |
 | 让人认清将下载的冻结内容 | [冻结与下载](records/2026-12-06-p07-t4-design-learning.md#冻结与下载状态变了主行动和证据一起变) |
+| 改下一版设置时仍能交付和找回旧版 | [能撤回的改稿台](records/2026-12-08-p11-reversible-export.md) |
 | 缩短反馈到操作的距离而不损害连续翻页 | [查询与翻页](records/2026-12-06-p07-t4-design-learning.md#查询与翻页反馈靠近紧接的动作但要算屏幕成本) |
 | 区分开始、继续、完成以及解释层级 | [Today：启动页](records/2026-12-06-p08-design-intelligence-closeout.md) |
 | 以对照开启发现、从读者自己的问题回到证据 | [记忆显影室：先给对照再放开一个变量](records/2026-12-06-p09-t1-explorable-evidence.md) |
 | 保持坐标看变量变化，或把一个动作交给另一个人 | [阴凉的换印](../works/moving-shade/README.md) · [折白的可复演时间](../works/pause-has-shape/README.md) |
+| 判断一次信息重排是否值得等待 | [证据展签：实时换版反例](../works/behind-the-dark/README.md) |
+| 让读者直接看见差值，而不用先心算 | [日食专题图：回程端点与零点](../works/eclipse-two-hours/README.md) |
+| 让读者亲手检验结论的条件 | [两束光：只改变通带](../works/same-looking-light/README.md) |
 
 ## 基础能力与历史记录
 
