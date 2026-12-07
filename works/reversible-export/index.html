@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>能撤回的改稿台 · Studio 导出案例</title>
+<link rel="stylesheet" href="../case.css">
+</head>
+<body>
+<nav aria-label="作品导航"><a href="../index.html">← 作品选集</a></nav>
+<header>
+  <p class="eyebrow">UI Studio / 导出实施参考 / 隔离选稿</p>
+  <h1>能撤回的改稿台</h1>
+  <p>桌面包已经冻结。现在勾选手机、改用途，但还没冻结新版。如果按「下载完整参考包」，拿到哪一份？</p>
+</header>
+<main>
+  <div class="comparison">
+    <figure>
+      <img src="screens/baseline-375-pending.png" width="375" height="812" alt="正式版窄屏上，已勾选手机，下载按钮旁未标版本">
+      <figcaption><span class="state">正式版</span> · 勾选了手机，下载仍是原冻住的 01。做法正确，动作旁却看不到它所指的快照。</figcaption>
+    </figure>
+    <figure>
+      <img src="screens/candidate-375-pending.png" width="375" height="812" alt="候选窄屏上，待冻结改动是桌面加手机；下载区明确写 01，桌面一张 PNG">
+      <figcaption><span class="state">隔离候选</span> · 下一版显示两项改动；下载仍明确指向 01，桌面 1 张 PNG。</figcaption>
+    </figure>
+  </div>
+  <h2>撤回切换的是交付物</h2>
+  <ol>
+    <li>未冻结时可放弃本轮改动，不影响原包。</li>
+    <li>冻结 02 后，用途更新，包内为桌面和手机各一张 PNG。</li>
+    <li>撤回到 01 后，实包回到原文件名、原导出 ID、原用途和一张桌面 PNG。项目与下一版设置未回滚。</li>
+  </ol>
+  <p><a href="screens/candidate-1440-withdrawn.png">看撤回后的桌面实屏</a>。两份快照在本次弹窗里切换；关闭后不会形成版本历史，已下载的包仍可使用。</p>
+</main>
+<footer>实屏来自仓库样板派生的合成项目。所有者选择候选的版本提示与撤回；本版只收录证据，正式 Studio 未换界面。</footer>
+</body>
+</html>

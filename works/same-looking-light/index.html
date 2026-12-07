@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#020617">
+  <title>看起来一样的两束光</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="data/records.js"></script>
+  <script defer src="exhibit.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">跳到展品</a>
+  <header class="mast wrap">
+    <div class="mast-mark"><span aria-hidden="true" class="mark"></span>光的档案<span class="mast-id">/ 01</span></div>
+    <a class="archive-link" href="#record">直查原始记录 <span aria-hidden="true">↘</span></a>
+  </header>
+  <main id="main" class="wrap">
+    <section class="opening" aria-labelledby="title">
+      <div class="intro">
+        <p class="kicker"><span></span>一件关于颜色的微展品</p>
+        <h1 id="title">看起来一样的<br>两束光<span class="period">。</span></h1>
+        <p class="lede">「既然看起来一样，<br>这两束光可以当作同一回事吗？」</p>
+        <a class="action" href="#spectra">沿着光谱找答案 <span aria-hidden="true">↓</span></a>
+      </div>
+      <figure class="plates">
+        <div class="plate-head"><span>屏幕示意 · sRGB</span><span aria-hidden="true">FIG. 01</span></div>
+        <div class="pair" role="img" aria-label="两个屏幕色块：左为 A，右为 B，两者以相同的屏幕色值呈现">
+          <div class="patch patch-a"></div><div class="patch patch-b"></div>
+        </div>
+        <div class="plate-labels" aria-hidden="true"><span><b>A</b> CIE 样本</span><span><b>B</b> 计算混合</span></div>
+        <figcaption>把模型读数按同一比例缩放后画成色块。这里显示的是屏幕颜色，能否看出区别不能验证原光。</figcaption>
+      </figure>
+    </section>
+
+    <noscript><p class="notice">开启 JavaScript 即可比较光谱。原始数据和复算步骤见 <a href="METHOD.md">方法与出处</a>。</p></noscript>
+
+    <section id="spectra" class="step" aria-labelledby="spectra-title">
+      <div class="section-head">
+        <span class="number" aria-hidden="true">01</span>
+        <div><h2 id="spectra-title">把光拆开看</h2><p>光谱记录每个波长上有多少光。两条线用同一把尺，试着找一处高度不同的地方。</p></div>
+      </div>
+      <div class="workbench">
+        <figure class="plot">
+          <div class="plot-meta"><span>相对光谱强度</span><span>1 nm 步长</span></div>
+          <svg id="chart" role="img" aria-labelledby="chart-title chart-desc">
+            <title id="chart-title">A 与 B 的相对光谱对照</title>
+            <desc id="chart-desc">横轴为波长，380 到 780 纳米；纵轴为相对光谱强度。A 是实线，B 是虚线。默认游标在 636 纳米，两束光在此不同。图后有当前波长的数值。</desc>
+            <g id="grid"></g>
+            <path id="line-a" class="line-a"></path><path id="line-b" class="line-b"></path>
+            <line id="cursor" class="cursor"></line><circle id="dot-a" class="dot-a" r="4"></circle><circle id="dot-b" class="dot-b" r="4"></circle>
+          </svg>
+          <div class="scan">
+            <div class="scan-label"><label for="wave">选一个波长</label><span>波长 / nm</span></div>
+            <input id="wave" type="range" min="380" max="780" value="636" step="1">
+          </div>
+        </figure>
+        <aside class="sample" aria-label="当前波长的光谱读数">
+          <p class="micro">当前切片</p>
+          <p class="wave-readout"><output for="wave" id="wave-number" aria-live="off">636</output><span> nm</span></p>
+          <dl class="line-readings">
+            <div><dt><span class="key key-a" aria-hidden="true"></span>A · LED-B2</dt><dd id="level-a">—</dd></div>
+            <div><dt><span class="key key-b" aria-hidden="true"></span>B · 混合谱</dt><dd id="level-b">—</dd></div>
+          </dl>
+          <p class="quiet">这里是缩放和混合后的数值。查看同一波长的 CIE 原表，可以追到两条线的来处。</p>
+          <a id="to-record" class="jump" href="#record">查 <span id="jump-wave">636</span> nm 原始记录 <span aria-hidden="true">↘</span></a>
+        </aside>
+      </div>
+      <p class="caption"><strong>A</strong> 来自 CIE 的典型 LED 资料；<strong>B</strong> 把另外三条 LED 光谱加权相加，是为本展品配出的计算结果。比较前，两束光的相对亮度（模型里的 Y）都缩放到 100；图中数值无量纲，不是实测亮度或光功率。</p>
+    </section>
+
+    <section id="test" class="step" aria-labelledby="test-title">
+      <div class="section-head">
+        <span class="number" aria-hidden="true">02</span>
+        <div><h2 id="test-title">挡掉一部分，再算一次</h2><p>用 CIE 1931 2° 标准观察者计算：每个波长按三列权重分别相乘再求和，就得到 X、Y、Z 三个数。先看整束光，再让两束光通过同一片理想滤片。</p></div>
+      </div>
+      <div class="experiment">
+        <div class="conditions">
+          <fieldset>
+            <legend>让什么通过？</legend>
+            <label class="choice"><input type="radio" name="pass" value="full" checked><span>整束光通过</span></label>
+            <label class="choice"><input type="radio" name="pass" value="band"><span>只留 620–650 nm</span></label>
+          </fieldset>
+          <p class="quiet">滤片是计算设定：620–650 nm（含端点）全过，其余全挡。切换后不重新调亮。</p>
+        </div>
+        <div class="results">
+          <div class="result-head"><span>模型读数</span><span id="condition">整束光 · 380–780 nm</span></div>
+          <table class="xyz" aria-label="当前通过条件的 XYZ 结果，保留三位小数">
+            <thead><tr><th scope="col">光束</th><th scope="col">X</th><th scope="col">Y</th><th scope="col">Z</th></tr></thead>
+            <tbody>
+              <tr><th scope="row"><span class="key key-a" aria-hidden="true"></span>A</th><td id="ax">—</td><td id="ay">—</td><td id="az">—</td></tr>
+              <tr><th scope="row"><span class="key key-b" aria-hidden="true"></span>B</th><td id="bx">—</td><td id="by">—</td><td id="bz">—</td></tr>
+            </tbody>
+          </table>
+          <p id="result-note" class="result-note" role="status"></p>
+        </div>
+      </div>
+      <p class="caption">标准观察者是一套固定的计算权重。「2°」对应明视觉下的小视场。模型结果不能替代实体测量，也不预测某个具体的人在某种照明环境中会看到什么。</p>
+    </section>
+
+    <section id="record" class="step" aria-labelledby="record-title">
+      <div class="section-head">
+        <span class="number" aria-hidden="true">03</span>
+        <div><h2 id="record-title">翻到原表的那一行</h2><p>一个波长在两张 CIE 表里各占一行：一张记光谱，另一张记观察者权重。</p></div>
+      </div>
+      <div class="receipt">
+        <form id="lookup" class="lookup">
+          <label for="lookup-wave">波长 / nm</label>
+          <div class="lookup-controls">
+            <input id="lookup-wave" type="number" min="380" max="780" step="1" value="636" required aria-describedby="lookup-range">
+            <button type="submit">定位记录 <span aria-hidden="true">↵</span></button>
+          </div>
+          <p class="quiet" id="lookup-range">输入 380–780 之间的整数。</p>
+        </form>
+        <div class="row-heading"><h3><span id="record-wave">636</span> nm</h3><span id="row-id" role="status">CSV 行号从 1 起</span></div>
+        <div class="source-tables">
+          <div>
+            <table class="raw" aria-label="CIE 原表：当前波长的 LED 光谱列">
+              <caption>CIE 原表 · 典型 LED 光谱</caption>
+              <thead><tr><th scope="col">原表列名</th><th scope="col">相对强度</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">LED-B2 <span>· 用于 A</span></th><td id="raw0">—</td></tr>
+                <tr><th scope="row">LED-B5 <span>· 用于 B</span></th><td id="raw1">—</td></tr>
+                <tr><th scope="row">LED-RGB1 <span>· 用于 B</span></th><td id="raw2">—</td></tr>
+                <tr><th scope="row">LED-V1 <span>· 用于 B</span></th><td id="raw3">—</td></tr>
+              </tbody>
+            </table>
+            <a class="jump" href="data/CIE_illum_LEDs_1nm.csv" download>下载 LED 原始 CSV <span aria-hidden="true">↓</span></a>
+          </div>
+          <div>
+            <table class="raw" aria-label="CIE 原表：当前波长的标准观察者权重">
+              <caption>CIE 原表 · 1931 2° 配色函数</caption>
+              <thead><tr><th scope="col">原表列名</th><th scope="col">计算权重</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">x̄ <span>· 算 X</span></th><td id="raw4">—</td></tr>
+                <tr><th scope="row">ȳ <span>· 算 Y</span></th><td id="raw5">—</td></tr>
+                <tr><th scope="row">z̄ <span>· 算 Z</span></th><td id="raw6">—</td></tr>
+              </tbody>
+            </table>
+            <a class="jump" href="data/CIE_xyz_1931_2deg.csv" download>下载配色函数原始 CSV <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+        <p id="row-boundary" class="caption"></p>
+        <details class="row-calculation">
+          <summary>看这行怎样变成图上的两个点</summary>
+          <p>A 只缩放 LED-B2；B 把另外三列先乘系数再相加。下列乘数已四舍五入，完整精度和求法见复算步骤。</p>
+          <dl><div><dt>A</dt><dd id="a-term"></dd></div><div><dt>B</dt><dd id="b-term"></dd></div></dl>
+        </details>
+        <nav class="sources" aria-label="资料出处">
+          <a href="https://doi.org/10.25039/CIE.DS.dhcw57sd">CIE LED 原表出处</a>
+          <a href="https://doi.org/10.25039/CIE.DS.xvudnb9b">配色函数原表出处</a>
+          <a href="METHOD.md">方法、许可与复算</a>
+        </nav>
+      </div>
+    </section>
+
+    <section class="closing" aria-labelledby="closing-title">
+      <div>
+        <p class="kicker"><span></span>留给导览的一句话</p>
+        <h2 id="closing-title">你会怎么写展签？</h2>
+        <p>回答朋友时，说清楚在哪个条件下可以当作一样，换了什么条件要重查。带上一条你会翻给朋友看的记录。</p>
+      </div>
+      <div>
+        <label class="write-label" for="label-draft">你的展签</label>
+        <textarea id="label-draft" rows="3" placeholder="在……条件下，A 和 B……；但……"></textarea>
+        <details>
+          <summary>核对自己的说法</summary>
+          <p>全谱的三个模型读数匹配，不要求每个波长的强度相同。只保留 620–650 nm 后，三个读数不再都匹配。一行原表可以追查某波长的输入，整束光的匹配则要用所有波长求和验证。</p>
+          <p>CIE 把在指定色度系统中三刺激值相同、光谱不同的色刺激称为<a href="https://cie.co.at/eilvterm/17-23-008">同色异谱刺激</a>。本例的「匹配」采用数值容差。</p>
+        </details>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer"><span>光的档案 / 01</span><span>资料：国际照明委员会（CIE）</span></footer>
+</body>
+</html>

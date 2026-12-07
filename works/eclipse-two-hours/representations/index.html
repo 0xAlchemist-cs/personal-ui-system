@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>回升走回了多少？｜日食那两小时</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="return.css">
+  <script src="../data/hours.js" defer></script>
+  <script src="return.js" defer></script>
+</head>
+<body class="return-page">
+  <header class="return-mast sheet">
+    <span>得州电网档案 <span aria-hidden="true">/</span> 日食那两小时</span>
+    <a href="../index.html">固定版 <span aria-hidden="true">↗</span></a>
+  </header>
+  <main class="sheet">
+    <header class="opening">
+      <p class="edition"><time datetime="2024-04-08">2024.04.08</time> <span>·</span> ERCOT <span>·</span> CDT</p>
+      <h1>回升走回了多少？</h1>
+      <p>两种电源都掉头了，但都没回到起点。</p>
+    </header>
+
+    <div id="return-view" hidden>
+      <ol class="hours" id="hours" aria-label="三个小时记录，得州中部夏令时"></ol>
+      <figure class="return-figure">
+        <figcaption>
+          <strong>相对起点的变化 <span>（MW）</span></strong>
+          <span class="figure-note">箭头连接小时平均值，不表示小时内的变化。</span>
+        </figcaption>
+        <div class="axis" aria-hidden="true"><span>−10,000</span><span>0 · 起点</span><span>+10,000</span></div>
+        <div id="tracks"></div>
+      </figure>
+
+      <details class="audit">
+        <summary>核对算式和原表</summary>
+        <div class="audit-body">
+          <p>2024-04-08 · ERCO · CDT（UTC−05:00）。原表用小时结束时间标记每一行；数值为平均净发电功率（MW）。</p>
+          <table>
+            <caption class="sr-only">三个时段的太阳能、天然气原值与原表行号</caption>
+            <thead>
+              <tr><th scope="col">时段 <small>CDT</small></th><th scope="col">太阳能 <small>MW</small></th><th scope="col">天然气 <small>MW</small></th><th scope="col">原表行</th></tr>
+            </thead>
+            <tbody id="audit-rows"></tbody>
+          </table>
+          <dl class="equations" id="equations"></dl>
+          <nav class="audit-links" aria-label="查证入口">
+            <a href="../index.html#records">固定版原始记录 <span aria-hidden="true">↗</span></a>
+            <a href="../data/erco-2024-04-08.csv" download>下载原始 CSV 节选 <span aria-hidden="true">↓</span></a>
+            <a href="../data/SOURCE.md">数据出处与口径 <span aria-hidden="true">↗</span></a>
+          </nav>
+        </div>
+      </details>
+    </div>
+    <p id="data-error" class="data-error" hidden>无法读取固定小时数据。可到<a href="../index.html#records">固定版</a>或查看<a href="../data/erco-2024-04-08.csv">原始 CSV 节选</a>。</p>
+    <noscript><p class="data-error">启用 JavaScript 即可查看对照；原值见<a href="../data/erco-2024-04-08.csv">原始 CSV 节选</a>。</p></noscript>
+
+    <footer class="return-foot">资料：EIA-930 · 2024 年上半年平衡表</footer>
+  </main>
+</body>
+</html>

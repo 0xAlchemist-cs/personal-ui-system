@@ -14,11 +14,18 @@
   h1 { margin: .22em 0 .18em; font-size: clamp(2.55rem, 8vw, 5rem); letter-spacing: -.055em; line-height: 1.12; }
   header p { margin: .55em 0; }
   .contents { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); column-gap: 28px; row-gap: 26px; }
+  .edition { margin-top:38px; }
   article { border-top: 1px solid #bfb5a6; padding-top: 14px; }
   .plate { display:block; overflow:hidden; background: #e8e1d2; }
   .plate img { display:block; width:100%; aspect-ratio:8/5; object-fit:contain; }
-  h2 { margin:.65em 0 .18em; font-size:clamp(1.35rem, 3.2vw, 1.85rem); }
-  h2 span { vertical-align: middle; margin-right: .55em; }
+  .plate.type { min-height: 132px; display:grid; align-content:center; padding:clamp(18px,4vw,36px); background:#252324; color:#fff3e2; }
+  .plate.type span { display:block; font: 650 clamp(1rem,3vw,1.38rem)/1.5 system-ui, sans-serif; }
+  .plate.eclipse { background:#121f27; color:#ffdc9c; }
+  .plate.light { background:#10192b; color:#89f3cf; }
+  .plate.export { background:#e6e9f1; color:#192b56; }
+  h2 { margin:.3em 0 .65em; font-size:clamp(1.45rem, 3.6vw, 2rem); }
+  h3 { margin:.65em 0 .18em; font-size:clamp(1.2rem, 3.2vw, 1.55rem); }
+  h3 span { vertical-align: middle; margin-right: .55em; }
   article p { margin:.25em 0; color:#50463a; line-height:1.55; }
   a { color:#803b29; text-underline-offset:.25em; }
   a:focus-visible { outline: 2px solid #803b29; outline-offset: 4px; }
@@ -31,33 +38,70 @@
 <header>
   <p class="imprint">Personal UI System / Selected works</p>
   <h1>作品选集</h1>
-  <p>阅读、回忆、日影与停顿。四件作品，点开即可体验。</p>
+  <p>先决定读者要完成什么，再决定用什么表达、给什么操作。</p>
 </header>
-<main class="contents" aria-label="四件作品">
+<main>
+<section aria-labelledby="intelligence">
+  <p class="imprint">v0.3.0 / Design Intelligence</p>
+  <h2 id="intelligence">何时改变表达，何时改变行动</h2>
+  <div class="contents">
+  <article>
+    <div class="plate type"><span>01 所见 → 02 取样 → 03 成像</span></div>
+    <h3>她身后的那块黑</h3>
+    <p>并读何时避免误证，何时比固定版更费力？</p>
+    <a class="open" href="behind-the-dark/index.html">读证据展签 ↗</a>
+  </article>
+  <article>
+    <div class="plate type eclipse"><span>−1,413 MW / +360 MW</span></div>
+    <h3>日食那两小时</h3>
+    <p>自己选时段对读，也可把回程离零点的距离看成余差。</p>
+    <a class="open" href="eclipse-two-hours/index.html">打开时间图 ↗</a> ·
+    <a class="open" href="eclipse-two-hours/representations/index.html">查看余差 ↗</a>
+  </article>
+  <article>
+    <div class="plate type light"><span>380–780 nm → 620–650 nm</span></div>
+    <h3>看起来一样的两束光</h3>
+    <p>让两束光通过同一片理想滤片，再看 XYZ 还相不相同。</p>
+    <a class="open" href="same-looking-light/index.html">做一次滤片实验 ↗</a>
+  </article>
+  <article>
+    <div class="plate type export"><span>设置下一版 ≠ 正在交付这版</span></div>
+    <h3>能撤回的改稿台</h3>
+    <p>对照同一份合成交接任务里的草稿、冻结与撤回。</p>
+    <a class="open" href="reversible-export/index.html">看改稿证据 ↗</a>
+  </article>
+  </div>
+</section>
+<section class="edition" aria-labelledby="creative">
+<p class="imprint">v0.2.0 / Creative System</p>
+<h2 id="creative">阅读、回忆、日影与停顿</h2>
+<div class="contents">
   <article>
     <div class="plate"><img src="ui-notes/screens/r1-index-1440.png" alt="暖纸版刊物索引，两篇文章同权"></div>
-    <h2><span class="number">01</span>界面实践手记</h2>
+    <h3><span class="number">01</span>界面实践手记</h3>
     <p>读一篇，再从原条目回来。</p>
     <a class="open" href="ui-notes/index.html" aria-label="打开界面实践手记">打开作品 ↗</a>
   </article>
   <article>
     <div class="plate"><img src="memory-darkroom/screens/desktop-opening.png" alt="75% 的主观估计与实际作答 sword"></div>
-    <h2><span class="number">02</span>记忆显影室</h2>
+    <h3><span class="number">02</span>记忆显影室</h3>
     <p>保留 A，换一张 B，查回两次作答。</p>
     <a class="open" href="memory-darkroom/index.html" aria-label="打开记忆显影室">打开作品 ↗</a>
   </article>
   <article>
     <div class="plate"><img src="moving-shade/screens/desktop.png" alt="18 时的建筑投影印面"></div>
-    <h2><span class="number">03</span>会移动的阴凉</h2>
+    <h3><span class="number">03</span>会移动的阴凉</h3>
     <p>固定脚下的点，在 13:00 和 18:00 之间换印。</p>
     <a class="open" href="moving-shade/index.html" aria-label="打开会移动的阴凉">打开作品 ↗</a>
   </article>
   <article>
     <div class="plate"><img src="pause-has-shape/evidence/desktop-fold.png" alt="折白定稿，三段字之间夹有两处可操作空白"></div>
-    <h2><span class="number">04</span>停顿有形</h2>
+    <h3><span class="number">04</span>停顿有形</h3>
     <p>按住一处空白，把改过的谱交给另一个人。</p>
     <a class="open" href="pause-has-shape/index.html" aria-label="打开停顿有形">打开作品 ↗</a>
   </article>
+</div>
+</section>
 </main>
 <footer>作品在本机运行。查阅外部原始出处时才需要联网。</footer>
 </body>

@@ -1,5 +1,13 @@
 # 变更记录
 
+## v0.3.0 — From Creative System to Design Intelligence
+
+- [她身后的那块黑](works/behind-the-dark/README.md)：保留一次有用的证据并读，以及一次等待 20.9 秒却不如固定叙事省力的反例；可直达馆方和论文。
+- [日食那两小时](works/eclipse-two-hours/README.md)：固定版用于自由查证；选定专题图把回程到零点的距离用于解释余差，两者共用同一份 EIA 小时记录。
+- [看起来一样的两束光](works/same-looking-light/README.md)：通过同一理想滤片比较全谱与滤后 XYZ，并可追溯 CIE 原表、离线复算。
+- [能撤回的改稿台](works/reversible-export/README.md)：区分未冻结的草稿和当前交付，并用原冻结 ZIP 验证撤回。收录实屏与案例，不改正式 UI Studio。
+- [Personal UI Skill](skills/personal-ui/SKILL.md) 和[知识索引](docs/README.md#查设计判断) 增加按任务找到方法、证据和反例的入口。原有作品、业务流程、依赖和 Quality 不变。
+
 ## v0.2.0 — From Design System to Creative System
 
 - 收录四份选定、可独立离线运行的[作品](works/README.md)及必要实屏与试版：刊物 R1、记忆显影室 R1、阴凉 01 换印、停顿折白。

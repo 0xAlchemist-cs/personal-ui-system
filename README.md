@@ -2,11 +2,13 @@
 
 让 AI 在真实界面里做更好的设计判断，再把可运行的作品、取舍和证据留给下一个项目。
 
-- **[看作品](works/README.md)**：四件作品有实屏和可离线运行的入口，解压即用。
+- **[看作品与案例](works/README.md)**：看固定档案、专题图、可操作实验和改稿证据；解压后从选集开始。
 - **[查设计判断](docs/README.md#查设计判断)**：读和手头任务相符的做法、反例和原始证据。
 - **[接入 Skill](skills/personal-ui/SKILL.md)**：让 Agent 从目标项目的 AGENTS 按任务找到知识，不换框架、不接管运行环境。
 
-**v0.2.0 · From Design System to Creative System**：四件离线作品与可检索的设计判断。UI Studio 的稳定交付见 [v0.1.0](https://github.com/0xAlchemist-cs/personal-ui-system/releases/tag/v0.1.0)。原有工作台、Token、Brief、组件与既有质量流程保持原样。[路线与阶段边界](docs/roadmap.md) · [变更记录](CHANGELOG.md) · [MIT 与作品归属](works/README.md)
+**v0.3.0 · From Creative System to Design Intelligence**：先理解读者要完成什么，再判断该保持固定版、换一种表达，还是给人一个可控的动作。四案涵盖[何时不值得实时生成](works/behind-the-dark/README.md)、[把余差画成距离](works/eclipse-two-hours/README.md)、[亲手检验结论的条件](works/same-looking-light/README.md)与[认清并切回冻结交付物](works/reversible-export/README.md)。
+
+UI Studio 保持原有工作流，改稿台以案例收录。日常安装与入口见 [Studio 稳定交付](docs/records/ui-studio-phase05-release.md)。[发布说明](docs/releases/v0.3.0.md) · [路线](docs/roadmap.md) · [变更](CHANGELOG.md) · [许可与归属](works/README.md)
 
 ## 做一个真实页面
 
@@ -18,7 +20,7 @@
 
 直接打开 [本机 UI Studio 项目库](http://127.0.0.1:5193/ui-studio/#/projects)，或用已配置的 Windows 桌面快捷方式。Studio 可浏览 125 项组件和动效，其中 49 项可加入排版；可试三个整页样板，导出 Prompt、项目 JSON、预览图和 ZIP。旧成员示范仍在 `#/examples/members`，含 17 个 Story。安装和验证见 [Phase 05 交付](docs/records/ui-studio-phase05-release.md)，服务或入口产物丢失时查 [Windows 恢复与备份](docs/guides/ui-studio-local-recovery.md)。
 
-知识、Skill 与四件作品无需根目录依赖。Showcase 依赖独立；顶层组件和模板仍是规格，不是发布组件包。[质量与验收约定](tests/README.md)记录各项检查的适用范围。
+知识、Skill 与选集无需根目录依赖。Showcase 依赖独立；顶层组件和模板仍是规格，不是发布组件包。[质量与验收约定](tests/README.md)记录各项检查的适用范围。
 
 ## 三套候选风格
 

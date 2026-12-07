@@ -1,0 +1,23 @@
+:root {
+  background: #f4f0e7;
+  color: #211d18;
+  font-family: system-ui, "Microsoft YaHei", sans-serif;
+  line-height: 1.7;
+}
+body { max-width: 61rem; margin: 0 auto; padding: 1.5rem clamp(1rem,5vw,3.5rem) 4rem; }
+header { margin: 1.25rem 0 2.5rem; border-top: 3px solid; }
+h1, h2 { font-family: "Songti SC", "Noto Serif SC", SimSun, serif; line-height: 1.22; }
+h1 { font-size: clamp(2.35rem,7vw,4.5rem); margin: .1em 0 .32em; }
+h2 { font-size: clamp(1.5rem,4vw,2.25rem); margin: 1.6em 0 .4em; }
+p, li { max-width: 44rem; }
+a { color: #803b29; text-underline-offset: .24em; }
+a:focus-visible { outline: 2px solid #803b29; outline-offset: 4px; }
+.eyebrow, .state { color: #803b29; font-size: .85rem; font-weight: 700; letter-spacing: .05em; }
+.comparison { display:grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1.2rem; }
+.comparison figure { margin: 0; }
+.comparison img { display:block; width:100%; height:auto; }
+figure img { display:block; max-width:100%; height:auto; }
+figcaption { margin-top:.5rem; color:#50463a; }
+li + li { margin-top: .65rem; }
+footer { border-top: 1px solid #bfb5a6; margin-top: 2.5rem; padding-top: 1rem; }
+@media (max-width: 34rem) { .comparison { grid-template-columns:1fr; } }

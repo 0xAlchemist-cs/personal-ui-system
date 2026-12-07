@@ -7,6 +7,15 @@
 - **[v0.1.0 已发布](https://github.com/0xAlchemist-cs/personal-ui-system/releases/tag/v0.1.0)**，包含 Phase 05 UI Studio。当时的[公开基线 Quality](https://github.com/0xAlchemist-cs/personal-ui-system/actions/runs/47356463659)是版本证据，不是 v0.2.0 检查结果。
 - **v0.2.0 · From Design System to Creative System**：四件[离线作品](../works/README.md)、[可检索案例](README.md#查设计判断)和 [Skill 入口](../skills/personal-ui/SKILL.md)。Phase 06 冻结了参照和业务门槛，A/B 取消，Gate 06 未通过；Phase 07 的迁移实验不进 Studio；Phase 08 Today R1 选了稿，未合入产品；Phase 09 收录《记忆显影室》R1、《会移动的阴凉》01 换印与《停顿有形》折白：保留作品和按场景复用的方法，未晋级通用风格。
 - 保留 v0.1.0 的工作台、组件与依赖、闭合快照方式及 Quality 工作流。不建站、不开放组件分发、不升资产成熟度。发布使用现有 Quality；实际 CI 结果与发布提交对应。
+- **v0.3.0 · From Creative System to Design Intelligence**：收录 Phase 10 与 Phase 11 首案的[四个案例与体验入口](../works/README.md)。继续用真实任务检验换表达和行动的价值；不搭生成引擎、不更换正式 Studio。
+
+## Phase 10 — 生成式表达阶段性收口
+
+三件本地作品已验收：证据展签保留固定版和实时换版反例；《日食那两小时》把回程余差变成可见距离；《看起来一样的两束光》让读者亲手改变结论的条件。可复用判断进入 [Personal UI Skill](../skills/personal-ui/SKILL.md)，三件作品不属于 v0.2.0 既有发布。见[收口记录](records/2026-12-07-p10-generative-representation.md)。
+
+## Phase 11 — Design into Action
+
+《能撤回的改稿台》以 UI Studio「导出实施参考」为首案，所有者体验后选定隔离候选：在下载旁标清当前交付，保留直接编辑，并可切回原冻结包。[首案收口](records/2026-12-08-p11-reversible-export.md)记录可复用判断和实包证据。[v0.3.0 收录范围](records/2026-12-07-v030-scope.md)包含案例与 Skill 导航；正式 Studio 沿用既有流程，产品采纳另行决定。
 
 ## 已完成的基础建设
 

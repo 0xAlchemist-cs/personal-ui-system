@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="2024 年 4 月 8 日，得州 ERCOT 电网的日食历史档案。">
+  <title>日食那两小时 — 得州电网档案</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="data/hours.js" defer></script>
+  <script src="timeline.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#timeline">跳到时间图</a>
+  <header class="mast frame">
+    <a class="identity" href="#top"><span class="mark" aria-hidden="true"></span>得州电网档案</a>
+    <nav aria-label="页内导航">
+      <a href="#timeline">时间图</a>
+      <a href="#records">原始记录 <span aria-hidden="true">↓</span></a>
+    </nav>
+  </header>
+  <main id="top" class="frame">
+    <section class="hero" aria-labelledby="title">
+      <div class="hero-copy">
+        <p class="kicker"><span></span><time datetime="2024-04-08">2024.04.08</time> <b>/</b> 美国得州</p>
+        <h1 id="title">日食那两小时</h1>
+        <p class="lede">正午的太阳被月亮遮住。得州主电网的太阳能发电骤降，天然气发电在同一时段抬升。一个小时后，两者又往相反方向走。</p>
+        <p class="hero-note">ERCOT 负责维持得州大部分地区电力的供需平衡。<br>档案截取 11:00–16:00 的五条小时记录。</p>
+      </div>
+      <figure class="eclipse">
+        <img src="eclipse.svg" alt="" width="500" height="330">
+        <figcaption><span class="cap-key">图示</span> 日全食 <span aria-hidden="true">/</span> 非现场影像</figcaption>
+      </figure>
+    </section>
+
+    <section class="plate" id="timeline" aria-labelledby="chart-title">
+      <header class="plate-head">
+        <div>
+          <p class="kicker"><span>01</span> <b>/</b> EIA-930 小时记录</p>
+          <h2 id="chart-title">同一小时，一降一升</h2>
+          <p class="plate-intro" id="chart-help">每段横线代表一小时的平均净发电功率。点选时段，查看与 A 的差值。</p>
+        </div>
+        <div class="legend" aria-label="图例">
+          <span><i class="sample solar"></i>太阳能</span>
+          <span><i class="sample gas"></i>天然气</span>
+        </div>
+      </header>
+      <div class="chart">
+        <div class="event-row">
+          <span class="event-stub" aria-hidden="true">事件</span>
+          <div class="rail">
+            <a class="event-window" href="#recap" aria-label="ERCOT 复盘：约 12:10 至 15:10 的影响窗口，13:36 瞬时低点">
+              <span class="window-label">日食影响 <span class="window-times">约 12:10–15:10</span></span>
+              <span class="event-dot"><span>13:36 <span aria-hidden="true">↘</span></span></span>
+            </a>
+          </div>
+        </div>
+        <div class="chart-grid">
+          <div class="scale" aria-hidden="true"><span class="unit">GW</span><span>30</span><span>20</span><span>10</span><span>0</span></div>
+          <fieldset class="plot" aria-describedby="chart-help">
+            <legend class="sr-only">B：对读时段，使用左右方向键切换</legend>
+            <div class="gridlines" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+            <div id="columns" class="columns"></div>
+          </fieldset>
+        </div>
+        <p class="clock-note">横轴：得州中部夏令时 <span>CDT · UTC−05:00</span></p>
+      </div>
+
+      <div class="compare">
+        <div class="compare-setup">
+          <div class="compare-title"><h3>对读两小时</h3><a id="jump-record" href="#records">查对应原始行 <span aria-hidden="true">↘</span></a></div>
+          <div class="pair">
+            <label class="pick"><span class="badge badge-a" aria-hidden="true">A</span><span class="sr-only">A：基准时段</span><select id="baseline" aria-label="A：基准时段"></select></label>
+            <div class="picked" aria-label="B：对读时段"><span class="badge badge-b">B</span><span id="active-hour"></span></div>
+          </div>
+        </div>
+        <div class="numbers" id="numbers" aria-live="polite" aria-atomic="true">
+          <p class="sr-only" id="compare-context"></p>
+          <div class="reading solar-reading">
+            <p>太阳能 <span>B − A</span></p>
+            <div class="delta"><strong id="solar-delta"></strong><span>MW</span></div>
+            <p class="values" id="solar-values"></p>
+          </div>
+          <div class="reading gas-reading">
+            <p>天然气 <span>B − A</span></p>
+            <div class="delta"><strong id="gas-delta"></strong><span>MW</span></div>
+            <p class="values" id="gas-values"></p>
+          </div>
+        </div>
+      </div>
+      <noscript><p class="offline-note">交互需启用 JavaScript；可直接打开<a href="data/erco-2024-04-08.csv">原始 CSV 节选</a>查看小时记录。</p></noscript>
+    </section>
+
+    <section class="report" id="recap" aria-labelledby="recap-title">
+      <header class="section-head">
+        <p class="kicker"><span>02</span> <b>/</b> 运行方复盘</p>
+        <h2 id="recap-title">落在一小时里的<br class="wide-break">那个瞬间</h2>
+      </header>
+      <div class="story">
+        <p class="moment"><time datetime="2024-04-08T13:36:00-05:00">13:36</time><span aria-hidden="true"></span><strong>0.7 <small>GW</small></strong></p>
+        <p class="moment-label">ERCOT 报告的太阳能瞬时低点</p>
+        <p>ERCOT 的复盘记下了三个读数：日食开始时，太阳能瞬时功率曾到 13.8 GW；13:36 降到 0.7 GW；到 15:10 左右，回升至约 13.8 GW。</p>
+        <p>低点落在 13:00–14:00。EIA 在这一小时记录的太阳能平均功率是 <strong>3,397 MW</strong>（3.397 GW）。一个读数记住最低的瞬间，另一个读数描述整个小时。</p>
+        <p>ERCOT 说，它安排了额外发电、人工提高机组调整功率的速率，并调用辅助服务来维持电网稳定。图上两种电源的升降发生在同一小时；要分辨哪些机组先响应、各项措施贡献多少，需要更细的运行记录。</p>
+        <a class="source-inline" href="https://www.ercot.com/files/docs/2024/04/30/ERCOT-Monthly-April-2024.pdf#page=3">ERCOT 四月月报，第 3 页 <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section class="records" id="records" tabindex="-1" aria-labelledby="record-title">
+      <header class="records-head">
+        <div class="section-head">
+          <p class="kicker"><span>03</span> <b>/</b> 可复查的证据</p>
+          <h2 id="record-title">翻到原始记录</h2>
+        </div>
+        <a class="download" href="data/erco-2024-04-08.csv" download>下载 5 行 CSV <span aria-hidden="true">↓</span></a>
+      </header>
+      <p class="record-intro">EIA-930 用<strong>小时结束时间</strong>标记记录：原表的 14:00 是 13:00–14:00。表内功率保留原始 MW，图上用 GW（1 GW = 1,000 MW）。</p>
+      <p id="record-selection" class="record-selection"></p>
+      <table id="record-table">
+        <caption class="sr-only">ERCO · 2024-04-08 · EIA-930 小时净发电功率与原始 CSV 行号</caption>
+        <thead><tr><th scope="col">时段 <small>CDT</small></th><th scope="col">太阳能 <small>MW</small></th><th scope="col">天然气 <small>MW</small></th><th scope="col">原行 <small>CSV</small></th></tr></thead>
+        <tbody></tbody>
+      </table>
+      <div class="sources">
+        <a href="https://zenodo.org/records/23136434"><span class="source-num">01</span><span><strong>EIA-930 原始归档</strong><small>2024 上半年 · Zenodo v96.0.0</small></span><span class="up" aria-hidden="true">↗</span></a>
+        <a href="https://www.eia.gov/electricity/930-content/about.html"><span class="source-num">02</span><span><strong>EIA 数据口径</strong><small>小时终点、净发电与覆盖范围</small></span><span class="up" aria-hidden="true">↗</span></a>
+        <a href="https://www.eia.gov/TODAYinENERGY/detail.php?id=61824"><span class="source-num">03</span><span><strong>EIA 事后分析</strong><small>天然气如何填补大部分缺口</small></span><span class="up" aria-hidden="true">↗</span></a>
+      </div>
+      <p class="methods">这里仅列两种电源，不能用两者的差值判断供电缺口。屋顶光伏通常不在 EIA-930 计量内。<a href="data/SOURCE.md">数据字段与复算</a></p>
+    </section>
+  </main>
+  <footer class="footer frame"><span>得州电网档案 / 2024.04.08</span><a href="#top">回到页首 <span aria-hidden="true">↑</span></a></footer>
+</body>
+</html>
